@@ -1,21 +1,21 @@
 pos,team,P,W,D,L,GF,GA,GD,Pts
-1,Tokyo,16,11,4,1,38,10,28,37
-2,Sanfrecce Hiroshima,16,9,5,2,36,14,22,32
-3,Kashiwa Reysol,15,10,1,4,31,21,10,31
-4,Machida Zelvia,15,8,6,1,30,10,20,30
-5,Kawasaki Frontale,16,8,4,4,31,25,6,28
-6,Vissel Kobe,15,8,3,4,24,16,8,27
-7,Yokohama F. Marinos,16,6,8,2,25,18,7,26
-8,Kashima Antlers,15,7,3,5,30,25,5,24
-9,Fagiano Okayama,16,7,2,7,19,22,-3,23
-10,Urawa Reds,16,7,2,7,26,33,-7,23
-11,Kyoto Sanga,15,5,4,6,21,24,-3,19
-12,Nagoya Grampus,16,5,3,8,17,24,-7,18
-13,Cerezo Osaka,16,4,6,6,18,30,-12,18
-14,JEF United,16,4,4,8,18,26,-8,16
-15,Tokyo Verdy,16,3,6,7,12,23,-11,15
-16,Mito Hollyhock,16,4,3,9,15,27,-12,15
-17,V-Varen Nagasaki,16,3,5,8,18,24,-6,14
-18,Gamba Osaka,15,3,5,7,17,25,-8,14
-19,Shimizu S-Pulse,16,4,2,10,11,27,-16,14
-20,Avispa Fukuoka,16,2,2,12,15,28,-13,8
+1,Tokyo,17,11,5,1,39,11,28,38
+2,Kashiwa Reysol,16,11,1,4,34,22,12,34
+3,Machida Zelvia,16,9,6,1,34,11,23,33
+4,Sanfrecce Hiroshima,17,9,5,3,37,17,20,32
+5,Vissel Kobe,16,9,3,4,27,17,10,30
+6,Kawasaki Frontale,17,8,4,5,32,27,5,28
+7,Yokohama F. Marinos,17,6,9,2,26,19,7,27
+8,Kashima Antlers,16,7,4,5,31,26,5,25
+9,Fagiano Okayama,17,7,3,7,20,23,-3,24
+10,Urawa Reds,17,7,2,8,26,34,-8,23
+11,Kyoto Sanga,16,6,4,6,25,25,0,22
+12,Nagoya Grampus,17,6,3,8,18,24,-6,21
+13,Mito Hollyhock,17,5,3,9,16,27,-11,18
+14,Cerezo Osaka,17,4,6,7,19,34,-15,18
+15,Gamba Osaka,16,4,5,7,19,26,-7,17
+16,Shimizu S-Pulse,17,5,2,10,12,27,-15,17
+17,JEF United,17,4,4,9,19,29,-10,16
+18,Tokyo Verdy,17,3,6,8,13,27,-14,15
+19,V-Varen Nagasaki,17,3,5,9,18,25,-7,14
+20,Avispa Fukuoka,17,2,2,13,15,29,-14,8

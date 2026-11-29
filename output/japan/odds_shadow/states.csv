@@ -1,41 +1,42 @@
 team,state,elo_points,last_odds,in_targets_now
-Tokyo,0.703,122,2026-11-25,True
-Kochi United,0.534,93,2026-11-25,False
-Sagan Tosu,0.478,83,2026-11-25,True
-Urawa Reds,0.477,83,2026-11-25,True
-Sanfrecce Hiroshima,0.453,79,2026-11-25,True
-Kawasaki Frontale,0.426,74,2026-11-25,True
-Nagoya Grampus,0.391,68,2026-11-25,True
-Kashiwa Reysol,0.317,55,2026-11-20,True
-Okinawa SV,0.308,54,2026-11-22,False
-Matsumoto Yamaga,0.306,53,2026-11-25,False
-Vegalta Sendai,0.279,48,2026-11-25,True
-Avispa Fukuoka,0.276,48,2026-11-25,True
-Iwaki,0.244,42,2026-11-25,True
-Gamba Osaka,0.243,42,2026-11-21,True
-JEF United,0.232,40,2026-11-25,True
-Fagiano Okayama,0.211,37,2026-11-25,True
-Zweigen Kanazawa,0.197,34,2026-11-25,False
-Roasso Kumamoto,0.184,32,2026-11-25,False
-Jubilo Iwata,0.177,31,2026-11-25,True
-Ryūkyū,0.152,26,2026-11-25,False
-Omiya Ardija,0.149,26,2026-11-25,True
-Kashima Antlers,0.142,25,2026-11-20,True
-Vissel Kobe,0.133,23,2026-11-20,True
-Yokohama,0.119,21,2026-11-25,True
-Tegevajaro Miyazaki,0.111,19,2026-11-25,True
-Tochigi,0.086,15,2026-11-25,False
-Maruyasu Okazaki,0.08,14,2026-11-22,False
-Vanraure Hachinohe,0.058,10,2026-11-25,True
-Machida Zelvia,0.051,9,2026-11-21,True
-Giravanz Kitakyushu,0.048,8,2026-11-25,False
-Honda Lock,0.048,8,2026-11-22,False
-Imabari,0.038,7,2026-11-25,True
-Kagoshima United,0.036,6,2026-11-25,False
-Gifu,0.035,6,2026-11-25,False
-Biwako Shiga,0.023,4,2026-11-25,False
-Kamatamare Sanuki,0.015,3,2026-11-25,False
-Shimizu S-Pulse,0.008,1,2026-11-25,True
+Tokyo,0.717,125,2026-11-29,True
+Sagan Tosu,0.472,82,2026-11-29,True
+Kashiwa Reysol,0.461,80,2026-11-28,True
+Kawasaki Frontale,0.387,67,2026-11-29,True
+Kochi United,0.385,67,2026-11-28,False
+Nagoya Grampus,0.365,63,2026-11-29,True
+Matsumoto Yamaga,0.336,58,2026-11-29,False
+Sanfrecce Hiroshima,0.309,54,2026-11-28,True
+Avispa Fukuoka,0.301,52,2026-11-29,True
+Urawa Reds,0.294,51,2026-11-28,True
+Gamba Osaka,0.282,49,2026-11-29,True
+Vegalta Sendai,0.281,49,2026-11-29,True
+Okinawa SV,0.255,44,2026-11-29,False
+Kashima Antlers,0.251,44,2026-11-28,True
+JEF United,0.248,43,2026-11-28,True
+Iwaki,0.246,43,2026-11-29,True
+Gifu,0.216,38,2026-11-29,False
+Roasso Kumamoto,0.193,34,2026-11-29,False
+Jubilo Iwata,0.191,33,2026-11-29,True
+Shimizu S-Pulse,0.191,33,2026-11-28,True
+Omiya Ardija,0.19,33,2026-11-28,True
+Vanraure Hachinohe,0.148,26,2026-11-29,True
+Tegevajaro Miyazaki,0.118,20,2026-11-29,True
+Maruyasu Okazaki,0.116,20,2026-11-29,False
+Vissel Kobe,0.116,20,2026-11-28,True
+Ryūkyū,0.108,19,2026-11-29,False
+Fagiano Okayama,0.102,18,2026-11-28,True
+Mito Hollyhock,0.084,15,2026-11-29,True
+Giravanz Kitakyushu,0.076,13,2026-11-29,False
+Tochigi,0.059,10,2026-11-29,False
+Kagoshima United,0.048,8,2026-11-29,False
+Honda Lock,0.033,6,2026-11-29,False
+Tokyo Verdy,0.03,5,2026-11-29,True
+Ehime,0.02,3,2026-11-29,False
+Zweigen Kanazawa,0.016,3,2026-11-29,False
+Honda,0.008,1,2026-11-28,False
+Kamatamare Sanuki,0.003,1,2026-11-29,False
+Oita Trinita,0.001,0,2026-11-29,True
 Cerezo Osaka U23,0.0,0,2020-12-20,False
 Cobaltore Onagawa,0.0,0,2018-11-18,False
 FC Kariya,0.0,0,2021-11-28,False
@@ -48,42 +49,41 @@ Ryutsu Keizai Dragons,0.0,0,2019-12-01,False
 Sony Sendai,0.0,0,2024-11-24,False
 Suzuka Point Getters,0.0,0,2025-11-23,False
 Tochigi Uva,0.0,0,2017-11-05,False
-Mito Hollyhock,-0.005,-1,2026-11-25,True
-Fukushima United,-0.014,-2,2026-11-25,False
-Oita Trinita,-0.018,-3,2026-11-25,True
-Osaka,-0.021,-4,2026-11-25,False
-Ehime,-0.033,-6,2026-11-25,False
-J-Lease FC,-0.034,-6,2026-11-22,False
-Tokyo Verdy,-0.039,-7,2026-11-25,True
-Honda,-0.056,-10,2026-11-22,False
-Verspah Oita,-0.057,-10,2026-11-21,False
-Tokushima Vortis,-0.06,-10,2026-11-25,True
-Criacao Shinjuku,-0.063,-11,2026-11-22,False
-Renofa Yamaguchi,-0.067,-12,2026-11-25,False
-Azul Claro Numazu,-0.069,-12,2026-11-22,False
-Tokyo Musashino City,-0.095,-17,2026-11-22,False
-Yokohama F. Marinos,-0.095,-17,2026-11-25,True
-Kyoto Sanga,-0.106,-18,2026-11-21,True
-Veertien Mie,-0.109,-19,2026-11-22,False
-YSCC,-0.119,-21,2026-11-22,False
-Parceiro Nagano,-0.121,-21,2026-11-25,False
-Montedio Yamagata,-0.128,-22,2026-11-25,True
-Consadole Sapporo,-0.147,-26,2026-11-25,True
-Kataller Toyama,-0.155,-27,2026-11-25,True
-Tochigi City,-0.181,-31,2026-11-25,True
-VONDS Ichihara,-0.204,-35,2026-11-21,False
-Nara Club,-0.205,-36,2026-11-25,False
-ThespaKusatsu Gunma,-0.208,-36,2026-11-25,False
-Cerezo Osaka,-0.209,-36,2026-11-25,True
-V-Varen Nagasaki,-0.21,-36,2026-11-25,True
-Sagamihara,-0.229,-40,2026-11-25,False
-Shonan Bellmare,-0.23,-40,2026-11-25,True
-Grulla Morioka,-0.249,-43,2026-11-22,False
-TIAMO Hirakata,-0.251,-44,2026-11-21,False
-Reinmeer Aomori,-0.257,-45,2026-11-22,False
-Fujieda MYFC,-0.259,-45,2026-11-25,True
-Urayasu,-0.318,-55,2026-11-21,False
-Gainare Tottori,-0.326,-57,2026-11-25,False
-Blaublitz Akita,-0.352,-61,2026-11-25,True
-Ventforet Kofu,-0.37,-64,2026-11-25,True
-Albirex Niigata,-0.492,-85,2026-11-25,True
+Verspah Oita,-0.003,-1,2026-11-29,False
+Imabari,-0.004,-1,2026-11-28,True
+Yokohama,-0.008,-1,2026-11-29,True
+Machida Zelvia,-0.017,-3,2026-11-29,True
+Renofa Yamaguchi,-0.023,-4,2026-11-29,False
+Osaka,-0.029,-5,2026-11-29,False
+Biwako Shiga,-0.03,-5,2026-11-29,False
+Veertien Mie,-0.04,-7,2026-11-28,False
+Azul Claro Numazu,-0.054,-9,2026-11-29,False
+Nara Club,-0.056,-10,2026-11-28,False
+Fukushima United,-0.06,-10,2026-11-29,False
+J-Lease FC,-0.07,-12,2026-11-29,False
+Tokushima Vortis,-0.079,-14,2026-11-29,True
+Yokohama F. Marinos,-0.109,-19,2026-11-29,True
+Criacao Shinjuku,-0.128,-22,2026-11-28,False
+Montedio Yamagata,-0.13,-23,2026-11-29,True
+Shonan Bellmare,-0.136,-24,2026-11-29,True
+Kyoto Sanga,-0.145,-25,2026-11-28,True
+Parceiro Nagano,-0.149,-26,2026-11-29,False
+Consadole Sapporo,-0.15,-26,2026-11-29,True
+Grulla Morioka,-0.157,-27,2026-11-29,False
+Cerezo Osaka,-0.17,-30,2026-11-28,True
+Tokyo Musashino City,-0.187,-32,2026-11-29,False
+YSCC,-0.188,-33,2026-11-28,False
+Tochigi City,-0.195,-34,2026-11-29,True
+Sagamihara,-0.202,-35,2026-11-29,False
+Reinmeer Aomori,-0.216,-38,2026-11-28,False
+Blaublitz Akita,-0.224,-39,2026-11-29,True
+ThespaKusatsu Gunma,-0.238,-41,2026-11-29,False
+TIAMO Hirakata,-0.243,-42,2026-11-29,False
+VONDS Ichihara,-0.245,-43,2026-11-28,False
+Kataller Toyama,-0.249,-43,2026-11-29,True
+Gainare Tottori,-0.28,-49,2026-11-29,False
+V-Varen Nagasaki,-0.299,-52,2026-11-29,True
+Urayasu,-0.326,-57,2026-11-29,False
+Fujieda MYFC,-0.349,-61,2026-11-29,True
+Albirex Niigata,-0.431,-75,2026-11-29,True
+Ventforet Kofu,-0.431,-75,2026-11-29,True
