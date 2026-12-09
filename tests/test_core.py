@@ -628,3 +628,18 @@ def test_odds_shadow_reads_api_fixtures_in_our_names():
     assert rows[['home', 'away']].values.tolist() == [['JEF United', 'Mito Hollyhock']]
     assert unknown == {'9': 'New Club'}
     assert rows[['mk1', 'mkX', 'mk2']].sum(axis=1).iloc[0] == pytest.approx(1)
+
+
+def test_resolve_winners_replaces_decided_references():
+    from soccermodel.cup import resolve_winners
+    draw = pd.DataFrame({'round': ['R16', 'R16', 'R16', 'R16', 'QF', 'SF'], 'tie': [1, 2, 3, 3, 1, 1],
+                         'leg': [1, 1, 1, 2, 1, 1],
+                         'home': ['A', 'C', 'E', 'F', 'W:R16-1', 'W:QF-1'],
+                         'away': ['B', 'D', 'F', 'E', 'W:R16-2', 'W:R16-3'],
+                         'hg': [1, 2, 2, 2, np.nan, np.nan], 'ag': [2, 2, 0, 0, np.nan, np.nan],
+                         'winner': [np.nan, 'D', np.nan, np.nan, np.nan, np.nan],
+                         'played': [True, True, True, True, False, False]})
+    out = resolve_winners(draw)
+    # R16-1 on score, R16-2 by `winner`, R16-3 level on aggregate (2-2) without a winner stays open
+    assert out.loc[4, ['home', 'away']].tolist() == ['B', 'D']
+    assert out.loc[5, ['home', 'away']].tolist() == ['W:QF-1', 'W:R16-3']

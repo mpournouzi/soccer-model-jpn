@@ -5,7 +5,9 @@ The draw file lists ties as they become known:
     round,tie,leg,date,home,away,hg,ag,hg_90,ag_90,winner
 * Rounds come from config (name, legs, neutral). A round with no rows in the draw file
   is drawn at random from the teams still alive, in every simulation.
-* home/away may refer to an earlier winner as "W:<round>-<tie>", e.g. "W:QF-2".
+* home/away may refer to an earlier winner as "W:<round>-<tie>", e.g. "W:QF-2". Once that tie is
+  decided the reference is replaced by the winner (resolve_winners), so the fixture is priced and its
+  result recognised.
 * Scored legs are used as-is (hg/ag = final score incl. extra time). For a tie that
   ended level and went to penalties, put the team that went through in `winner`.
 * If the first remaining round has no draw rows yet, the teams still alive are
@@ -48,6 +50,41 @@ def alive_from_results(results: pd.DataFrame, prefix: str, season: str, warnings
             continue
         eliminated.add(a if goals[a] < goals[b] else b)
     return sorted(teams - eliminated)
+
+
+def tie_winner(legs: pd.DataFrame):
+    """Winner of a fully played tie: `winner` if given, else the side ahead on aggregate (hg/ag); or None."""
+    if not legs['played'].all():
+        return None
+    named = legs['winner'].dropna() if 'winner' in legs else []
+    if len(named):
+        return named.iloc[0]
+    goals = defaultdict(float)
+    for h, a, hg, ag in legs[['home', 'away', 'hg', 'ag']].itertuples(index=False):
+        goals[h] += hg
+        goals[a] += ag
+    if len(goals) != 2 or len(set(goals.values())) == 1:
+        return None
+    return max(goals, key=goals.get)
+
+
+def resolve_winners(draw: pd.DataFrame) -> pd.DataFrame:
+    """The draw with every "W:<round>-<tie>" whose tie is decided replaced by that tie's winner."""
+    draw = draw.copy()
+    while True:
+        known = {}
+        for (rnd, tie), legs in draw.groupby(['round', 'tie'], sort=False):
+            if not (legs['home'].str.startswith('W:') | legs['away'].str.startswith('W:')).any():
+                w = tie_winner(legs)
+                if w is not None:
+                    known[f'{rnd}-{tie}'] = w
+
+        def swap(t):
+            return known.get(t[2:], t) if t.startswith('W:') else t
+        new = draw[['home', 'away']].apply(lambda col: col.map(swap))
+        if new.equals(draw[['home', 'away']]):
+            return draw
+        draw[['home', 'away']] = new
 
 
 def shootout_win_prob(p_a: float, p_b: float, kicks: int = 5) -> float:
