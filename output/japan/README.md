@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2026-12-09** (18,721 matches). Generated 2026-12-09 16:46 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2026-12-09** (18,721 matches). Generated 2026-12-09 16:55 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 
@@ -280,6 +280,15 @@ HFA 14.8 Elo · draw rate 0.265 (level teams; league average 0.251) · goals/gam
 16 teams in the first remaining round · draw from cup file
 
 Parameters — early: HFA 26.1, draw 0.251, goals 3.02 · late: HFA 39.5, draw 0.263, goals 2.56
+
+### Next matches
+
+| date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026‑12‑23 | Shimizu S-Pulse | Kashima Antlers | 3.75 | 3.6 | 1.9 | 1.95 | 1.75 | 1.006 | 1.55 |
+| 2026‑12‑23 | Yokohama | Yokohama F. Marinos | 3.5 | 3.6 | 1.95 | 1.55 | 2.3 | 1.281 | 1.874 |
+| 2026‑12‑23 | Machida Zelvia | Kashiwa Reysol | 2.2 | 3.5 | 3 | 1.85 | 1.85 | 1.475 | 1.191 |
+| 2026‑12‑23 | Sanfrecce Hiroshima | Gamba Osaka | 1.83 | 3.6 | 3.85 | 1.62 | 2.15 | 1.866 | 1.127 |
 
 ### Outrights
 

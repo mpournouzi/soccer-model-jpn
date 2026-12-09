@@ -1,6 +1,6 @@
 # Odds shadow: live prices corrected by past closing odds
 
-Run 2026-12-06 08:59 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
+Run 2026-12-09 16:55 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
 
 States from 16818 league matches with closing odds (step k 0.3; a state unchanged for 365 days counts as 0). Tilts, fitted offline:
 
@@ -17,10 +17,11 @@ Each side's last price before kick-off, 1X2 log loss on 90-minute results (negat
 
 | competition | matches | live | shadow | change % | se % | market |
 |---|---|---|---|---|---|---|
-| all | 61 | 1.06307 | 1.05598 | -0.67 | 1.53 |  |
+| all | 69 | 1.05455 | 1.04828 | -0.59 | 1.45 |  |
+| emperors_cup | 8 | 0.98954 | 0.98951 | -0.0 | 4.7 |  |
 | j1 | 32 | 1.14029 | 1.14624 | 0.52 | 1.78 |  |
 | j2 | 29 | 0.97786 | 0.95639 | -2.2 | 2.67 |  |
-| with free closing odds | 23 | 1.08748 | 1.09948 |  |  | 1.08999 |
+| with free closing odds | 32 | 1.14029 | 1.14624 |  |  | 1.1314 |
 
 ## Club states
 
@@ -73,13 +74,13 @@ Positive: the closing market has rated the club above the model in its recent ma
 
 | competition | date | home | away | odds1_live | oddsX_live | odds2_live | odds1_shadow | oddsX_shadow | odds2_shadow | prob1_diff | state_home | state_away |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| j1 | 2027-04-24 | Tokyo | Yokohama F. Marinos | 1.9 | 3.6 | 3.6 | 1.53 | 4.15 | 5.75 | 0.1375 | 0.709 | -0.107 |
+| j1 | 2027-04-24 | Tokyo | Yokohama F. Marinos | 2.05 | 3.6 | 3.25 | 1.6 | 4.0 | 5.25 | 0.14 | 0.709 | -0.107 |
+| j1 | 2027-02-20 | Tokyo | V-Varen Nagasaki | 1.61 | 4.0 | 5.0 | 1.33 | 5.0 | 10.0 | 0.138 | 0.709 | -0.237 |
 | j2 | 2027-02-20 | Sagan Tosu | Albirex Niigata | 2.45 | 3.25 | 2.75 | 1.85 | 3.45 | 4.15 | 0.1362 | 0.42 | -0.363 |
-| j1 | 2027-02-20 | Tokyo | V-Varen Nagasaki | 1.57 | 4.0 | 5.25 | 1.3 | 5.25 | 10.0 | 0.1348 | 0.709 | -0.237 |
 | j2 | 2027-05-03 | Sagan Tosu | Blaublitz Akita | 2.05 | 3.3 | 3.45 | 1.62 | 3.75 | 5.5 | 0.1345 | 0.42 | -0.308 |
-| j1 | 2027-03-13 | Tokyo | Cerezo Osaka | 1.72 | 3.8 | 4.3 | 1.42 | 4.5 | 7.25 | 0.13 | 0.709 | -0.104 |
+| j1 | 2027-03-13 | Tokyo | Cerezo Osaka | 1.75 | 3.8 | 4.2 | 1.44 | 4.5 | 7.0 | 0.131 | 0.709 | -0.104 |
 | j2 | 2027-05-03 | Vegalta Sendai | Albirex Niigata | 2.15 | 3.3 | 3.25 | 1.7 | 3.6 | 4.85 | 0.1216 | 0.292 | -0.363 |
 | j2 | 2027-04-10 | Sagan Tosu | Consadole Sapporo | 2.2 | 3.25 | 3.2 | 1.75 | 3.5 | 4.6 | 0.1182 | 0.42 | -0.218 |
-| j1 | 2027-04-10 | Tokyo | Fagiano Okayama | 1.75 | 3.8 | 4.15 | 1.47 | 4.33 | 6.5 | 0.1147 | 0.709 | 0.012 |
-| j1 | 2027-05-09 | Tokyo | Tokyo Verdy | 1.6 | 4.0 | 5.25 | 1.37 | 4.75 | 8.5 | 0.1113 | 0.709 | -0.021 |
-| j1 | 2027-05-29 | Tokyo | Vissel Kobe | 2.15 | 3.6 | 3.05 | 1.75 | 3.8 | 4.25 | 0.1106 | 0.709 | 0.08 |
+| j1 | 2027-04-10 | Tokyo | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.47 | 4.3 | 6.5 | 0.1152 | 0.709 | 0.012 |
+| j1 | 2027-05-09 | Tokyo | Tokyo Verdy | 1.62 | 4.0 | 5.0 | 1.38 | 4.75 | 8.0 | 0.113 | 0.709 | -0.021 |
+| j1 | 2027-05-29 | Tokyo | Vissel Kobe | 2.15 | 3.6 | 3.0 | 1.75 | 3.8 | 4.25 | 0.1106 | 0.709 | 0.08 |
