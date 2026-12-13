@@ -2236,12 +2236,12 @@ Emperor Cup,2015,2015-08-29,Consadole Sapporo,Sapporo University FC,5,1,5,1
 Emperor Cup,2015,2015-08-29,ThespaKusatsu Gunma,Gifu II,1,2,1,2
 Emperor Cup,2015,2015-08-29,Tokushima Vortis,Fagiano Okayama II,7,0,7,0
 Emperor Cup,2015,2015-08-29,Matsumoto Yamaga,Saurcos Fukui,3,0,3,0
-Emperor Cup,2015,2015-08-29,Giravanz Kitakyushu,J.FC Miyazaki,2,1,2,1
+Emperor Cup,2015,2015-08-29,Giravanz Kitakyushu,Veroskronos Tsuno,2,1,2,1
 Emperor Cup,2015,2015-08-29,Roasso Kumamoto,Fukuoka University FC,1,0,1,0
 Emperor Cup,2015,2015-08-29,Tochigi,Ryutsu Keizai University,0,1,0,0
 Emperor Cup,2015,2015-08-29,Mito Hollyhock,Reinmeer Aomori,4,2,4,2
 Emperor Cup,2015,2015-08-29,JEF United,Tokyo Int. University,3,0,3,0
-Emperor Cup,2015,2015-08-29,Tokyo Verdy,JAPAN Sakkakarejji,5,1,5,1
+Emperor Cup,2015,2015-08-29,Tokyo Verdy,Japan Soccer College,5,1,5,1
 Emperor Cup,2015,2015-08-29,Omiya Ardija,Tochigi Uva,4,0,4,0
 Emperor Cup,2015,2015-08-29,Jubilo Iwata,Hokuriku University,1,0,1,0
 Emperor Cup,2015,2015-08-29,Gainare Tottori,Fagiano Okayama,2,1,1,1
@@ -12653,7 +12653,7 @@ JFL,2022,2022-11-13,Nara Club,Matsue City,2,1,2,1
 JFL,2022,2022-11-13,Maruyasu Okazaki,Verspah Oita,2,2,2,2
 JFL,2022,2022-11-13,Tokyo Musashino City,TIAMO Hirakata,4,0,4,0
 JFL,2022,2022-11-13,Honda Lock,Sony Sendai,2,0,2,0
-J2 League,2022,2022-11-13,Kyoto Sanga,Roasso Kumamoto,1,1,1,1
+J1/J2,2022,2022-11-13,Kyoto Sanga,Roasso Kumamoto,1,1,1,1
 J3 League,2022,2022-11-20,Vanraure Hachinohe,Imabari,2,1,2,1
 J3 League,2022,2022-11-20,Fukushima United,Ehime,0,3,0,3
 J3 League,2022,2022-11-20,Iwaki,YSCC,1,1,1,1
@@ -13185,12 +13185,12 @@ Emperor Cup,2023,2023-05-21,Veertien Mie,Gainare Tottori,2,0,2,0
 Emperor Cup,2023,2023-05-21,Biwako Shiga,Azul Claro Numazu,2,1,1,1
 Emperor Cup,2023,2023-05-21,Kataller Toyama,Hokuriku University,2,1,2,1
 Emperor Cup,2023,2023-05-21,Urayasu,Tsukuba University,3,2,3,2
-Emperor Cup,2023,2023-05-21,Beluga Rosso Hamada,Kochi United,1,2,1,1
+Emperor Cup,2023,2023-05-21,Beluga Rosso Iwami,Kochi United,1,2,1,1
 Emperor Cup,2023,2023-05-21,Grulla Morioka,Criacao Shinjuku,4,0,4,0
 Emperor Cup,2023,2023-05-21,Tonan Maebashi,Yamanashi Gakuin,3,4,3,4
-Emperor Cup,2023,2023-05-21,Sagamihara,Tokyo Intl University FC,2,1,1,1
+Emperor Cup,2023,2023-05-21,Sagamihara,Tokyo Int. University,2,1,1,1
 Emperor Cup,2023,2023-05-21,SRC Hiroshima,FC Tokushima,1,3,1,3
-Emperor Cup,2023,2023-05-21,Imabari,Mitsubishi Nagasaki,1,0,1,0
+Emperor Cup,2023,2023-05-21,Imabari,Mitsubishi Heavy Industrial Nagasaki FC,1,0,1,0
 Emperor Cup,2023,2023-05-21,Ryūkyū,Mitsubishi Motors Mizushima FC,2,1,2,1
 J2 League,2023,2023-05-21,Montedio Yamagata,Blaublitz Akita,2,1,2,1
 J2 League,2023,2023-05-21,Omiya Ardija,Vegalta Sendai,1,1,1,1
@@ -14783,7 +14783,7 @@ Emperor Cup,2024,2024-05-26,Grulla Morioka,Hokkaido Tokachi,3,1,3,1
 Emperor Cup,2024,2024-05-26,Fukuyama City,Okinawa SV,3,0,3,0
 Emperor Cup,2024,2024-05-26,Gainare Tottori,Baleine Shimonoseki,1,2,1,1
 Emperor Cup,2024,2024-05-26,Vanraure Hachinohe,Urayasu,2,0,2,0
-Emperor Cup,2024,2024-05-26,Kochi United,Beluga Rosso Hamada,1,0,1,0
+Emperor Cup,2024,2024-05-26,Kochi United,Beluga Rosso Iwami,1,0,1,0
 Emperor Cup,2024,2024-05-26,Mitsubishi Motors Mizushima FC,Kamatamare Sanuki,3,4,2,2
 Emperor Cup,2024,2024-05-26,FC Tokushima,J-Lease FC,0,1,0,0
 Emperor Cup,2024,2024-05-26,Arterivo Wakayama,Japan Soccer College,1,2,1,2
@@ -16320,7 +16320,7 @@ League Cup,2025,2025-05-21,Albirex Niigata,Tokyo Verdy,0,2,0,2
 League Cup,2025,2025-05-21,Yokohama,Machida Zelvia,2,1,1,1
 J1 League,2025,2025-05-21,Yokohama F. Marinos,Vissel Kobe,1,2,1,2
 J1 League,2025,2025-05-21,Kawasaki Frontale,Urawa Reds,2,2,2,2
-Emperor Cup,2025,2025-05-24,J.FC Miyazaki,Gainare Tottori,2,1,2,1
+Emperor Cup,2025,2025-05-24,Veroskronos Tsuno,Gainare Tottori,2,1,2,1
 Emperor Cup,2025,2025-05-24,Nara Club,Niigata University of Health and Welfare FC,3,1,1,1
 Emperor Cup,2025,2025-05-24,Kyoto Sangyo University SC,Moriyama Samurai,3,1,3,1
 Emperor Cup,2025,2025-05-24,Gifu,Toyama Shinjo,3,1,3,1
@@ -16342,10 +16342,10 @@ Emperor Cup,2025,2025-05-25,ThespaKusatsu Gunma,Hosei University,1,0,1,0
 Emperor Cup,2025,2025-05-25,Reinmeer Aomori,Thank Kuriyama,5,0,5,0
 Emperor Cup,2025,2025-05-25,Fukui United,Honda,1,0,1,0
 Emperor Cup,2025,2025-05-25,Veertien Mie,Yamanashi Gakuin,1,0,1,0
-Emperor Cup,2025,2025-05-25,Fukushima United,Tokyo Intl University FC,9,1,9,1
+Emperor Cup,2025,2025-05-25,Fukushima United,Tokyo Int. University,9,1,9,1
 Emperor Cup,2025,2025-05-25,Grulla Morioka,North Asia University,6,0,6,0
 Emperor Cup,2025,2025-05-25,Baleine Shimonoseki,Pacific University,2,1,1,1
-Emperor Cup,2025,2025-05-25,Beluga Rosso Hamada,Giravanz Kitakyushu,0,1,0,1
+Emperor Cup,2025,2025-05-25,Beluga Rosso Iwami,Giravanz Kitakyushu,0,1,0,1
 Emperor Cup,2025,2025-05-25,Fukuyama City,FC Tokushima,2,1,2,1
 Emperor Cup,2025,2025-05-25,Kataller Toyama,Juntendo University,2,1,2,1
 Emperor Cup,2025,2025-05-25,Imabari,Kagoshima United,0,2,0,2
@@ -16456,7 +16456,7 @@ Emperor Cup,2025,2025-06-11,Vegalta Sendai,Kataller Toyama,0,1,0,1
 Emperor Cup,2025,2025-06-11,Kyoto Sanga,Nara Club,1,0,1,0
 Emperor Cup,2025,2025-06-11,Tokyo Verdy,Tochigi,3,1,3,1
 Emperor Cup,2025,2025-06-11,Sagan Tosu,Ehime,1,0,1,0
-Emperor Cup,2025,2025-06-11,Nagoya Grampus,J.FC Miyazaki,3,0,3,0
+Emperor Cup,2025,2025-06-11,Nagoya Grampus,Veroskronos Tsuno,3,0,3,0
 Emperor Cup,2025,2025-06-11,JEF United,Roasso Kumamoto,1,2,1,1
 J1 League,2025,2025-06-14,Shonan Bellmare,Machida Zelvia,1,2,1,2
 J1 League,2025,2025-06-14,Kashima Antlers,Sanfrecce Hiroshima,1,1,1,1
@@ -17961,7 +17961,7 @@ Emperor Cup,2026-27,2026-08-19,Ryutsu Keizai University,Criacao Shinjuku,1,2,1,1
 Emperor Cup,2026-27,2026-08-19,Senshu University,Tsukuba University,2,1,2,1
 Emperor Cup,2026-27,2026-08-19,Fukushima United,Oyama,7,0,7,0
 Emperor Cup,2026-27,2026-08-19,Kanazawa Seiryo Uni,Kyoto Sangyo University SC,1,4,1,4
-Emperor Cup,2026-27,2026-08-19,Yamanashi Gakuin,Tokyo Intl University FC,1,0,1,0
+Emperor Cup,2026-27,2026-08-19,Yamanashi Gakuin,Tokyo Int. University,1,0,1,0
 Emperor Cup,2026-27,2026-08-19,Gifu,Toyama Shinjo,3,1,3,1
 Emperor Cup,2026-27,2026-08-19,Kagoshima United,Renofa Yamaguchi,2,1,2,1
 Emperor Cup,2026-27,2026-08-19,SRC Hiroshima,Maruyasu Okazaki,1,6,1,6
