@@ -584,7 +584,7 @@ Emperor Cup,2014,2014-07-05,Fukuoka University FC,Kochi University,2,1,2,1
 Emperor Cup,2014,2014-07-05,Yamanashi Gakuin,Meiji University FC,0,2,0,2
 Emperor Cup,2014,2014-07-05,Tochigi Uva,Kwansei Gakuin University SC,1,2,1,2
 Emperor Cup,2014,2014-07-05,Arterivo Wakayama,Fujieda MYFC,2,4,2,2
-Emperor Cup,2014,2014-07-05,Veertien Mie,Kyoto Sanga,2,1,1,1
+Emperor Cup,2014,2014-07-05,Veertien Mie,Kyoto Sangyo University SC,2,1,1,1
 Emperor Cup,2014,2014-07-05,Nara Club,Fukushima United,3,1,3,1
 Emperor Cup,2014,2014-07-05,Biwako Seikei Sport College FC,Gifu Keizai University,7,0,7,0
 Emperor Cup,2014,2014-07-05,Osaka,Zweigen Kanazawa,0,5,0,5
@@ -823,7 +823,7 @@ Emperor Cup,2014,2014-08-20,Nagoya Grampus,Kyoto Sanga,4,0,4,0
 Emperor Cup,2014,2014-08-20,Urawa Reds,ThespaKusatsu Gunma,1,2,1,2
 Emperor Cup,2014,2014-08-20,Omiya Ardija,Shonan Bellmare,2,1,2,1
 Emperor Cup,2014,2014-08-20,Kawasaki Frontale,Ehime,0,1,0,1
-Emperor Cup,2014,2014-08-20,Kashiwa Reysol,JEF United,1,2,1,1
+Emperor Cup,2014,2014-08-20,Kashiwa Reysol,JEF United,1,2,0,0
 Emperor Cup,2014,2014-08-20,Ventforet Kofu,Kwansei Gakuin University SC,2,1,2,1
 Emperor Cup,2014,2014-08-20,Sagan Tosu,Oita Trinita,3,1,3,1
 Emperor Cup,2014,2014-08-20,Sony Sendai,Montedio Yamagata,0,1,0,1
@@ -1137,7 +1137,7 @@ J1 League,2014,2014-10-22,Shimizu S-Pulse,Albirex Niigata,2,1,2,1
 J1 League,2014,2014-10-22,Nagoya Grampus,Vegalta Sendai,0,0,0,0
 J1 League,2014,2014-10-22,Cerezo Osaka,Tokushima Vortis,3,1,3,1
 J1 League,2014,2014-10-22,Vissel Kobe,Kashima Antlers,0,0,0,0
-J3 League,2014,2014-10-23,Fukushima United,Fujieda MYFC,2,3,2,3
+J3 League,2014,2014-10-26,Fukushima United,Fujieda MYFC,2,3,2,3
 J3 League,2014,2014-10-25,Ryūkyū,Grulla Morioka,1,1,1,1
 JFL,2014,2014-10-25,Sony Sendai,Tochigi Uva,2,1,2,1
 JFL,2014,2014-10-25,Tokyo Musashino City,Biwako Shiga,2,1,2,1
@@ -1283,6 +1283,7 @@ J1 League,2014,2014-11-29,Ventforet Kofu,Tokyo,0,0,0,0
 J1 League,2014,2014-11-29,Nagoya Grampus,Omiya Ardija,2,1,2,1
 JFL,2014,2014-11-29,Sagawa Printing Kyoto SC,Honda,2,3,2,3
 J2 League,2014,2014-11-30,Jubilo Iwata,Montedio Yamagata,1,2,1,2
+J2/J3,2014,2014-11-30,Parceiro Nagano,Kamatamare Sanuki,0,0,0,0
 J1 League,2014,2014-12-06,Kashima Antlers,Sagan Tosu,0,1,0,1
 J1 League,2014,2014-12-06,Urawa Reds,Nagoya Grampus,1,2,1,2
 J1 League,2014,2014-12-06,Omiya Ardija,Cerezo Osaka,2,0,2,0
@@ -1292,6 +1293,7 @@ J1 League,2014,2014-12-06,Vissel Kobe,Kawasaki Frontale,1,2,1,2
 J1 League,2014,2014-12-06,Sanfrecce Hiroshima,Vegalta Sendai,2,0,2,0
 J1 League,2014,2014-12-06,Tokushima Vortis,Gamba Osaka,0,0,0,0
 J2 League,2014,2014-12-07,JEF United,Montedio Yamagata,0,1,0,1
+J2/J3,2014,2014-12-07,Kamatamare Sanuki,Parceiro Nagano,1,0,1,0
 J1 League,2014,2014-12-08,Albirex Niigata,Kashiwa Reysol,0,2,0,2
 Emperor Cup Final,2014,2014-12-13,Gamba Osaka,Montedio Yamagata,3,1,3,1
 Super Cup,2015,2015-02-28,Gamba Osaka,Urawa Reds,2,0,2,0
@@ -2229,7 +2231,7 @@ Emperor Cup,2015,2015-08-29,Maruyasu Okazaki,Toin University of Yokohama FC,1,4,
 Emperor Cup,2015,2015-08-29,Matsue City,Kagoshima United,1,0,1,0
 Emperor Cup,2015,2015-08-29,Nara Club,Fujieda MYFC,0,1,0,0
 Emperor Cup,2015,2015-08-29,Yokkaichi University FC,Verspah Oita,1,6,1,6
-Emperor Cup,2015,2015-08-29,Nirasaki Astros,Juntendo University,0,2,0,2
+Emperor Cup,2015,2015-08-29,Nirasaki Astros,Juntendo University,0,3,0,3
 Emperor Cup,2015,2015-08-29,Consadole Sapporo,Sapporo University FC,5,1,5,1
 Emperor Cup,2015,2015-08-29,ThespaKusatsu Gunma,Gifu II,1,2,1,2
 Emperor Cup,2015,2015-08-29,Tokushima Vortis,Fagiano Okayama II,7,0,7,0
@@ -2256,16 +2258,16 @@ J1 League,2015,2015-08-29,Sanfrecce Hiroshima,Nagoya Grampus,5,2,5,2
 Emperor Cup,2015,2015-08-30,Blaublitz Akita,Fukushima United,3,0,3,0
 Emperor Cup,2015,2015-08-30,Gifu,Kwansei Gakuin University SC,2,1,1,1
 Emperor Cup,2015,2015-08-30,Grulla Morioka,Machida Zelvia,0,3,0,3
-Emperor Cup,2015,2015-08-30,Vanraure Hachinohe,Sony Sendai,0,1,0,1
-Emperor Cup,2015,2015-08-30,Zweigen Kanazawa,Imabari,6,3,3,3
+Emperor Cup,2015,2015-08-30,Vanraure Hachinohe,Sendai University,0,1,0,1
+Emperor Cup,2015,2015-08-30,Zweigen Kanazawa,Imabari,6,3,2,2
 Emperor Cup,2015,2015-08-30,Hiroshima University,University of Tokushima,2,0,2,0
 Emperor Cup,2015,2015-08-30,Avispa Fukuoka,Tokai University Kumamoto FC,3,0,3,0
 Emperor Cup,2015,2015-08-30,Parceiro Nagano,Renofa Yamaguchi,1,0,1,0
 Emperor Cup,2015,2015-08-30,Toyama Shinjo,Ryūkyū,0,5,0,5
-Emperor Cup,2015,2015-08-30,Kyoto Sanga,Ritsumeikan University SC,3,2,2,2
+Emperor Cup,2015,2015-08-30,Kyoto Sanga,Ritsumeikan University SC,3,2,1,1
 Emperor Cup,2015,2015-08-30,Yokohama,Tonan Maebashi,3,0,3,0
 Emperor Cup,2015,2015-08-30,Ehime,Tadotsu,1,0,1,0
-Emperor Cup,2015,2015-08-30,Kamatamare Sanuki,Kochi United,1,0,1,0
+Emperor Cup,2015,2015-08-30,Kamatamare Sanuki,Kochi University,1,0,1,0
 J1 League,2015,2015-08-30,Kashiwa Reysol,Ventforet Kofu,2,2,2,2
 J1 League,2015,2015-08-30,Gamba Osaka,Shonan Bellmare,1,0,1,0
 League Cup QF,2015,2015-09-02,Albirex Niigata,Urawa Reds,5,0,5,0
@@ -2286,12 +2288,12 @@ Emperor Cup,2015,2015-09-05,Sagan Tosu,Verspah Oita,4,0,4,0
 Emperor Cup,2015,2015-09-05,Montedio Yamagata,Kamatamare Sanuki,3,1,3,1
 Emperor Cup,2015,2015-09-05,Kawasaki Frontale,Matsue City,3,0,3,0
 J3 League,2015,2015-09-05,YSCC,Machida Zelvia,0,2,0,2
-Emperor Cup,2015,2015-09-06,Vegalta Sendai,Sony Sendai,3,2,3,2
+Emperor Cup,2015,2015-09-06,Vegalta Sendai,Sendai University,3,2,3,2
 Emperor Cup,2015,2015-09-06,Omiya Ardija,Tokyo Verdy,3,1,3,1
 Emperor Cup,2015,2015-09-06,JEF United,Gifu,1,0,1,0
 Emperor Cup,2015,2015-09-06,Kyoto Sanga,Ryutsu Keizai University,4,0,4,0
 League Cup QF,2015,2015-09-06,Urawa Reds,Albirex Niigata,3,0,3,0
-League Cup QF,2015,2015-09-06,Nagoya Grampus,Gamba Osaka,1,2,1,1
+League Cup QF,2015,2015-09-06,Nagoya Grampus,Gamba Osaka,2,3,1,1
 League Cup QF,2015,2015-09-06,Vissel Kobe,Kashiwa Reysol,2,3,2,3
 League Cup QF,2015,2015-09-06,Kashima Antlers,Tokyo,3,0,3,0
 J3 League,2015,2015-09-06,Sagamihara,Grulla Morioka,2,2,2,2
@@ -2465,7 +2467,7 @@ J2 League,2015,2015-10-10,Tokyo Verdy,Fagiano Okayama,1,1,1,1
 J2 League,2015,2015-10-10,Cerezo Osaka,Giravanz Kitakyushu,1,0,1,0
 J2 League,2015,2015-10-10,Tokushima Vortis,ThespaKusatsu Gunma,0,1,0,1
 J2 League,2015,2015-10-10,Avispa Fukuoka,JEF United,1,0,1,0
-Emperor Cup,2015,2015-10-11,Yokohama F. Marinos,Biwako Shiga,3,1,1,1
+Emperor Cup,2015,2015-09-06,Yokohama F. Marinos,Biwako Shiga,3,1,1,1
 League Cup SF,2015,2015-10-11,Gamba Osaka,Albirex Niigata,2,0,2,0
 League Cup SF,2015,2015-10-11,Kashima Antlers,Vissel Kobe,4,1,4,1
 J3 League,2015,2015-10-11,Blaublitz Akita,Parceiro Nagano,1,1,1,1
@@ -2672,16 +2674,18 @@ J3 League,2015,2015-11-23,Parceiro Nagano,Machida Zelvia,1,1,1,1
 J3 League,2015,2015-11-23,Fujieda MYFC,YSCC,2,3,2,3
 J3 League,2015,2015-11-23,Gainare Tottori,Renofa Yamaguchi,2,2,2,2
 J3 League,2015,2015-11-23,Ryūkyū,Kataller Toyama,1,1,1,1
-J1 League,2015,2015-11-28,Urawa Reds,Gamba Osaka,1,3,1,3
+J1 League,2015,2015-11-28,Urawa Reds,Gamba Osaka,1,3,1,1
 J2 League,2015,2015-11-29,Cerezo Osaka,Ehime,0,0,0,0
 J2 League,2015,2015-11-29,Avispa Fukuoka,V-Varen Nagasaki,1,0,1,0
 JFL,2015,2015-11-29,Vanraure Hachinohe,Sony Sendai,1,0,1,0
+J2/J3,2015,2015-11-29,Machida Zelvia,Oita Trinita,2,1,2,1
 J1 League,2015,2015-12-02,Gamba Osaka,Sanfrecce Hiroshima,2,3,2,3
 J1 League,2015,2015-12-05,Sanfrecce Hiroshima,Gamba Osaka,1,1,1,1
 JFL,2015,2015-12-05,Sony Sendai,Vanraure Hachinohe,1,0,1,0
 J2 League,2015,2015-12-06,Avispa Fukuoka,Cerezo Osaka,1,1,1,1
+J2/J3,2015,2015-12-06,Oita Trinita,Machida Zelvia,0,1,0,1
 Emperor Cup QF,2015,2015-12-26,Vissel Kobe,Urawa Reds,0,3,0,3
-Emperor Cup QF,2015,2015-12-26,Vegalta Sendai,Kashiwa Reysol,3,4,3,3
+Emperor Cup QF,2015,2015-12-26,Vegalta Sendai,Kashiwa Reysol,3,4,2,2
 Emperor Cup QF,2015,2015-12-26,Gamba Osaka,Sagan Tosu,3,1,3,1
 Emperor Cup QF,2015,2015-12-26,Tokyo,Sanfrecce Hiroshima,1,2,1,1
 Emperor Cup SF,2015,2015-12-29,Urawa Reds,Kashiwa Reysol,1,0,0,0
@@ -3640,7 +3644,7 @@ Emperor Cup,2016,2016-08-27,SRC Hiroshima,Ehime,0,4,0,4
 Emperor Cup,2016,2016-08-27,Tokai Gakuen University FC,Suzuka Point Getters,1,2,1,1
 Emperor Cup,2016,2016-08-27,Parceiro Nagano,Hokuriku University,5,0,5,0
 Emperor Cup,2016,2016-08-27,Kataller Toyama,Niigata University of Health and Welfare FC,1,0,1,0
-Emperor Cup,2016,2016-08-27,Tochigi Uva,Yamanashi Gakuin,0,1,0,0
+Emperor Cup,2016,2016-08-27,Tochigi Uva,Yamanashi Gakuin,1,2,0,0
 Emperor Cup,2016,2016-08-27,Machida Zelvia,Kanagawa University,0,1,0,1
 Emperor Cup,2016,2016-08-27,Oita Trinita,MD Nagasaki,3,0,3,0
 Emperor Cup,2016,2016-08-27,JEF United,Hokkaido University,5,0,5,0
@@ -3702,7 +3706,7 @@ League Cup QF,2016,2016-09-04,Gamba Osaka,Sanfrecce Hiroshima,6,3,6,3
 League Cup QF,2016,2016-09-04,Urawa Reds,Vissel Kobe,4,0,4,0
 League Cup QF,2016,2016-09-04,Avispa Fukuoka,Tokyo,0,2,0,2
 Emperor Cup,2016,2016-09-07,Omiya Ardija,Gainare Tottori,1,0,1,0
-Emperor Cup,2016,2016-09-07,Avispa Fukuoka,Renofa Yamaguchi,2,3,2,2
+Emperor Cup,2016,2016-09-07,Avispa Fukuoka,Renofa Yamaguchi,2,3,1,1
 Emperor Cup,2016,2016-09-07,Yokohama F. Marinos,Fukushima United,2,0,0,0
 Emperor Cup,2016,2016-09-07,Vissel Kobe,Suzuka Point Getters,7,1,7,1
 J2 League,2016,2016-09-07,V-Varen Nagasaki,Mito Hollyhock,1,1,1,1
@@ -4024,7 +4028,7 @@ Emperor Cup,2016,2016-11-12,Kashiwa Reysol,Shonan Bellmare,1,3,1,3
 Emperor Cup,2016,2016-11-12,Kashima Antlers,Vissel Kobe,2,1,2,1
 Emperor Cup,2016,2016-11-12,Yokohama F. Marinos,Albirex Niigata,1,0,1,0
 Emperor Cup,2016,2016-11-12,Sagan Tosu,Sanfrecce Hiroshima,0,3,0,3
-Emperor Cup,2016,2016-11-12,Kawasaki Frontale,Urawa Reds,4,3,3,3
+Emperor Cup,2016,2016-11-12,Kawasaki Frontale,Urawa Reds,4,3,2,2
 J2 League,2016,2016-11-12,JEF United,Consadole Sapporo,1,2,1,2
 J2 League,2016,2016-11-12,Yokohama,Zweigen Kanazawa,0,0,0,0
 J2 League,2016,2016-11-12,Renofa Yamaguchi,Montedio Yamagata,2,2,2,2
@@ -4075,13 +4079,15 @@ J1 League,2016,2016-11-23,Kawasaki Frontale,Kashima Antlers,0,1,0,1
 JFL,2016,2016-11-26,Ryutsu Keizai Dragons,Honda,2,2,2,2
 J2 League,2016,2016-11-27,Matsumoto Yamaga,Fagiano Okayama,1,2,1,2
 J2 League,2016,2016-11-27,Cerezo Osaka,Kyoto Sanga,1,1,1,1
+J2/J3,2016,2016-11-27,Tochigi,Zweigen Kanazawa,0,1,0,1
 J1 League,2016,2016-11-29,Kashima Antlers,Urawa Reds,0,1,0,1
 J1 League,2016,2016-12-03,Urawa Reds,Kashima Antlers,1,2,1,2
 J2 League,2016,2016-12-04,Cerezo Osaka,Fagiano Okayama,1,0,1,0
 JFL,2016,2016-12-04,Honda,Ryutsu Keizai Dragons,1,0,1,0
+J2/J3,2016,2016-12-04,Zweigen Kanazawa,Tochigi,2,0,2,0
 Emperor Cup QF,2016,2016-12-24,Yokohama F. Marinos,Gamba Osaka,2,1,2,1
 Emperor Cup QF,2016,2016-12-24,Kashima Antlers,Sanfrecce Hiroshima,1,0,1,0
-Emperor Cup QF,2016,2016-12-24,Omiya Ardija,Shonan Bellmare,4,2,2,2
+Emperor Cup QF,2016,2016-12-24,Omiya Ardija,Shonan Bellmare,4,2,1,1
 Emperor Cup QF,2016,2016-12-24,Tokyo,Kawasaki Frontale,1,2,1,2
 Emperor Cup SF,2016,2016-12-29,Yokohama F. Marinos,Kashima Antlers,0,2,0,2
 Emperor Cup SF,2016,2016-12-29,Omiya Ardija,Kawasaki Frontale,0,1,0,1
@@ -4362,7 +4368,7 @@ J2 League,2017,2017-04-22,Shonan Bellmare,Oita Trinita,0,1,0,1
 J2 League,2017,2017-04-22,Yokohama,JEF United,4,0,4,0
 Emperor Cup,2017,2017-04-23,Giravanz Kitakyushu,Aruverio Takamatsu,10,0,10,0
 Emperor Cup,2017,2017-04-23,Nirasaki Astros,Urayasu,1,5,1,5
-Emperor Cup,2017,2017-04-23,Ryūkyū,Imabari,4,5,4,4
+Emperor Cup,2017,2017-04-23,Ryūkyū,Imabari,5,6,4,4
 Emperor Cup,2017,2017-04-23,Verspah Oita,Kochi United,2,1,2,1
 Emperor Cup,2017,2017-04-23,Honda,Biwako Seikei Sport College FC,3,1,1,1
 Emperor Cup,2017,2017-04-23,Grulla Morioka,Sony Sendai,2,0,2,0
@@ -4738,7 +4744,7 @@ Emperor Cup,2017,2017-06-21,Tokyo,Parceiro Nagano,1,2,1,1
 Emperor Cup,2017,2017-06-21,Fagiano Okayama,Imabari,1,0,0,0
 Emperor Cup,2017,2017-06-21,Gamba Osaka,Verspah Oita,3,0,3,0
 Emperor Cup,2017,2017-06-21,JEF United,Tokyo Verdy,1,0,1,0
-Emperor Cup,2017,2017-06-21,Jubilo Iwata,Honda,3,2,2,2
+Emperor Cup,2017,2017-06-21,Jubilo Iwata,Honda,3,2,1,1
 Emperor Cup,2017,2017-06-21,Shonan Bellmare,Kokushikan University SC,1,0,0,0
 Emperor Cup,2017,2017-06-21,Omiya Ardija,Tonan Maebashi,3,0,3,0
 Emperor Cup,2017,2017-06-21,Ehime,Kamatamare Sanuki,2,1,2,1
@@ -4853,14 +4859,14 @@ Emperor Cup,2017,2017-07-12,Sanfrecce Hiroshima,Gifu,2,1,2,1
 Emperor Cup,2017,2017-07-12,Kawasaki Frontale,ThespaKusatsu Gunma,4,0,4,0
 Emperor Cup,2017,2017-07-12,Yokohama F. Marinos,Azul Claro Numazu,4,2,4,2
 Emperor Cup,2017,2017-07-12,Vissel Kobe,Zweigen Kanazawa,3,1,3,1
-Emperor Cup,2017,2017-07-12,Albirex Niigata,Cerezo Osaka,2,3,2,2
+Emperor Cup,2017,2017-07-12,Albirex Niigata,Cerezo Osaka,2,3,1,1
 Emperor Cup,2017,2017-07-12,Jubilo Iwata,Shonan Bellmare,4,1,4,1
 Emperor Cup,2017,2017-07-12,Gamba Osaka,JEF United,2,0,2,0
 Emperor Cup,2017,2017-07-12,Parceiro Nagano,Fagiano Okayama,1,0,1,0
 Emperor Cup,2017,2017-07-12,Kashiwa Reysol,Oita Trinita,2,0,2,0
 Emperor Cup,2017,2017-07-12,Iwaki,Shimizu S-Pulse,0,2,0,2
 Emperor Cup,2017,2017-07-12,Kashima Antlers,Montedio Yamagata,5,0,5,0
-Emperor Cup,2017,2017-07-12,Omiya Ardija,Ehime,3,2,2,2
+Emperor Cup,2017,2017-07-12,Omiya Ardija,Ehime,3,2,1,1
 Emperor Cup,2017,2017-07-12,Tsukuba University,Avispa Fukuoka,2,1,2,1
 J2 League,2017,2017-07-15,Kamatamare Sanuki,Renofa Yamaguchi,1,3,1,3
 J2 League,2017,2017-07-15,Yokohama,Gifu,1,0,1,0
@@ -4946,7 +4952,7 @@ JFL,2017,2017-07-30,Osaka,Ryutsu Keizai Dragons,3,3,3,3
 JFL,2017,2017-07-30,Tochigi Uva,Urayasu,0,0,0,0
 JFL,2017,2017-07-30,Biwako Shiga,Imabari,3,2,3,2
 JFL,2017,2017-07-30,Veertien Mie,Tokyo Musashino City,1,4,1,4
-Emperor Cup,2017,2017-08-02,Vanraure Hachinohe,Nagoya Grampus,1,2,1,2
+Emperor Cup,2017,2017-07-12,Vanraure Hachinohe,Nagoya Grampus,1,2,1,2
 J1 League,2017,2017-08-05,Ventforet Kofu,Gamba Osaka,1,0,1,0
 J1 League,2017,2017-08-05,Kashima Antlers,Vegalta Sendai,2,0,2,0
 J1 League,2017,2017-08-05,Urawa Reds,Omiya Ardija,2,2,2,2
@@ -5246,8 +5252,8 @@ J3 League,2017,2017-10-01,Fukushima United,Parceiro Nagano,2,0,2,0
 J3 League,2017,2017-10-01,Kataller Toyama,Tochigi,1,2,1,2
 J3 League,2017,2017-10-01,Azul Claro Numazu,YSCC,1,1,1,1
 J3 League,2017,2017-10-01,Giravanz Kitakyushu,Sagamihara,3,0,3,0
-J3 League,2017,2017-10-01,FC Tokyo U23,Grulla Morioka,1,6,1,6
-J3 League,2017,2017-10-01,Gamba Osaka U23,Fujieda MYFC,3,1,3,1
+J3 League,2017,2017-10-01,FC Tokyo U23,Grulla Morioka,3,1,3,1
+J3 League,2017,2017-10-01,Gamba Osaka U23,Fujieda MYFC,1,6,1,6
 League Cup SF,2017,2017-10-04,Cerezo Osaka,Gamba Osaka,2,2,2,2
 League Cup SF,2017,2017-10-04,Vegalta Sendai,Kawasaki Frontale,3,2,3,2
 J2 League,2017,2017-10-07,Matsumoto Yamaga,Roasso Kumamoto,1,0,1,0
@@ -5356,24 +5362,24 @@ Emperor Cup QF,2017,2017-10-25,Vissel Kobe,Kashima Antlers,2,1,1,1
 Emperor Cup QF,2017,2017-10-25,Cerezo Osaka,Omiya Ardija,2,0,2,0
 Emperor Cup QF,2017,2017-10-25,Yokohama F. Marinos,Jubilo Iwata,1,0,1,0
 Emperor Cup QF,2017,2017-10-25,Kawasaki Frontale,Kashiwa Reysol,0,1,0,1
-J3 League,2017,2017-10-27,Tochigi,Fujieda MYFC,0,0,0,0
-J3 League,2017,2017-10-27,YSCC,Kagoshima United,4,1,4,1
-J3 League,2017,2017-10-27,Sagamihara,Kataller Toyama,3,2,3,2
-J3 League,2017,2017-10-27,Parceiro Nagano,Blaublitz Akita,1,2,1,2
-J3 League,2017,2017-10-27,Azul Claro Numazu,Cerezo Osaka U23,1,0,1,0
-J3 League,2017,2017-10-27,Gainare Tottori,Ryūkyū,2,3,2,3
-J3 League,2017,2017-10-27,FC Tokyo U23,Fukushima United,1,1,1,1
-J3 League,2017,2017-10-27,Gamba Osaka U23,Giravanz Kitakyushu,2,2,2,2
-J1 League,2017,2017-10-28,Cerezo Osaka,Omiya Ardija,2,1,2,1
-J1 League,2017,2017-10-28,Consadole Sapporo,Kashima Antlers,1,2,1,2
-J2 League,2017,2017-10-28,Montedio Yamagata,Ehime,2,2,2,2
+J3 League,2017,2017-10-29,Tochigi,Fujieda MYFC,0,0,0,0
+J3 League,2017,2017-10-28,YSCC,Kagoshima United,4,1,4,1
+J3 League,2017,2017-10-29,Sagamihara,Kataller Toyama,3,2,3,2
+J3 League,2017,2017-10-29,Parceiro Nagano,Blaublitz Akita,1,2,1,2
+J3 League,2017,2017-10-29,Azul Claro Numazu,Cerezo Osaka U23,1,0,1,0
+J3 League,2017,2017-10-29,Gainare Tottori,Ryūkyū,2,3,2,3
+J3 League,2017,2017-10-28,FC Tokyo U23,Fukushima United,1,1,1,1
+J3 League,2017,2017-10-30,Gamba Osaka U23,Giravanz Kitakyushu,2,2,2,2
+J1 League,2017,2017-10-29,Cerezo Osaka,Omiya Ardija,2,1,2,1
+J1 League,2017,2017-10-29,Consadole Sapporo,Kashima Antlers,1,2,1,2
+J2 League,2017,2017-10-29,Montedio Yamagata,Ehime,2,2,2,2
 J2 League,2017,2017-10-28,Tokyo Verdy,Avispa Fukuoka,0,0,0,0
-J2 League,2017,2017-10-28,Machida Zelvia,Kamatamare Sanuki,1,1,1,1
-J2 League,2017,2017-10-28,Shonan Bellmare,Fagiano Okayama,1,1,1,1
-J2 League,2017,2017-10-28,Matsumoto Yamaga,Gifu,2,1,2,1
-J2 League,2017,2017-10-28,Nagoya Grampus,ThespaKusatsu Gunma,4,2,4,2
+J2 League,2017,2017-10-29,Machida Zelvia,Kamatamare Sanuki,1,1,1,1
+J2 League,2017,2017-10-29,Shonan Bellmare,Fagiano Okayama,1,1,1,1
+J2 League,2017,2017-10-29,Matsumoto Yamaga,Gifu,2,1,2,1
+J2 League,2017,2017-10-29,Nagoya Grampus,ThespaKusatsu Gunma,4,2,4,2
 J2 League,2017,2017-10-28,Kyoto Sanga,Yokohama,2,2,2,2
-J2 League,2017,2017-10-28,Renofa Yamaguchi,Zweigen Kanazawa,0,1,0,1
+J2 League,2017,2017-10-29,Renofa Yamaguchi,Zweigen Kanazawa,0,1,0,1
 J2 League,2017,2017-10-28,Tokushima Vortis,Mito Hollyhock,2,3,2,3
 J2 League,2017,2017-10-28,Roasso Kumamoto,V-Varen Nagasaki,0,2,0,2
 J2 League,2017,2017-10-28,Oita Trinita,JEF United,1,2,1,2
@@ -5393,25 +5399,25 @@ JFL,2017,2017-10-29,Verspah Oita,Vanraure Hachinohe,2,3,2,3
 JFL,2017,2017-10-29,Tochigi Uva,Veertien Mie,0,0,0,0
 JFL,2017,2017-10-29,Imabari,Honda Lock,2,2,2,2
 League Cup Final,2017,2017-11-04,Cerezo Osaka,Kawasaki Frontale,2,0,2,0
-J2 League,2017,2017-11-04,Mito Hollyhock,V-Varen Nagasaki,0,2,0,2
-J2 League,2017,2017-11-04,ThespaKusatsu Gunma,Kyoto Sanga,1,1,1,1
-J2 League,2017,2017-11-04,JEF United,Machida Zelvia,2,1,2,1
-J2 League,2017,2017-11-04,Tokyo Verdy,Renofa Yamaguchi,1,2,1,2
-J2 League,2017,2017-11-04,Yokohama,Roasso Kumamoto,2,0,2,0
-J2 League,2017,2017-11-04,Zweigen Kanazawa,Gifu,1,1,1,1
-J2 League,2017,2017-11-04,Fagiano Okayama,Nagoya Grampus,0,1,0,1
-J2 League,2017,2017-11-04,Kamatamare Sanuki,Matsumoto Yamaga,1,1,1,1
-J2 League,2017,2017-11-04,Ehime,Tokushima Vortis,1,3,1,3
-J2 League,2017,2017-11-04,Avispa Fukuoka,Shonan Bellmare,2,1,2,1
-J2 League,2017,2017-11-04,Oita Trinita,Montedio Yamagata,1,1,1,1
-J3 League,2017,2017-11-04,Kataller Toyama,Blaublitz Akita,0,4,0,4
-J3 League,2017,2017-11-04,Fujieda MYFC,Parceiro Nagano,4,2,4,2
-J3 League,2017,2017-11-04,Azul Claro Numazu,Sagamihara,0,0,0,0
-J3 League,2017,2017-11-04,Giravanz Kitakyushu,Tochigi,3,2,3,2
-J3 League,2017,2017-11-04,Kagoshima United,Grulla Morioka,1,0,1,0
-J3 League,2017,2017-11-04,Ryūkyū,YSCC,2,1,2,1
-J3 League,2017,2017-11-04,Gamba Osaka U23,FC Tokyo U23,4,3,4,3
-J3 League,2017,2017-11-04,Cerezo Osaka U23,Gainare Tottori,2,0,2,0
+J2 League,2017,2017-11-05,Mito Hollyhock,V-Varen Nagasaki,0,2,0,2
+J2 League,2017,2017-11-05,ThespaKusatsu Gunma,Kyoto Sanga,1,1,1,1
+J2 League,2017,2017-11-05,JEF United,Machida Zelvia,2,1,2,1
+J2 League,2017,2017-11-05,Tokyo Verdy,Renofa Yamaguchi,1,2,1,2
+J2 League,2017,2017-11-05,Yokohama,Roasso Kumamoto,2,0,2,0
+J2 League,2017,2017-11-05,Zweigen Kanazawa,Gifu,1,1,1,1
+J2 League,2017,2017-11-05,Fagiano Okayama,Nagoya Grampus,0,1,0,1
+J2 League,2017,2017-11-05,Kamatamare Sanuki,Matsumoto Yamaga,1,1,1,1
+J2 League,2017,2017-11-05,Ehime,Tokushima Vortis,1,3,1,3
+J2 League,2017,2017-11-05,Avispa Fukuoka,Shonan Bellmare,2,1,2,1
+J2 League,2017,2017-11-05,Oita Trinita,Montedio Yamagata,1,1,1,1
+J3 League,2017,2017-11-05,Kataller Toyama,Blaublitz Akita,0,4,0,4
+J3 League,2017,2017-11-05,Fujieda MYFC,Parceiro Nagano,4,2,4,2
+J3 League,2017,2017-11-05,Azul Claro Numazu,Sagamihara,0,0,0,0
+J3 League,2017,2017-11-05,Giravanz Kitakyushu,Tochigi,3,2,3,2
+J3 League,2017,2017-11-05,Kagoshima United,Grulla Morioka,1,0,1,0
+J3 League,2017,2017-11-05,Ryūkyū,YSCC,2,1,2,1
+J3 League,2017,2017-11-05,Gamba Osaka U23,FC Tokyo U23,4,3,4,3
+J3 League,2017,2017-11-05,Cerezo Osaka U23,Gainare Tottori,2,0,2,0
 JFL,2017,2017-11-04,Imabari,Ryutsu Keizai Dragons,7,2,7,2
 JFL,2017,2017-11-05,Sony Sendai,Tochigi Uva,7,0,7,0
 JFL,2017,2017-11-05,Vanraure Hachinohe,Tokyo Musashino City,1,0,1,0
@@ -5421,25 +5427,25 @@ JFL,2017,2017-11-05,Urayasu,Verspah Oita,1,0,1,0
 JFL,2017,2017-11-05,Maruyasu Okazaki,Biwako Shiga,2,1,2,1
 JFL,2017,2017-11-05,Veertien Mie,Honda Lock,1,2,1,2
 J2 League,2017,2017-11-08,Ehime,Kyoto Sanga,0,2,0,2
-J2 League,2017,2017-11-10,Mito Hollyhock,Montedio Yamagata,0,1,0,1
-J2 League,2017,2017-11-10,Machida Zelvia,Renofa Yamaguchi,0,1,0,1
-J2 League,2017,2017-11-10,Yokohama,Fagiano Okayama,1,1,1,1
-J2 League,2017,2017-11-10,Nagoya Grampus,JEF United,0,3,0,3
-J2 League,2017,2017-11-10,Gifu,Shonan Bellmare,1,1,1,1
-J2 League,2017,2017-11-10,Kyoto Sanga,Tokyo Verdy,0,1,0,1
-J2 League,2017,2017-11-10,Tokushima Vortis,Oita Trinita,1,0,1,0
-J2 League,2017,2017-11-10,Ehime,ThespaKusatsu Gunma,4,2,4,2
-J2 League,2017,2017-11-10,Avispa Fukuoka,Matsumoto Yamaga,1,1,1,1
-J2 League,2017,2017-11-10,V-Varen Nagasaki,Kamatamare Sanuki,3,1,3,1
-J2 League,2017,2017-11-10,Roasso Kumamoto,Zweigen Kanazawa,1,4,1,4
-J3 League,2017,2017-11-10,Grulla Morioka,Sagamihara,0,2,0,2
-J3 League,2017,2017-11-10,Blaublitz Akita,Cerezo Osaka U23,0,3,0,3
-J3 League,2017,2017-11-10,Fukushima United,Kagoshima United,3,1,3,1
-J3 League,2017,2017-11-10,YSCC,Gamba Osaka U23,3,4,3,4
-J3 League,2017,2017-11-10,Parceiro Nagano,Azul Claro Numazu,1,0,1,0
-J3 League,2017,2017-11-10,Gainare Tottori,Giravanz Kitakyushu,3,4,3,4
-J3 League,2017,2017-11-10,Ryūkyū,Tochigi,0,0,0,0
-J3 League,2017,2017-11-10,FC Tokyo U23,Fujieda MYFC,2,0,2,0
+J2 League,2017,2017-11-12,Mito Hollyhock,Montedio Yamagata,0,1,0,1
+J2 League,2017,2017-11-12,Machida Zelvia,Renofa Yamaguchi,0,1,0,1
+J2 League,2017,2017-11-12,Yokohama,Fagiano Okayama,1,1,1,1
+J2 League,2017,2017-11-11,Nagoya Grampus,JEF United,0,3,0,3
+J2 League,2017,2017-11-11,Gifu,Shonan Bellmare,1,1,1,1
+J2 League,2017,2017-11-11,Kyoto Sanga,Tokyo Verdy,0,1,0,1
+J2 League,2017,2017-11-11,Tokushima Vortis,Oita Trinita,1,0,1,0
+J2 League,2017,2017-11-12,Ehime,ThespaKusatsu Gunma,4,2,4,2
+J2 League,2017,2017-11-11,Avispa Fukuoka,Matsumoto Yamaga,1,1,1,1
+J2 League,2017,2017-11-11,V-Varen Nagasaki,Kamatamare Sanuki,3,1,3,1
+J2 League,2017,2017-11-11,Roasso Kumamoto,Zweigen Kanazawa,1,4,1,4
+J3 League,2017,2017-11-12,Grulla Morioka,Sagamihara,0,2,0,2
+J3 League,2017,2017-11-12,Blaublitz Akita,Cerezo Osaka U23,0,3,0,3
+J3 League,2017,2017-11-11,Fukushima United,Kagoshima United,3,1,3,1
+J3 League,2017,2017-11-11,YSCC,Gamba Osaka U23,3,4,3,4
+J3 League,2017,2017-11-12,Parceiro Nagano,Azul Claro Numazu,1,0,1,0
+J3 League,2017,2017-11-12,Gainare Tottori,Giravanz Kitakyushu,3,4,3,4
+J3 League,2017,2017-11-11,Ryūkyū,Tochigi,0,0,0,0
+J3 League,2017,2017-11-11,FC Tokyo U23,Fujieda MYFC,2,0,2,0
 JFL,2017,2017-11-12,Honda,Imabari,0,0,0,0
 JFL,2017,2017-11-12,Ryutsu Keizai Dragons,Nara Club,1,2,1,2
 JFL,2017,2017-11-12,Honda Lock,Maruyasu Okazaki,1,2,1,2
@@ -5448,34 +5454,34 @@ JFL,2017,2017-11-12,Sony Sendai,Veertien Mie,4,3,4,3
 JFL,2017,2017-11-12,Vanraure Hachinohe,Tochigi Uva,0,1,0,1
 JFL,2017,2017-11-12,Reinmeer Aomori,Verspah Oita,2,1,2,1
 JFL,2017,2017-11-12,Biwako Shiga,Urayasu,0,1,0,1
-J1 League,2017,2017-11-17,Vegalta Sendai,Omiya Ardija,3,0,3,0
-J1 League,2017,2017-11-17,Kashiwa Reysol,Jubilo Iwata,1,0,1,0
-J1 League,2017,2017-11-17,Yokohama F. Marinos,Cerezo Osaka,1,4,1,4
-J1 League,2017,2017-11-17,Albirex Niigata,Ventforet Kofu,1,0,1,0
-J1 League,2017,2017-11-17,Shimizu S-Pulse,Consadole Sapporo,0,2,0,2
-J1 League,2017,2017-11-17,Vissel Kobe,Sanfrecce Hiroshima,1,2,1,2
-J1 League,2017,2017-11-17,Sagan Tosu,Tokyo,2,1,2,1
-J1 League,2017,2017-11-17,Kashima Antlers,Urawa Reds,1,0,1,0
-J1 League,2017,2017-11-17,Kawasaki Frontale,Gamba Osaka,1,0,1,0
-J2 League,2017,2017-11-18,Montedio Yamagata,Gifu,4,1,4,1
-J2 League,2017,2017-11-18,ThespaKusatsu Gunma,V-Varen Nagasaki,1,4,1,4
-J2 League,2017,2017-11-18,JEF United,Yokohama,2,1,2,1
-J2 League,2017,2017-11-18,Tokyo Verdy,Tokushima Vortis,2,1,2,1
-J2 League,2017,2017-11-18,Shonan Bellmare,Machida Zelvia,1,1,1,1
-J2 League,2017,2017-11-18,Matsumoto Yamaga,Kyoto Sanga,0,1,0,1
-J2 League,2017,2017-11-18,Zweigen Kanazawa,Mito Hollyhock,2,1,2,1
-J2 League,2017,2017-11-18,Fagiano Okayama,Avispa Fukuoka,1,1,1,1
-J2 League,2017,2017-11-18,Renofa Yamaguchi,Ehime,1,1,1,1
-J2 League,2017,2017-11-18,Kamatamare Sanuki,Nagoya Grampus,0,2,0,2
-J2 League,2017,2017-11-18,Oita Trinita,Roasso Kumamoto,2,1,2,1
-J3 League,2017,2017-11-18,Blaublitz Akita,Fukushima United,2,1,2,1
-J3 League,2017,2017-11-18,Tochigi,Gainare Tottori,1,1,1,1
-J3 League,2017,2017-11-18,YSCC,Grulla Morioka,1,2,1,2
-J3 League,2017,2017-11-18,Sagamihara,FC Tokyo U23,0,0,0,0
-J3 League,2017,2017-11-18,Kataller Toyama,Parceiro Nagano,1,2,1,2
-J3 League,2017,2017-11-18,Azul Claro Numazu,Ryūkyū,1,0,1,0
-J3 League,2017,2017-11-18,Gamba Osaka U23,Kagoshima United,0,0,0,0
-J3 League,2017,2017-11-18,Cerezo Osaka U23,Fujieda MYFC,0,0,0,0
+J1 League,2017,2017-11-18,Vegalta Sendai,Omiya Ardija,3,0,3,0
+J1 League,2017,2017-11-18,Kashiwa Reysol,Jubilo Iwata,1,0,1,0
+J1 League,2017,2017-11-18,Yokohama F. Marinos,Cerezo Osaka,1,4,1,4
+J1 League,2017,2017-11-18,Albirex Niigata,Ventforet Kofu,1,0,1,0
+J1 League,2017,2017-11-18,Shimizu S-Pulse,Consadole Sapporo,0,2,0,2
+J1 League,2017,2017-11-18,Vissel Kobe,Sanfrecce Hiroshima,1,2,1,2
+J1 League,2017,2017-11-18,Sagan Tosu,Tokyo,2,1,2,1
+J1 League,2017,2017-11-05,Kashima Antlers,Urawa Reds,1,0,1,0
+J1 League,2017,2017-11-18,Kawasaki Frontale,Gamba Osaka,1,0,1,0
+J2 League,2017,2017-11-19,Montedio Yamagata,Gifu,4,1,4,1
+J2 League,2017,2017-11-19,ThespaKusatsu Gunma,V-Varen Nagasaki,1,4,1,4
+J2 League,2017,2017-11-19,JEF United,Yokohama,2,1,2,1
+J2 League,2017,2017-11-19,Tokyo Verdy,Tokushima Vortis,2,1,2,1
+J2 League,2017,2017-11-19,Shonan Bellmare,Machida Zelvia,1,1,1,1
+J2 League,2017,2017-11-19,Matsumoto Yamaga,Kyoto Sanga,0,1,0,1
+J2 League,2017,2017-11-19,Zweigen Kanazawa,Mito Hollyhock,2,1,2,1
+J2 League,2017,2017-11-19,Fagiano Okayama,Avispa Fukuoka,1,1,1,1
+J2 League,2017,2017-11-19,Renofa Yamaguchi,Ehime,1,1,1,1
+J2 League,2017,2017-11-19,Kamatamare Sanuki,Nagoya Grampus,0,2,0,2
+J2 League,2017,2017-11-19,Oita Trinita,Roasso Kumamoto,2,1,2,1
+J3 League,2017,2017-11-19,Blaublitz Akita,Fukushima United,2,1,2,1
+J3 League,2017,2017-11-19,Tochigi,Gainare Tottori,1,1,1,1
+J3 League,2017,2017-11-19,YSCC,Grulla Morioka,1,2,1,2
+J3 League,2017,2017-11-19,Sagamihara,FC Tokyo U23,0,0,0,0
+J3 League,2017,2017-11-19,Kataller Toyama,Parceiro Nagano,1,2,1,2
+J3 League,2017,2017-11-19,Azul Claro Numazu,Ryūkyū,1,0,1,0
+J3 League,2017,2017-11-19,Gamba Osaka U23,Kagoshima United,0,0,0,0
+J3 League,2017,2017-11-19,Cerezo Osaka U23,Fujieda MYFC,0,0,0,0
 J1 League,2017,2017-11-26,Vegalta Sendai,Yokohama F. Marinos,2,2,2,2
 J1 League,2017,2017-11-26,Omiya Ardija,Ventforet Kofu,0,0,0,0
 J1 League,2017,2017-11-26,Shimizu S-Pulse,Albirex Niigata,2,3,2,3
@@ -5492,6 +5498,8 @@ J3 League,2017,2017-11-26,Kataller Toyama,Gainare Tottori,1,1,1,1
 J3 League,2017,2017-11-26,Fujieda MYFC,Blaublitz Akita,3,0,3,0
 J3 League,2017,2017-11-26,Kagoshima United,FC Tokyo U23,3,0,3,0
 J3 League,2017,2017-11-26,Giravanz Kitakyushu,Azul Claro Numazu,0,0,0,0
+J2 League,2017,2017-11-26,Avispa Fukuoka,Tokyo Verdy,1,0,1,0
+J2 League,2017,2017-11-26,Nagoya Grampus,JEF United,4,2,4,2
 J1 League,2017,2017-11-29,Urawa Reds,Kawasaki Frontale,0,1,0,1
 J1 League,2017,2017-12-02,Consadole Sapporo,Sagan Tosu,3,2,3,2
 J1 League,2017,2017-12-02,Urawa Reds,Yokohama F. Marinos,0,1,0,1
@@ -5510,6 +5518,7 @@ J3 League,2017,2017-12-03,Gainare Tottori,Blaublitz Akita,0,3,0,3
 J3 League,2017,2017-12-03,Kagoshima United,Sagamihara,5,2,5,2
 J3 League,2017,2017-12-03,Ryūkyū,Kataller Toyama,1,0,1,0
 J3 League,2017,2017-12-03,FC Tokyo U23,Cerezo Osaka U23,2,1,2,1
+J2 League,2017,2017-12-03,Nagoya Grampus,Avispa Fukuoka,0,0,0,0
 Emperor Cup SF,2017,2017-12-23,Vissel Kobe,Cerezo Osaka,1,3,1,1
 Emperor Cup SF,2017,2017-12-23,Yokohama F. Marinos,Kashiwa Reysol,2,1,1,1
 Emperor Cup Final,2018,2018-01-01,Cerezo Osaka,Yokohama F. Marinos,2,1,1,1
@@ -6027,15 +6036,15 @@ JFL,2018,2018-05-20,Imabari,Maruyasu Okazaki,7,1,7,1
 JFL,2018,2018-05-20,Nara Club,Biwako Shiga,1,0,1,0
 JFL,2018,2018-05-20,Ryutsu Keizai Dragons,Honda Lock,1,0,1,0
 Emperor Cup,2018,2018-05-26,Iwaki,Sony Sendai,1,2,1,2
-Emperor Cup,2018,2018-05-26,Sakushin Gakuin University FC,Reinmeer Aomori,2,3,2,2
+Emperor Cup,2018,2018-05-26,Sakushin Gakuin University FC,Reinmeer Aomori,3,4,2,2
 Emperor Cup,2018,2018-05-26,Kochi United,Mitsubishi Motors Mizushima FC,2,0,2,0
 Emperor Cup,2018,2018-05-26,Parceiro Nagano,Niigata University of Health and Welfare FC,3,2,3,2
-Emperor Cup,2018,2018-05-26,Arterivo Wakayama,Honda,1,2,1,1
+Emperor Cup,2018,2018-05-26,Arterivo Wakayama,Honda,2,3,1,1
 Emperor Cup,2018,2018-05-26,Nara Club,Kanazawa Seiryo Uni,2,0,2,0
-Emperor Cup,2018,2018-05-26,Saurcos Fukui,Chukyo University FC,0,1,0,0
+Emperor Cup,2018,2018-05-26,Saurcos Fukui,Chukyo University FC,2,3,0,0
 Emperor Cup,2018,2018-05-26,Tadotsu,Tokai University Kumamoto FC,3,2,2,2
 Emperor Cup,2018,2018-05-26,Osaka,Tokuyama University SC,3,0,3,0
-Emperor Cup,2018,2018-05-26,Ryūkyū,Imabari,0,1,0,0
+Emperor Cup,2018,2018-05-26,Ryūkyū,Imabari,1,2,0,0
 J2 League,2018,2018-05-26,Ventforet Kofu,Oita Trinita,6,2,6,2
 J2 League,2018,2018-05-26,Gifu,Albirex Niigata,2,1,2,1
 J2 League,2018,2018-05-26,Kyoto Sanga,Yokohama,0,2,0,2
@@ -6051,7 +6060,7 @@ Emperor Cup,2018,2018-05-27,Suzuka Point Getters,Kwansei Gakuin University SC,0,
 Emperor Cup,2018,2018-05-27,YSCC,Tokyo Int. University,3,2,3,2
 Emperor Cup,2018,2018-05-27,Blaublitz Akita,VONDS Ichihara,0,1,0,1
 Emperor Cup,2018,2018-05-27,Fukuoka University FC,FC Tokushima,1,0,1,0
-Emperor Cup,2018,2018-05-27,Gainare Tottori,Verspah Oita,1,0,0,0
+Emperor Cup,2018,2018-05-27,Gainare Tottori,Verspah Oita,2,1,0,0
 Emperor Cup,2018,2018-05-27,SRC Hiroshima,Matsue City,0,4,0,4
 Emperor Cup,2018,2018-05-27,ThespaKusatsu Gunma,Komazawa University SC,2,1,2,1
 Emperor Cup,2018,2018-05-27,Ryutsu Keizai Dragons,Yamagata University,2,0,2,0
@@ -6108,14 +6117,14 @@ Emperor Cup,2018,2018-06-06,Consadole Sapporo,Biwako Shiga,2,1,2,1
 Emperor Cup,2018,2018-06-06,Tokyo,Ryutsu Keizai Dragons,4,2,4,2
 Emperor Cup,2018,2018-06-06,Nagoya Grampus,Nara Club,2,1,1,1
 Emperor Cup,2018,2018-06-06,Cerezo Osaka,Tegevajaro Miyazaki,1,0,1,0
-Emperor Cup,2018,2018-06-06,V-Varen Nagasaki,Matsue City,2,1,1,1
+Emperor Cup,2018,2018-06-06,V-Varen Nagasaki,Matsue City,2,1,0,0
 Emperor Cup,2018,2018-06-06,Urawa Reds,YSCC,3,0,3,0
 Emperor Cup,2018,2018-06-06,Kawasaki Frontale,Sony Sendai,3,2,3,2
 Emperor Cup,2018,2018-06-06,Mito Hollyhock,Ehime,2,0,2,0
 Emperor Cup,2018,2018-06-06,Shonan Bellmare,Hokkaido University,1,0,1,0
 Emperor Cup,2018,2018-06-06,Sagan Tosu,Tadotsu,7,0,7,0
 Emperor Cup,2018,2018-06-06,Vissel Kobe,Fukuoka University FC,3,0,3,0
-Emperor Cup,2018,2018-06-06,JEF United,Reinmeer Aomori,2,1,1,1
+Emperor Cup,2018,2018-06-06,JEF United,Reinmeer Aomori,3,2,1,1
 Emperor Cup,2018,2018-06-06,Kashiwa Reysol,VONDS Ichihara,6,0,6,0
 Emperor Cup,2018,2018-06-06,Tokyo Verdy,Kataller Toyama,3,2,3,2
 Emperor Cup,2018,2018-06-06,Albirex Niigata,Kochi United,1,0,0,0
@@ -6273,7 +6282,7 @@ Emperor Cup,2018,2018-07-11,Tokyo,Albirex Niigata,3,1,3,1
 Emperor Cup,2018,2018-07-11,Kashiwa Reysol,Montedio Yamagata,1,2,1,2
 Emperor Cup,2018,2018-07-11,Vissel Kobe,JEF United,6,1,6,1
 Emperor Cup,2018,2018-07-11,Sagan Tosu,Tokushima Vortis,3,1,3,1
-Emperor Cup,2018,2018-07-11,Shonan Bellmare,V-Varen Nagasaki,1,0,0,0
+Emperor Cup,2018,2018-07-11,Shonan Bellmare,V-Varen Nagasaki,2,1,0,0
 Emperor Cup,2018,2018-07-11,Kawasaki Frontale,Mito Hollyhock,2,1,1,1
 Emperor Cup,2018,2018-07-11,Vegalta Sendai,Omiya Ardija,1,0,1,0
 JFL,2018,2018-07-14,Reinmeer Aomori,Honda Lock,2,2,2,2
@@ -6368,7 +6377,7 @@ J1 League,2018,2018-07-28,Sanfrecce Hiroshima,Urawa Reds,1,4,1,4
 J1 League,2018,2018-07-28,Sagan Tosu,Jubilo Iwata,0,0,0,0
 J3 League,2018,2018-07-28,Gainare Tottori,ThespaKusatsu Gunma,1,2,1,2
 JFL,2018,2018-07-28,Sony Sendai,Cobaltore Onagawa,2,1,2,1
-JFL,2018,2018-07-28,Tokyo Musashino City,Honda Lock,2,1,2,1
+JFL,2018,2018-08-18,Tokyo Musashino City,Honda Lock,2,1,2,1
 J2 League,2018,2018-07-29,Mito Hollyhock,Ehime,4,1,4,1
 J2 League,2018,2018-07-29,Tochigi,Zweigen Kanazawa,1,1,1,1
 J2 League,2018,2018-07-29,Matsumoto Yamaga,Ventforet Kofu,1,0,1,0
@@ -6651,7 +6660,7 @@ JFL,2018,2018-09-23,Tokyo Musashino City,Ryutsu Keizai Dragons,4,2,4,2
 J2 League,2018,2018-09-24,Zweigen Kanazawa,Montedio Yamagata,1,0,1,0
 JFL,2018,2018-09-24,Reinmeer Aomori,Maruyasu Okazaki,0,0,0,0
 JFL,2018,2018-09-24,Sony Sendai,Osaka,1,3,1,3
-Emperor Cup,2018,2018-09-26,Jubilo Iwata,Consadole Sapporo,3,2,3,2
+Emperor Cup,2018,2018-09-26,Jubilo Iwata,Consadole Sapporo,4,2,4,2
 Emperor Cup,2018,2018-09-26,Kashima Antlers,Sanfrecce Hiroshima,2,0,0,0
 J1 League,2018,2018-09-26,Shonan Bellmare,Kawasaki Frontale,0,0,0,0
 J2 League,2018,2018-09-26,Kyoto Sanga,Avispa Fukuoka,1,0,1,0
@@ -6681,7 +6690,7 @@ J3 League,2018,2018-09-30,Sagamihara,ThespaKusatsu Gunma,0,1,0,1
 J3 League,2018,2018-09-30,FC Tokyo U23,Gamba Osaka U23,2,2,2,2
 JFL,2018,2018-09-30,Ryutsu Keizai Dragons,Biwako Shiga,0,5,0,5
 J1 League,2018,2018-10-05,Yokohama F. Marinos,Consadole Sapporo,2,1,2,1
-JFL,2018,2018-10-05,Ryutsu Keizai Dragons,Reinmeer Aomori,0,0,0,0
+JFL,2018,2018-10-05,Ryutsu Keizai Dragons,Reinmeer Aomori,0,1,0,1
 J1 League,2018,2018-10-06,Cerezo Osaka,Gamba Osaka,0,1,0,1
 J1 League,2018,2018-10-06,Sanfrecce Hiroshima,Kashiwa Reysol,0,3,0,3
 J1 League,2018,2018-10-06,Vissel Kobe,V-Varen Nagasaki,1,1,1,1
@@ -6727,7 +6736,7 @@ JFL,2018,2018-10-13,Ryutsu Keizai Dragons,Tegevajaro Miyazaki,1,2,1,2
 JFL,2018,2018-10-13,Tokyo Musashino City,Sony Sendai,7,3,7,3
 JFL,2018,2018-10-13,Biwako Shiga,Honda Lock,1,1,1,1
 League Cup SF,2018,2018-10-14,Yokohama F. Marinos,Kashima Antlers,2,2,2,2
-League Cup SF,2018,2018-10-14,Shonan Bellmare,Kashiwa Reysol,3,2,2,2
+League Cup SF,2018,2018-10-14,Shonan Bellmare,Kashiwa Reysol,3,2,1,1
 J2 League,2018,2018-10-14,Mito Hollyhock,Tokyo Verdy,0,1,0,1
 J2 League,2018,2018-10-14,Zweigen Kanazawa,Matsumoto Yamaga,0,2,0,2
 J2 League,2018,2018-10-14,Kamatamare Sanuki,Roasso Kumamoto,1,0,1,0
@@ -6951,6 +6960,7 @@ J3 League,2018,2018-12-02,Giravanz Kitakyushu,Fukushima United,0,0,0,0
 J3 League,2018,2018-12-02,Gamba Osaka U23,Cerezo Osaka U23,0,2,0,2
 Emperor Cup SF,2018,2018-12-05,Vegalta Sendai,Montedio Yamagata,3,2,3,2
 Emperor Cup SF,2018,2018-12-05,Urawa Reds,Kashima Antlers,1,0,1,0
+J1/J2,2018,2018-12-08,Jubilo Iwata,Tokyo Verdy,2,0,2,0
 Emperor Cup Final,2018,2018-12-09,Urawa Reds,Vegalta Sendai,1,0,1,0
 Super Cup,2019,2019-02-16,Kawasaki Frontale,Urawa Reds,1,0,1,0
 J1 League,2019,2019-02-22,Cerezo Osaka,Vissel Kobe,1,0,1,0
@@ -7130,7 +7140,7 @@ J1 League,2019,2019-03-31,Matsumoto Yamaga,Kawasaki Frontale,0,2,0,2
 J1 League,2019,2019-03-31,Shimizu S-Pulse,Shonan Bellmare,1,3,1,3
 J3 League,2019,2019-03-31,Grulla Morioka,Roasso Kumamoto,0,1,0,1
 J3 League,2019,2019-03-31,Blaublitz Akita,Parceiro Nagano,0,0,0,0
-J3 League,2019,2019-03-31,Fukushima United,FC Tokyo U23,2,0,2,0
+J3 League,2019,2019-03-31,Fukushima United,FC Tokyo U23,2,1,2,1
 J3 League,2019,2019-03-31,YSCC,Gamba Osaka U23,0,5,0,5
 J3 League,2019,2019-03-31,Gainare Tottori,Kataller Toyama,1,1,1,1
 J3 League,2019,2019-03-31,Giravanz Kitakyushu,Sagamihara,2,1,2,1
@@ -7697,7 +7707,7 @@ JFL,2019,2019-07-07,Osaka,Maruyasu Okazaki,0,0,0,0
 JFL,2019,2019-07-07,Sony Sendai,Tegevajaro Miyazaki,1,1,1,1
 JFL,2019,2019-07-07,Nara Club,Matsue City,1,1,1,1
 JFL,2019,2019-07-07,Honda Lock,Tokyo Musashino City,1,2,1,2
-JFL,2019,2019-07-07,Honda,Suzuka Point Getters,2,2,2,2
+JFL,2019,2019-07-07,Honda,Suzuka Point Getters,3,2,3,2
 JFL,2019,2019-07-07,Ryutsu Keizai Dragons,Imabari,2,3,2,3
 Emperor Cup,2019,2019-07-10,Tokyo Verdy,Hosei University,0,2,0,2
 Emperor Cup,2019,2019-07-10,Yokohama,Sendai University,2,1,2,1
@@ -7901,7 +7911,7 @@ J2 League,2019,2019-08-17,Tochigi,Machida Zelvia,0,0,0,0
 J2 League,2019,2019-08-17,Ventforet Kofu,Renofa Yamaguchi,0,1,0,1
 J2 League,2019,2019-08-17,Zweigen Kanazawa,Gifu,2,1,2,1
 J2 League,2019,2019-08-17,V-Varen Nagasaki,Kashiwa Reysol,1,2,1,2
-J2 League,2019,2019-08-17,Albirex Niigata,Fagiano Okayama,0,2,0,2
+J2 League,2019,2019-08-17,Albirex Niigata,Fagiano Okayama,0,3,0,3
 J2 League,2019,2019-08-17,Avispa Fukuoka,Tokushima Vortis,0,1,0,1
 J2 League,2019,2019-08-17,Kagoshima United,Ehime,4,2,4,2
 J2 League,2019,2019-08-17,Ryūkyū,Yokohama,1,3,1,3
@@ -7988,7 +7998,7 @@ J2 League,2019,2019-09-07,Gifu,Tochigi,0,0,0,0
 J2 League,2019,2019-09-07,Ryūkyū,Kagoshima United,2,1,2,1
 J3 League,2019,2019-09-07,Sagamihara,ThespaKusatsu Gunma,0,1,0,1
 J3 League,2019,2019-09-07,Fujieda MYFC,Grulla Morioka,2,1,2,1
-J3 League,2019,2019-09-07,FC Tokyo U23,Giravanz Kitakyushu,0,1,0,1
+J3 League,2019,2019-09-07,FC Tokyo U23,Giravanz Kitakyushu,0,2,0,2
 J3 League,2019,2019-09-07,Kamatamare Sanuki,Kataller Toyama,0,2,0,2
 J3 League,2019,2019-09-07,Gainare Tottori,Blaublitz Akita,1,4,1,4
 J3 League,2019,2019-09-07,Roasso Kumamoto,Gamba Osaka U23,1,0,1,0
@@ -8140,7 +8150,7 @@ J2 League,2019,2019-10-12,Renofa Yamaguchi,Kyoto Sanga,1,0,1,0
 J2 League,2019,2019-10-12,V-Varen Nagasaki,JEF United,0,2,0,2
 J2 League,2019,2019-10-12,Ryūkyū,Tokyo Verdy,1,5,1,5
 J3 League,2019,2019-10-12,Blaublitz Akita,ThespaKusatsu Gunma,2,2,2,2
-JFL,2019,2019-10-12,Honda,Tokyo Musashino City,2,3,2,3
+JFL,2019,2019-10-13,Honda,Tokyo Musashino City,2,3,2,3
 JFL,2019,2019-10-12,Verspah Oita,Ryutsu Keizai Dragons,3,4,3,4
 League Cup SF,2019,2019-10-13,Consadole Sapporo,Gamba Osaka,1,0,1,0
 League Cup SF,2019,2019-10-13,Kashima Antlers,Kawasaki Frontale,0,0,0,0
@@ -8205,7 +8215,7 @@ Emperor Cup QF,2019,2019-10-23,Sagan Tosu,Shimizu S-Pulse,0,1,0,1
 Emperor Cup QF,2019,2019-10-23,V-Varen Nagasaki,Ventforet Kofu,2,1,2,1
 Emperor Cup QF,2019,2019-10-23,Kashima Antlers,Honda,1,0,1,0
 JFL,2019,2019-10-23,Osaka,Honda Lock,3,1,3,1
-League Cup Final,2019,2019-10-26,Consadole Sapporo,Kawasaki Frontale,2,3,2,2
+League Cup Final,2019,2019-10-26,Consadole Sapporo,Kawasaki Frontale,3,4,2,2
 JFL,2019,2019-10-26,Honda,Maruyasu Okazaki,2,1,2,1
 J2 League,2019,2019-10-27,Montedio Yamagata,Ehime,3,0,3,0
 J2 League,2019,2019-10-27,Ryūkyū,Omiya Ardija,2,3,2,3
@@ -8423,6 +8433,7 @@ J3 League,2019,2019-12-08,Fujieda MYFC,Giravanz Kitakyushu,1,0,1,0
 J3 League,2019,2019-12-08,Azul Claro Numazu,Kataller Toyama,0,3,0,3
 J3 League,2019,2019-12-08,Gainare Tottori,YSCC,0,3,0,3
 J3 League,2019,2019-12-08,FC Tokyo U23,Gamba Osaka U23,5,1,5,1
+J1/J2,2019,2019-12-14,Shonan Bellmare,Tokushima Vortis,1,1,1,1
 Emperor Cup SF,2019,2019-12-21,Vissel Kobe,Shimizu S-Pulse,3,1,3,1
 Emperor Cup SF,2019,2019-12-21,Kashima Antlers,V-Varen Nagasaki,3,2,3,2
 Emperor Cup Final,2019,2020-01-01,Vissel Kobe,Kashima Antlers,2,0,2,0
@@ -8980,7 +8991,7 @@ Emperor Cup,2020,2020-09-16,Kanazawa Seiryo Uni,Toyama Shinjo,1,2,1,2
 Emperor Cup,2020,2020-09-16,Iwaki,Oyama,4,0,4,0
 Emperor Cup,2020,2020-09-16,Tokyo Musashino City,Tochigi City,4,3,3,3
 Emperor Cup,2020,2020-09-16,Institute of Fitness,Okinawa SV,1,0,1,0
-Emperor Cup,2020,2020-09-16,Cento Cuore Harima,Biwako Shiga,0,1,0,0
+Emperor Cup,2020,2020-09-16,Cento Cuore Harima,Biwako Shiga,1,2,0,0
 Emperor Cup,2020,2020-09-16,Verspah Oita,Tegevajaro Miyazaki,3,2,2,2
 Emperor Cup,2020,2020-09-16,Maruyasu Okazaki,Suzuka Point Getters,3,2,3,2
 Emperor Cup,2020,2020-09-16,Tsukuba University,Tokyo Int. University,2,0,2,0
@@ -9559,7 +9570,7 @@ J3 League,2020,2020-11-29,Parceiro Nagano,Imabari,1,0,1,0
 J3 League,2020,2020-11-29,Kataller Toyama,Cerezo Osaka U23,2,1,2,1
 J3 League,2020,2020-11-29,Roasso Kumamoto,Blaublitz Akita,2,4,2,4
 JFL,2020,2020-11-29,Honda,Maruyasu Okazaki,2,3,2,3
-JFL,2020,2020-11-29,Sony Sendai,Suzuka Point Getters,1,0,1,0
+JFL,2020,2020-11-29,Sony Sendai,Suzuka Point Getters,3,0,3,0
 JFL,2020,2020-11-29,Tokyo Musashino City,Matsue City,1,0,1,0
 JFL,2020,2020-11-29,Tegevajaro Miyazaki,Iwaki,3,0,3,0
 JFL,2020,2020-11-29,Honda Lock,Reinmeer Aomori,1,2,1,2
@@ -9836,7 +9847,7 @@ JFL,2021,2021-03-21,Honda Lock,Iwaki,0,2,0,2
 JFL,2021,2021-03-21,Nara Club,Honda,1,3,1,3
 JFL,2021,2021-03-21,Kochi United,Reinmeer Aomori,2,1,2,1
 JFL,2021,2021-03-21,Sony Sendai,Matsue City,3,0,3,0
-JFL,2021,2021-03-21,FC Kariya,Suzuka Point Getters,0,1,0,1
+JFL,2021,2021-03-21,FC Kariya,Suzuka Point Getters,1,3,1,3
 J2 League,2021,2021-03-24,Omiya Ardija,Kyoto Sanga,1,2,1,2
 League Cup,2021,2021-03-27,Tokushima Vortis,Oita Trinita,0,1,0,1
 League Cup,2021,2021-03-27,Yokohama F. Marinos,Sanfrecce Hiroshima,5,0,5,0
@@ -10348,7 +10359,7 @@ J3 League,2021,2021-06-13,Azul Claro Numazu,Kagoshima United,0,2,0,2
 J3 League,2021,2021-06-13,Gainare Tottori,Parceiro Nagano,1,8,1,8
 J3 League,2021,2021-06-13,Kataller Toyama,Roasso Kumamoto,1,1,1,1
 J3 League,2021,2021-06-13,Kamatamare Sanuki,Fukushima United,1,2,1,2
-JFL,2021,2021-06-13,Iwaki,Matsue City,3,0,3,0
+JFL,2021,2021-06-13,Iwaki,Matsue City,3,1,3,1
 JFL,2021,2021-06-13,Biwako Shiga,Kochi United,1,0,1,0
 JFL,2021,2021-06-13,Honda Lock,Veertien Mie,1,1,1,1
 JFL,2021,2021-06-13,Reinmeer Aomori,Sony Sendai,1,1,1,1
@@ -12045,7 +12056,7 @@ J3 League,2022,2022-07-10,Parceiro Nagano,Imabari,1,1,1,1
 J3 League,2022,2022-07-10,Gifu,Iwaki,1,2,1,2
 J3 League,2022,2022-07-10,Ehime,Tegevajaro Miyazaki,2,0,2,0
 JFL,2022,2022-07-10,Biwako Shiga,Suzuka Point Getters,0,2,0,2
-JFL,2022,2022-07-10,Reinmeer Aomori,Matsue City,0,0,0,0
+JFL,2022,2022-07-10,Reinmeer Aomori,Matsue City,4,1,4,1
 JFL,2022,2022-07-10,Maruyasu Okazaki,Osaka,2,1,2,1
 JFL,2022,2022-07-10,Tokyo Musashino City,Veertien Mie,1,1,1,1
 Emperor Cup R16,2022,2022-07-13,Sagan Tosu,Ventforet Kofu,1,3,1,3
@@ -13164,7 +13175,7 @@ J1 League,2023,2023-05-20,Kashiwa Reysol,Vissel Kobe,1,1,1,1
 J1 League,2023,2023-05-20,Yokohama,Kawasaki Frontale,2,1,2,1
 J1 League,2023,2023-05-20,Sagan Tosu,Albirex Niigata,2,0,2,0
 J1 League,2023,2023-05-20,Gamba Osaka,Yokohama F. Marinos,0,2,0,2
-Emperor Cup,2023,2023-05-21,Verspah Oita,Baleine Shimonoseki,2,1,2,1
+Emperor Cup,2023,2023-05-21,Verspah Oita,Baleine Shimonoseki,2,1,1,1
 Emperor Cup,2023,2023-05-21,Giravanz Kitakyushu,Kagoshima United,3,2,1,1
 Emperor Cup,2023,2023-05-21,Thank Kuriyama,Yamagata University,7,0,7,0
 Emperor Cup,2023,2023-05-21,Fukui United,Cento Cuore Harima,0,1,0,1
@@ -13174,7 +13185,7 @@ Emperor Cup,2023,2023-05-21,Veertien Mie,Gainare Tottori,2,0,2,0
 Emperor Cup,2023,2023-05-21,Biwako Shiga,Azul Claro Numazu,2,1,1,1
 Emperor Cup,2023,2023-05-21,Kataller Toyama,Hokuriku University,2,1,2,1
 Emperor Cup,2023,2023-05-21,Urayasu,Tsukuba University,3,2,3,2
-Emperor Cup,2023,2023-05-21,Beluga Rosso Hamada,Kochi United,1,2,1,2
+Emperor Cup,2023,2023-05-21,Beluga Rosso Hamada,Kochi United,1,2,1,1
 Emperor Cup,2023,2023-05-21,Grulla Morioka,Criacao Shinjuku,4,0,4,0
 Emperor Cup,2023,2023-05-21,Tonan Maebashi,Yamanashi Gakuin,3,4,3,4
 Emperor Cup,2023,2023-05-21,Sagamihara,Tokyo Intl University FC,2,1,1,1
@@ -13283,7 +13294,7 @@ Emperor Cup,2023,2023-06-07,Kashiwa Reysol,Yamanashi Gakuin,7,1,7,1
 Emperor Cup,2023,2023-06-07,Consadole Sapporo,Sagamihara,3,0,3,0
 Emperor Cup,2023,2023-06-07,Oita Trinita,Verspah Oita,0,1,0,1
 Emperor Cup,2023,2023-06-07,Avispa Fukuoka,Imabari,2,0,2,0
-Emperor Cup,2023,2023-06-07,Zweigen Kanazawa,Machida Zelvia,2,3,2,2
+Emperor Cup,2023,2023-06-07,Zweigen Kanazawa,Machida Zelvia,2,3,2,3
 Emperor Cup,2023,2023-06-07,Fagiano Okayama,Giravanz Kitakyushu,2,1,2,1
 Emperor Cup,2023,2023-06-07,Shonan Bellmare,Thank Kuriyama,6,1,6,1
 Emperor Cup,2023,2023-06-07,Cerezo Osaka,Cento Cuore Harima,5,0,5,0
@@ -13302,7 +13313,7 @@ Emperor Cup,2023,2023-06-07,Tokushima Vortis,Iwaki,2,1,1,1
 Emperor Cup,2023,2023-06-07,Blaublitz Akita,Tochigi,1,2,1,2
 Emperor Cup,2023,2023-06-07,Jubilo Iwata,Kamatamare Sanuki,2,0,2,0
 Emperor Cup,2023,2023-06-07,Kawasaki Frontale,Tochigi City,3,1,3,1
-Emperor Cup,2023,2023-06-07,Shimizu S-Pulse,Gifu,1,2,1,2
+Emperor Cup,2023,2023-06-07,Shimizu S-Pulse,Gifu,1,2,1,1
 Emperor Cup,2023,2023-06-07,Tokyo,Fukushima United,3,1,3,1
 Emperor Cup,2023,2023-06-07,Urawa Reds,Kansai University FC,1,0,0,0
 J1 League,2023,2023-06-10,Yokohama F. Marinos,Kashiwa Reysol,4,3,4,3
@@ -13507,7 +13518,7 @@ JFL,2023,2023-07-09,Kochi United,Criacao Shinjuku,1,0,1,0
 JFL,2023,2023-07-09,Biwako Shiga,Suzuka Point Getters,1,2,1,2
 JFL,2023,2023-07-09,Okinawa SV,Verspah Oita,0,2,0,2
 Emperor Cup,2023,2023-07-12,Yokohama F. Marinos,Machida Zelvia,1,4,1,4
-Emperor Cup,2023,2023-07-12,Sagan Tosu,Roasso Kumamoto,3,4,3,4
+Emperor Cup,2023,2023-07-12,Sagan Tosu,Roasso Kumamoto,3,4,3,3
 Emperor Cup,2023,2023-07-12,Kochi United,Yokohama,1,0,1,0
 Emperor Cup,2023,2023-07-12,Vissel Kobe,Jubilo Iwata,5,2,5,2
 Emperor Cup,2023,2023-07-12,Avispa Fukuoka,Gifu,2,1,1,1
@@ -13557,7 +13568,7 @@ JFL,2023,2023-07-16,Sony Sendai,Suzuka Point Getters,1,1,1,1
 JFL,2023,2023-07-16,Biwako Shiga,Verspah Oita,1,1,1,1
 JFL,2023,2023-07-16,Okinawa SV,Honda,0,5,0,5
 JFL,2023,2023-07-17,Maruyasu Okazaki,TIAMO Hirakata,1,1,1,1
-Emperor Cup,2023,2023-07-19,Kataller Toyama,Albirex Niigata,3,4,2,2
+Emperor Cup,2023,2023-07-12,Kataller Toyama,Albirex Niigata,3,4,2,2
 J1 League,2023,2023-07-22,Vissel Kobe,Kawasaki Frontale,2,2,2,2
 J2 League,2023,2023-07-22,Tochigi,Shimizu S-Pulse,1,1,1,1
 J2 League,2023,2023-07-22,Machida Zelvia,JEF United,1,3,1,3
@@ -14245,10 +14256,10 @@ J3 League,2024,2024-03-03,YSCC,Osaka,0,2,0,2
 J3 League,2024,2024-03-03,Zweigen Kanazawa,Imabari,1,3,1,3
 J3 League,2024,2024-03-03,Nara Club,Parceiro Nagano,1,1,1,1
 League Cup,2024,2024-03-06,Kagoshima United,JEF United,1,0,1,0
-League Cup,2024,2024-03-06,Ehime,V-Varen Nagasaki,3,4,3,4
-League Cup,2024,2024-03-06,Giravanz Kitakyushu,Oita Trinita,1,0,1,0
+League Cup,2024,2024-03-06,Ehime,V-Varen Nagasaki,3,4,3,3
+League Cup,2024,2024-03-06,Giravanz Kitakyushu,Oita Trinita,1,0,0,0
 League Cup,2024,2024-03-06,Tegevajaro Miyazaki,Fagiano Okayama,1,4,1,4
-League Cup,2024,2024-03-06,ThespaKusatsu Gunma,Sagamihara,4,1,4,1
+League Cup,2024,2024-03-06,ThespaKusatsu Gunma,Sagamihara,4,1,1,1
 League Cup,2024,2024-03-06,Ryūkyū,Fujieda MYFC,2,1,2,1
 League Cup,2024,2024-03-06,Kamatamare Sanuki,Blaublitz Akita,0,2,0,2
 League Cup,2024,2024-03-06,YSCC,Mito Hollyhock,1,0,1,0
@@ -14288,11 +14299,11 @@ JFL,2024,2024-03-10,Criacao Shinjuku,Okinawa SV,0,4,0,4
 JFL,2024,2024-03-10,TIAMO Hirakata,Tokyo Musashino City,1,1,1,1
 JFL,2024,2024-03-10,Honda Lock,Reinmeer Aomori,1,1,1,1
 League Cup,2024,2024-03-13,Grulla Morioka,Tochigi,1,0,1,0
-League Cup,2024,2024-03-13,Vanraure Hachinohe,Zweigen Kanazawa,0,0,0,0
+League Cup,2024,2024-03-13,Vanraure Hachinohe,Zweigen Kanazawa,1,0,0,0
 League Cup,2024,2024-03-13,Osaka,Iwaki,0,2,0,2
-League Cup,2024,2024-03-13,Matsumoto Yamaga,Renofa Yamaguchi,3,3,3,3
+League Cup,2024,2024-03-13,Matsumoto Yamaga,Renofa Yamaguchi,4,3,1,1
 League Cup,2024,2024-03-13,Gifu,Omiya Ardija,1,2,1,2
-League Cup,2024,2024-03-13,Kataller Toyama,Montedio Yamagata,2,1,2,1
+League Cup,2024,2024-03-13,Kataller Toyama,Montedio Yamagata,2,1,0,0
 League Cup,2024,2024-03-13,Fukushima United,Roasso Kumamoto,1,2,1,2
 League Cup,2024,2024-03-13,Parceiro Nagano,Tokushima Vortis,5,1,5,1
 J1 League,2024,2024-03-16,Avispa Fukuoka,Tokyo,1,3,1,3
@@ -14526,9 +14537,9 @@ JFL,2024,2024-04-14,Verspah Oita,TIAMO Hirakata,2,3,2,3
 JFL,2024,2024-04-14,Suzuka Point Getters,Criacao Shinjuku,0,0,0,0
 JFL,2024,2024-04-14,Tokyo Musashino City,Okinawa SV,1,1,1,1
 League Cup,2024,2024-04-17,Grulla Morioka,Cerezo Osaka,0,1,0,1
-League Cup,2024,2024-04-17,Vanraure Hachinohe,Kashima Antlers,1,2,1,2
-League Cup,2024,2024-04-17,Matsumoto Yamaga,Avispa Fukuoka,1,1,1,1
-League Cup,2024,2024-04-17,Imabari,Vissel Kobe,1,2,1,2
+League Cup,2024,2024-04-17,Vanraure Hachinohe,Kashima Antlers,1,2,1,1
+League Cup,2024,2024-04-17,Matsumoto Yamaga,Avispa Fukuoka,1,2,1,1
+League Cup,2024,2024-04-17,Imabari,Vissel Kobe,1,2,1,1
 League Cup,2024,2024-04-17,Kagoshima United,Tokyo Verdy,0,1,0,1
 League Cup,2024,2024-04-17,YSCC,Tokyo,0,4,0,4
 League Cup,2024,2024-04-17,V-Varen Nagasaki,Jubilo Iwata,1,0,1,0
@@ -14559,13 +14570,13 @@ J2 League,2024,2024-04-21,Oita Trinita,Iwaki,0,2,0,2
 J2 League,2024,2024-04-21,Kagoshima United,Tochigi,2,1,2,1
 J3 League,2024,2024-04-21,Vanraure Hachinohe,Giravanz Kitakyushu,0,0,0,0
 J3 League,2024,2024-04-21,Fukushima United,Omiya Ardija,1,2,1,2
-League Cup,2024,2024-04-24,Parceiro Nagano,Kyoto Sanga,3,2,3,2
-League Cup,2024,2024-04-24,Kataller Toyama,Shimizu S-Pulse,0,0,0,0
+League Cup,2024,2024-04-24,Parceiro Nagano,Kyoto Sanga,3,2,2,2
+League Cup,2024,2024-04-24,Kataller Toyama,Shimizu S-Pulse,1,0,0,0
 League Cup,2024,2024-04-24,Roasso Kumamoto,Sagan Tosu,0,1,0,1
 League Cup,2024,2024-04-24,Nara Club,Sanfrecce Hiroshima,0,6,0,6
-League Cup,2024,2024-04-24,Blaublitz Akita,Shonan Bellmare,2,1,2,1
+League Cup,2024,2024-04-24,Blaublitz Akita,Shonan Bellmare,2,1,1,1
 League Cup,2024,2024-04-24,ThespaKusatsu Gunma,Kashiwa Reysol,1,3,1,3
-League Cup,2024,2024-04-24,Fagiano Okayama,Yokohama,3,3,3,3
+League Cup,2024,2024-04-24,Fagiano Okayama,Yokohama,3,4,2,2
 League Cup,2024,2024-04-24,Ryūkyū,Gamba Osaka,2,1,2,1
 League Cup,2024,2024-04-24,Gainare Tottori,Urawa Reds,2,5,2,5
 J1 League,2024,2024-04-27,Consadole Sapporo,Shonan Bellmare,3,3,3,3
@@ -14736,7 +14747,7 @@ J2 League,2024,2024-05-19,Renofa Yamaguchi,Fujieda MYFC,2,1,2,1
 J2 League,2024,2024-05-19,Tochigi,Vegalta Sendai,1,2,1,2
 J3 League,2024,2024-05-19,Gainare Tottori,Sagamihara,0,3,0,3
 J3 League,2024,2024-05-19,Azul Claro Numazu,Vanraure Hachinohe,0,0,0,0
-JFL,2024,2024-05-19,Maruyasu Okazaki,Tokyo Musashino City,2,1,2,1
+JFL,2024,2024-05-19,Maruyasu Okazaki,Tokyo Musashino City,3,0,3,0
 JFL,2024,2024-05-19,Reinmeer Aomori,Tochigi City,2,2,2,2
 JFL,2024,2024-05-19,Veertien Mie,Suzuka Point Getters,1,3,1,3
 JFL,2024,2024-05-19,Criacao Shinjuku,Verspah Oita,1,1,1,1
@@ -14746,11 +14757,11 @@ League Cup,2024,2024-05-22,V-Varen Nagasaki,Urawa Reds,1,0,1,0
 League Cup,2024,2024-05-22,Tokyo Verdy,Sanfrecce Hiroshima,2,3,2,3
 League Cup,2024,2024-05-22,Kashiwa Reysol,Avispa Fukuoka,2,1,2,1
 League Cup,2024,2024-05-22,Ryūkyū,Cerezo Osaka,0,1,0,1
-League Cup,2024,2024-05-22,Sagan Tosu,Tokyo,1,1,1,1
-League Cup,2024,2024-05-22,Kataller Toyama,Vissel Kobe,1,1,1,1
+League Cup,2024,2024-05-22,Sagan Tosu,Tokyo,1,2,1,1
+League Cup,2024,2024-05-22,Kataller Toyama,Vissel Kobe,2,1,1,1
 League Cup,2024,2024-05-22,Yokohama,Nagoya Grampus,1,3,1,3
-League Cup,2024,2024-05-22,Blaublitz Akita,Albirex Niigata,0,2,0,2
-League Cup,2024,2024-05-22,Parceiro Nagano,Consadole Sapporo,1,1,1,1
+League Cup,2024,2024-05-22,Blaublitz Akita,Albirex Niigata,0,2,0,0
+League Cup,2024,2024-05-22,Parceiro Nagano,Consadole Sapporo,1,2,1,1
 Emperor Cup,2024,2024-05-25,Tochigi City,Tokyo Musashino City,1,0,1,0
 Emperor Cup,2024,2024-05-25,Zweigen Kanazawa,Konan University,1,2,1,1
 Emperor Cup,2024,2024-05-25,Sony Sendai,Tonan Maebashi,3,1,3,1
@@ -14777,7 +14788,7 @@ Emperor Cup,2024,2024-05-26,Mitsubishi Motors Mizushima FC,Kamatamare Sanuki,3,4
 Emperor Cup,2024,2024-05-26,FC Tokushima,J-Lease FC,0,1,0,0
 Emperor Cup,2024,2024-05-26,Arterivo Wakayama,Japan Soccer College,1,2,1,2
 Emperor Cup,2024,2024-05-26,Kataller Toyama,Kansai University FC,3,0,3,0
-Emperor Cup,2024,2024-05-26,Fukushima United,Oyama,8,0,8,0
+Emperor Cup,2024,2024-05-26,Fukushima United,Oyama,9,0,9,0
 Emperor Cup,2024,2024-05-26,Tsukuba University,Meiji University FC,1,0,1,0
 Emperor Cup,2024,2024-05-26,Institute of Fitness,Giravanz Kitakyushu,0,3,0,3
 Emperor Cup,2024,2024-05-26,Fukui United,Omiya Ardija,0,3,0,3
@@ -14977,7 +14988,7 @@ J3 League,2024,2024-06-23,Azul Claro Numazu,Nara Club,3,0,3,0
 JFL,2024,2024-06-23,Urayasu,Honda Lock,2,1,2,1
 JFL,2024,2024-06-23,Maruyasu Okazaki,Suzuka Point Getters,2,1,2,1
 JFL,2024,2024-06-23,Veertien Mie,Biwako Shiga,1,1,1,1
-JFL,2024,2024-06-23,Okinawa SV,TIAMO Hirakata,1,2,1,2
+JFL,2024,2024-06-23,Okinawa SV,TIAMO Hirakata,2,3,2,3
 J1 League,2024,2024-06-26,Kashima Antlers,Gamba Osaka,0,0,0,0
 J1 League,2024,2024-06-26,Tokyo,Consadole Sapporo,1,0,1,0
 J1 League,2024,2024-06-26,Kawasaki Frontale,Shonan Bellmare,1,1,1,1
@@ -15320,7 +15331,7 @@ JFL,2024,2024-09-07,Tochigi City,Reinmeer Aomori,0,0,0,0
 League Cup QF,2024,2024-09-08,Consadole Sapporo,Yokohama F. Marinos,3,1,3,1
 League Cup QF,2024,2024-09-08,Ventforet Kofu,Kawasaki Frontale,1,1,1,1
 League Cup QF,2024,2024-09-08,Machida Zelvia,Albirex Niigata,2,0,2,0
-League Cup QF,2024,2024-09-08,Sanfrecce Hiroshima,Nagoya Grampus,1,2,0,1
+League Cup QF,2024,2024-09-08,Sanfrecce Hiroshima,Nagoya Grampus,1,3,0,1
 J2 League,2024,2024-09-08,Fagiano Okayama,Blaublitz Akita,0,1,0,1
 J3 League,2024,2024-09-08,Nara Club,Kataller Toyama,0,0,0,0
 J3 League,2024,2024-09-08,Kamatamare Sanuki,Gifu,4,0,4,0
@@ -15589,7 +15600,7 @@ JFL,2024,2024-10-27,Reinmeer Aomori,Biwako Shiga,1,2,1,2
 J1 League,2024,2024-10-30,Yokohama F. Marinos,Urawa Reds,0,0,0,0
 J1 League,2024,2024-11-01,Kawasaki Frontale,Kashima Antlers,1,3,1,3
 J1 League,2024,2024-11-01,Vissel Kobe,Jubilo Iwata,2,0,2,0
-League Cup Final,2024,2024-11-02,Nagoya Grampus,Albirex Niigata,3,2,2,2
+League Cup Final,2024,2024-11-02,Nagoya Grampus,Albirex Niigata,4,3,2,2
 J3 League,2024,2024-11-02,Omiya Ardija,Gainare Tottori,5,4,5,4
 J3 League,2024,2024-11-02,YSCC,Parceiro Nagano,1,1,1,1
 J3 League,2024,2024-11-02,Sagamihara,Kataller Toyama,2,2,2,2
@@ -15858,7 +15869,7 @@ J3 League,2025,2025-03-09,Vanraure Hachinohe,Sagamihara,1,2,1,2
 J3 League,2025,2025-03-09,Zweigen Kanazawa,Kochi United,1,2,1,2
 J3 League,2025,2025-03-09,Azul Claro Numazu,Tochigi,0,0,0,0
 J3 League,2025,2025-03-09,Tegevajaro Miyazaki,Matsumoto Yamaga,0,0,0,0
-JFL,2025,2025-03-09,Okinawa SV,Urayasu,0,0,0,0
+JFL,2025,2025-03-09,Okinawa SV,Urayasu,1,0,1,0
 JFL,2025,2025-03-09,YSCC,Honda,0,0,0,0
 JFL,2025,2025-03-09,TIAMO Hirakata,Porvenir Kashihara,2,1,2,1
 JFL,2025,2025-03-09,Biwako Shiga,Suzuka Point Getters,4,2,4,2
@@ -15941,7 +15952,7 @@ JFL,2025,2025-03-23,TIAMO Hirakata,Honda,2,4,2,4
 JFL,2025,2025-03-23,Biwako Shiga,Porvenir Kashihara,2,1,2,1
 JFL,2025,2025-03-23,Veertien Mie,Honda Lock,2,1,2,1
 JFL,2025,2025-03-23,Tokyo Musashino City,Grulla Morioka,1,2,1,2
-JFL,2025,2025-03-23,Verspah Oita,Maruyasu Okazaki,0,0,0,0
+JFL,2025,2025-03-23,Verspah Oita,Maruyasu Okazaki,2,0,2,0
 League Cup,2025,2025-03-26,Fukushima United,Consadole Sapporo,6,3,3,3
 League Cup,2025,2025-03-26,Mito Hollyhock,Roasso Kumamoto,1,0,1,0
 League Cup,2025,2025-03-26,Tochigi,Vegalta Sendai,1,0,0,0
@@ -15954,6 +15965,7 @@ League Cup,2025,2025-03-26,Ehime,Blaublitz Akita,0,2,0,2
 League Cup,2025,2025-03-26,Sagamihara,Shimizu S-Pulse,1,3,1,3
 League Cup,2025,2025-03-26,Oita Trinita,Renofa Yamaguchi,2,3,2,3
 League Cup,2025,2025-03-26,Kagoshima United,Montedio Yamagata,0,2,0,2
+League Cup,2025,2025-03-26,Matsumoto Yamaga,Sagan Tosu,1,0,0,0
 J1 League,2025,2025-03-28,Cerezo Osaka,Urawa Reds,1,1,1,1
 J1 League,2025,2025-03-29,Fagiano Okayama,Yokohama F. Marinos,1,0,1,0
 J1 League,2025,2025-03-29,Shimizu S-Pulse,Shonan Bellmare,3,0,3,0
@@ -16089,6 +16101,14 @@ JFL,2025,2025-04-13,Grulla Morioka,Suzuka Point Getters,1,2,1,2
 J1 League,2025,2025-04-16,Yokohama F. Marinos,Shimizu S-Pulse,2,3,2,3
 J1 League,2025,2025-04-16,Vissel Kobe,Kawasaki Frontale,2,1,2,1
 J1 League,2025,2025-04-16,Urawa Reds,Kyoto Sanga,2,1,2,1
+League Cup,2025,2025-04-16,Mito Hollyhock,Gamba Osaka,0,1,0,0
+League Cup,2025,2025-04-16,Omiya Ardija,Tokyo,1,3,1,1
+League Cup,2025,2025-04-16,Kataller Toyama,Nagoya Grampus,2,1,0,0
+League Cup,2025,2025-04-16,Giravanz Kitakyushu,Yokohama,1,2,1,2
+League Cup,2025,2025-04-16,Imabari,Cerezo Osaka,3,4,3,3
+League Cup,2025,2025-04-16,Blaublitz Akita,Tokyo Verdy,1,2,1,1
+League Cup,2025,2025-04-16,Fukushima United,Kashiwa Reysol,2,3,2,3
+League Cup,2025,2025-04-16,Tochigi,Avispa Fukuoka,1,2,1,2
 J3 League,2025,2025-04-18,Osaka,ThespaKusatsu Gunma,4,3,4,3
 J1 League,2025,2025-04-19,Albirex Niigata,Kyoto Sanga,1,2,1,2
 J2 League,2025,2025-04-19,Montedio Yamagata,Ehime,2,3,2,3
@@ -16228,7 +16248,7 @@ J3 League,2025,2025-05-06,Ryūkyū,Kagoshima United,1,2,1,2
 J3 League,2025,2025-05-06,Gifu,Azul Claro Numazu,3,2,3,2
 J1 League,2025,2025-05-07,Machida Zelvia,Kyoto Sanga,1,2,1,2
 J1 League,2025,2025-05-07,Shonan Bellmare,Sanfrecce Hiroshima,0,1,0,1
-J1 League,2025,2025-05-07,Vissel Kobe,Cerezo Osaka,1,3,1,3
+J1 League,2025,2025-05-06,Vissel Kobe,Cerezo Osaka,1,3,1,3
 J3 League,2025,2025-05-07,Osaka,Matsumoto Yamaga,1,0,1,0
 J2 League,2025,2025-05-10,Omiya Ardija,Vegalta Sendai,3,0,3,0
 J1 League,2025,2025-05-10,Yokohama,Avispa Fukuoka,1,0,1,0
@@ -16387,7 +16407,7 @@ League Cup PO,2025,2025-06-04,Cerezo Osaka,Yokohama,4,1,4,1
 League Cup PO,2025,2025-06-04,Shonan Bellmare,Jubilo Iwata,2,0,2,0
 League Cup PO,2025,2025-06-04,Tokyo Verdy,Kashiwa Reysol,0,3,0,3
 League Cup PO,2025,2025-06-04,Avispa Fukuoka,Sanfrecce Hiroshima,1,0,1,0
-JFL,2025,2025-06-06,Urayasu,Honda Lock,2,0,2,0
+JFL,2025,2025-06-07,Urayasu,Honda Lock,2,0,2,0
 J2 League,2025,2025-06-07,Imabari,Oita Trinita,1,1,1,1
 J3 League,2025,2025-06-07,Matsumoto Yamaga,Fukushima United,1,2,1,2
 J3 League,2025,2025-06-07,Kamatamare Sanuki,Osaka,0,3,0,3
@@ -16593,7 +16613,7 @@ JFL,2025,2025-07-06,Reinmeer Aomori,Biwako Shiga,0,1,0,1
 JFL,2025,2025-07-06,Honda Lock,YSCC,3,0,3,0
 JFL,2025,2025-07-06,Porvenir Kashihara,Verspah Oita,0,0,0,0
 JFL,2025,2025-07-06,Suzuka Point Getters,Veertien Mie,3,3,3,3
-JFL,2025,2025-07-11,Porvenir Kashihara,TIAMO Hirakata,1,1,1,1
+JFL,2025,2025-07-12,Porvenir Kashihara,TIAMO Hirakata,1,1,1,1
 J2 League,2025,2025-07-12,Blaublitz Akita,Roasso Kumamoto,3,2,3,2
 J2 League,2025,2025-07-12,Iwaki,V-Varen Nagasaki,1,1,1,1
 J2 League,2025,2025-07-12,Mito Hollyhock,Kataller Toyama,3,0,3,0
@@ -16636,7 +16656,7 @@ Emperor Cup,2025,2025-07-16,Machida Zelvia,Kataller Toyama,2,1,2,1
 Emperor Cup,2025,2025-07-16,Kyoto Sanga,Yokohama,4,3,1,1
 Emperor Cup,2025,2025-07-16,Tokyo Verdy,Sagan Tosu,1,0,1,0
 Emperor Cup,2025,2025-07-16,Nagoya Grampus,Roasso Kumamoto,2,1,2,1
-JFL,2025,2025-07-18,Biwako Shiga,Grulla Morioka,1,3,1,3
+JFL,2025,2025-07-21,Biwako Shiga,Grulla Morioka,1,3,1,3
 J1 League,2025,2025-07-19,Tokyo,Urawa Reds,3,2,3,2
 J1 League,2025,2025-07-19,Shonan Bellmare,Cerezo Osaka,3,3,3,3
 J3 League,2025,2025-07-19,Tochigi City,ThespaKusatsu Gunma,1,1,1,1
@@ -16830,16 +16850,16 @@ League Cup QF,2025,2025-09-03,Shonan Bellmare,Sanfrecce Hiroshima,3,2,3,2
 League Cup QF,2025,2025-09-03,Yokohama F. Marinos,Kashiwa Reysol,1,4,1,4
 League Cup QF,2025,2025-09-03,Yokohama,Vissel Kobe,2,0,2,0
 League Cup QF,2025,2025-09-03,Urawa Reds,Kawasaki Frontale,1,1,1,1
-J3 League,2025,2025-09-05,Vanraure Hachinohe,Azul Claro Numazu,1,0,1,0
-J3 League,2025,2025-09-05,Tochigi City,Matsumoto Yamaga,3,2,3,2
-J3 League,2025,2025-09-05,Sagamihara,Parceiro Nagano,2,1,2,1
-J3 League,2025,2025-09-05,Nara Club,Kamatamare Sanuki,4,3,4,3
-J3 League,2025,2025-09-05,Gainare Tottori,Fukushima United,1,2,1,2
-J3 League,2025,2025-09-05,Giravanz Kitakyushu,Gifu,0,1,0,1
-J3 League,2025,2025-09-05,Tegevajaro Miyazaki,Tochigi,2,3,2,3
-J3 League,2025,2025-09-05,Kagoshima United,Kochi United,4,1,4,1
-J3 League,2025,2025-09-05,Ryūkyū,ThespaKusatsu Gunma,3,2,3,2
-J3 League,2025,2025-09-06,Zweigen Kanazawa,Osaka,2,1,2,1
+J3 League,2025,2025-09-06,Vanraure Hachinohe,Azul Claro Numazu,1,0,1,0
+J3 League,2025,2025-09-06,Tochigi City,Matsumoto Yamaga,3,2,3,2
+J3 League,2025,2025-09-06,Sagamihara,Parceiro Nagano,2,1,2,1
+J3 League,2025,2025-09-06,Nara Club,Kamatamare Sanuki,4,3,4,3
+J3 League,2025,2025-09-06,Gainare Tottori,Fukushima United,1,2,1,2
+J3 League,2025,2025-09-06,Giravanz Kitakyushu,Gifu,0,1,0,1
+J3 League,2025,2025-09-06,Tegevajaro Miyazaki,Tochigi,2,3,2,3
+J3 League,2025,2025-09-06,Kagoshima United,Kochi United,4,1,4,1
+J3 League,2025,2025-09-06,Ryūkyū,ThespaKusatsu Gunma,3,2,3,2
+J3 League,2025,2025-09-07,Zweigen Kanazawa,Osaka,2,1,2,1
 JFL,2025,2025-09-06,Biwako Shiga,TIAMO Hirakata,3,1,3,1
 JFL,2025,2025-09-06,Reinmeer Aomori,Criacao Shinjuku,2,1,2,1
 JFL,2025,2025-09-07,Okinawa SV,YSCC,4,0,4,0
@@ -16855,29 +16875,29 @@ League Cup QF,2025,2025-09-07,Kawasaki Frontale,Urawa Reds,3,2,2,2
 J1 League,2025,2025-09-12,Machida Zelvia,Yokohama,1,1,1,1
 J1 League,2025,2025-09-12,Vissel Kobe,Kashiwa Reysol,0,0,0,0
 J1 League,2025,2025-09-12,Sanfrecce Hiroshima,Kyoto Sanga,1,1,1,1
-J2 League,2025,2025-09-12,Consadole Sapporo,Iwaki,1,5,1,5
-J2 League,2025,2025-09-12,Vegalta Sendai,Mito Hollyhock,1,1,1,1
-J2 League,2025,2025-09-12,Omiya Ardija,V-Varen Nagasaki,1,2,1,2
-J2 League,2025,2025-09-12,Ventforet Kofu,Sagan Tosu,2,3,2,3
-J2 League,2025,2025-09-12,Jubilo Iwata,Imabari,1,0,1,0
-J2 League,2025,2025-09-12,Fujieda MYFC,Oita Trinita,1,1,1,1
-J3 League,2025,2025-09-12,Fukushima United,Kamatamare Sanuki,4,2,4,2
-J3 League,2025,2025-09-12,Sagamihara,Gifu,0,5,0,5
-J3 League,2025,2025-09-12,Matsumoto Yamaga,Azul Claro Numazu,2,0,2,0
-J3 League,2025,2025-09-12,Parceiro Nagano,Gainare Tottori,1,1,1,1
-J3 League,2025,2025-09-12,Nara Club,Kagoshima United,0,2,0,2
-J3 League,2025,2025-09-12,Giravanz Kitakyushu,ThespaKusatsu Gunma,1,0,1,0
+J2 League,2025,2025-09-13,Consadole Sapporo,Iwaki,1,5,1,5
+J2 League,2025,2025-09-13,Vegalta Sendai,Mito Hollyhock,1,1,1,1
+J2 League,2025,2025-09-13,Omiya Ardija,V-Varen Nagasaki,1,2,1,2
+J2 League,2025,2025-09-13,Ventforet Kofu,Sagan Tosu,2,3,2,3
+J2 League,2025,2025-09-13,Jubilo Iwata,Imabari,1,0,1,0
+J2 League,2025,2025-09-13,Fujieda MYFC,Oita Trinita,1,1,1,1
+J3 League,2025,2025-09-13,Fukushima United,Kamatamare Sanuki,4,2,4,2
+J3 League,2025,2025-09-13,Sagamihara,Gifu,0,5,0,5
+J3 League,2025,2025-09-13,Matsumoto Yamaga,Azul Claro Numazu,2,0,2,0
+J3 League,2025,2025-09-13,Parceiro Nagano,Gainare Tottori,1,1,1,1
+J3 League,2025,2025-09-13,Nara Club,Kagoshima United,0,2,0,2
+J3 League,2025,2025-09-13,Giravanz Kitakyushu,ThespaKusatsu Gunma,1,0,1,0
 J1 League,2025,2025-09-13,Kashima Antlers,Shonan Bellmare,3,0,3,0
 J1 League,2025,2025-09-13,Yokohama F. Marinos,Kawasaki Frontale,0,3,0,3
 J1 League,2025,2025-09-13,Albirex Niigata,Shimizu S-Pulse,0,1,0,1
 J1 League,2025,2025-09-13,Gamba Osaka,Urawa Reds,1,0,1,0
 J1 League,2025,2025-09-13,Fagiano Okayama,Nagoya Grampus,0,1,0,1
 J1 League,2025,2025-09-13,Avispa Fukuoka,Cerezo Osaka,2,4,2,4
-J2 League,2025,2025-09-13,Blaublitz Akita,Ehime,3,2,3,2
-J2 League,2025,2025-09-13,Montedio Yamagata,Kataller Toyama,3,0,3,0
-J2 League,2025,2025-09-13,Renofa Yamaguchi,JEF United,2,1,2,1
-J3 League,2025,2025-09-13,Kochi United,Tochigi,0,1,0,1
-J3 League,2025,2025-09-13,Tegevajaro Miyazaki,Vanraure Hachinohe,1,0,1,0
+J2 League,2025,2025-09-14,Blaublitz Akita,Ehime,3,2,3,2
+J2 League,2025,2025-09-14,Montedio Yamagata,Kataller Toyama,3,0,3,0
+J2 League,2025,2025-09-14,Renofa Yamaguchi,JEF United,2,1,2,1
+J3 League,2025,2025-09-14,Kochi United,Tochigi,0,1,0,1
+J3 League,2025,2025-09-14,Tegevajaro Miyazaki,Vanraure Hachinohe,1,0,1,0
 JFL,2025,2025-09-13,Maruyasu Okazaki,Grulla Morioka,0,0,0,0
 JFL,2025,2025-09-13,Honda Lock,Urayasu,0,4,0,4
 JFL,2025,2025-09-13,YSCC,Reinmeer Aomori,1,2,1,2
@@ -16885,39 +16905,39 @@ JFL,2025,2025-09-13,Veertien Mie,Biwako Shiga,0,1,0,1
 JFL,2025,2025-09-13,Verspah Oita,Okinawa SV,2,4,2,4
 JFL,2025,2025-09-13,Honda,Porvenir Kashihara,3,2,3,2
 JFL,2025,2025-09-13,Criacao Shinjuku,Suzuka Point Getters,1,1,1,1
-J2 League,2025,2025-09-14,Roasso Kumamoto,Tokushima Vortis,2,1,2,1
-J3 League,2025,2025-09-14,Osaka,Tochigi City,1,0,1,0
-J3 League,2025,2025-09-14,Ryūkyū,Zweigen Kanazawa,1,0,1,0
+J2 League,2025,2025-09-15,Roasso Kumamoto,Tokushima Vortis,2,1,2,1
+J3 League,2025,2025-09-15,Osaka,Tochigi City,1,0,1,0
+J3 League,2025,2025-09-15,Ryūkyū,Zweigen Kanazawa,1,0,1,0
 J1 League,2025,2025-09-15,Tokyo,Tokyo Verdy,1,0,1,0
 JFL,2025,2025-09-15,TIAMO Hirakata,Tokyo Musashino City,4,0,4,0
-J3 League,2025,2025-09-18,Osaka,Giravanz Kitakyushu,0,3,0,3
-J1 League,2025,2025-09-19,Urawa Reds,Kashima Antlers,0,1,0,1
-J1 League,2025,2025-09-19,Tokyo Verdy,Fagiano Okayama,4,2,4,2
-J1 League,2025,2025-09-19,Kawasaki Frontale,Tokyo,0,1,0,1
-J1 League,2025,2025-09-19,Yokohama F. Marinos,Avispa Fukuoka,2,0,2,0
-J1 League,2025,2025-09-19,Yokohama,Albirex Niigata,1,0,1,0
-J1 League,2025,2025-09-19,Nagoya Grampus,Shonan Bellmare,3,1,3,1
-J1 League,2025,2025-09-19,Kyoto Sanga,Shimizu S-Pulse,0,1,0,1
-J1 League,2025,2025-09-19,Cerezo Osaka,Kashiwa Reysol,1,1,1,1
-J2 League,2025,2025-09-19,Vegalta Sendai,Montedio Yamagata,3,1,3,1
-J2 League,2025,2025-09-19,Iwaki,Mito Hollyhock,0,0,0,0
-J2 League,2025,2025-09-19,Omiya Ardija,Imabari,2,3,2,3
-J2 League,2025,2025-09-19,Ventforet Kofu,Blaublitz Akita,1,1,1,1
-J2 League,2025,2025-09-19,Fujieda MYFC,Jubilo Iwata,2,1,2,1
-J2 League,2025,2025-09-19,Tokushima Vortis,Consadole Sapporo,1,2,1,2
-J2 League,2025,2025-09-19,Ehime,JEF United,0,1,0,1
-J2 League,2025,2025-09-19,Sagan Tosu,Roasso Kumamoto,4,2,4,2
-J2 League,2025,2025-09-19,V-Varen Nagasaki,Kataller Toyama,1,1,1,1
-J2 League,2025,2025-09-19,Oita Trinita,Renofa Yamaguchi,1,0,1,0
-J3 League,2025,2025-09-19,Vanraure Hachinohe,Fukushima United,1,0,1,0
-J3 League,2025,2025-09-19,Tochigi,Ryūkyū,4,1,4,1
-J3 League,2025,2025-09-19,Tochigi City,Kochi United,3,0,3,0
-J3 League,2025,2025-09-19,Azul Claro Numazu,Nara Club,1,0,1,0
-J3 League,2025,2025-09-19,Gifu,Parceiro Nagano,2,1,2,1
-J3 League,2025,2025-09-19,Gainare Tottori,ThespaKusatsu Gunma,3,1,3,1
-J3 League,2025,2025-09-19,Kagoshima United,Tegevajaro Miyazaki,2,0,2,0
-JFL,2025,2025-09-19,Criacao Shinjuku,TIAMO Hirakata,3,2,3,2
-J3 League,2025,2025-09-20,Kamatamare Sanuki,Sagamihara,2,0,2,0
+J3 League,2025,2025-09-19,Osaka,Giravanz Kitakyushu,0,3,0,3
+J1 League,2025,2025-09-20,Urawa Reds,Kashima Antlers,0,1,0,1
+J1 League,2025,2025-09-20,Tokyo Verdy,Fagiano Okayama,4,2,4,2
+J1 League,2025,2025-09-20,Kawasaki Frontale,Tokyo,0,1,0,1
+J1 League,2025,2025-09-20,Yokohama F. Marinos,Avispa Fukuoka,2,0,2,0
+J1 League,2025,2025-09-20,Yokohama,Albirex Niigata,1,0,1,0
+J1 League,2025,2025-09-20,Nagoya Grampus,Shonan Bellmare,3,1,3,1
+J1 League,2025,2025-09-20,Kyoto Sanga,Shimizu S-Pulse,0,1,0,1
+J1 League,2025,2025-09-20,Cerezo Osaka,Kashiwa Reysol,1,1,1,1
+J2 League,2025,2025-09-20,Vegalta Sendai,Montedio Yamagata,3,1,3,1
+J2 League,2025,2025-09-20,Iwaki,Mito Hollyhock,0,0,0,0
+J2 League,2025,2025-09-20,Omiya Ardija,Imabari,2,3,2,3
+J2 League,2025,2025-09-20,Ventforet Kofu,Blaublitz Akita,1,1,1,1
+J2 League,2025,2025-09-20,Fujieda MYFC,Jubilo Iwata,2,1,2,1
+J2 League,2025,2025-09-20,Tokushima Vortis,Consadole Sapporo,1,2,1,2
+J2 League,2025,2025-09-20,Ehime,JEF United,0,1,0,1
+J2 League,2025,2025-09-20,Sagan Tosu,Roasso Kumamoto,4,2,4,2
+J2 League,2025,2025-09-20,V-Varen Nagasaki,Kataller Toyama,1,1,1,1
+J2 League,2025,2025-09-20,Oita Trinita,Renofa Yamaguchi,1,0,1,0
+J3 League,2025,2025-09-20,Vanraure Hachinohe,Fukushima United,1,0,1,0
+J3 League,2025,2025-09-20,Tochigi,Ryūkyū,4,1,4,1
+J3 League,2025,2025-09-20,Tochigi City,Kochi United,3,0,3,0
+J3 League,2025,2025-09-20,Azul Claro Numazu,Nara Club,1,0,1,0
+J3 League,2025,2025-09-20,Gifu,Parceiro Nagano,2,1,2,1
+J3 League,2025,2025-09-20,Gainare Tottori,ThespaKusatsu Gunma,3,1,3,1
+J3 League,2025,2025-09-20,Kagoshima United,Tegevajaro Miyazaki,2,0,2,0
+JFL,2025,2025-09-21,Criacao Shinjuku,TIAMO Hirakata,3,2,3,2
+J3 League,2025,2025-09-21,Kamatamare Sanuki,Sagamihara,2,0,2,0
 JFL,2025,2025-09-20,Maruyasu Okazaki,Veertien Mie,0,1,0,1
 JFL,2025,2025-09-20,Honda Lock,Tokyo Musashino City,5,1,5,1
 JFL,2025,2025-09-20,Honda,Biwako Shiga,3,0,3,0
@@ -16935,32 +16955,32 @@ J1 League,2025,2025-09-23,Kyoto Sanga,Machida Zelvia,1,1,1,1
 J1 League,2025,2025-09-23,Gamba Osaka,Yokohama F. Marinos,3,1,3,1
 J1 League,2025,2025-09-23,Vissel Kobe,Tokyo Verdy,4,0,4,0
 J1 League,2025,2025-09-23,Fagiano Okayama,Yokohama,0,0,0,0
-J3 League,2025,2025-09-25,Vanraure Hachinohe,Kagoshima United,1,0,1,0
-J2 League,2025,2025-09-26,Consadole Sapporo,Vegalta Sendai,0,3,0,3
-J2 League,2025,2025-09-26,Montedio Yamagata,Renofa Yamaguchi,2,1,2,1
-J2 League,2025,2025-09-26,Iwaki,Ventforet Kofu,2,3,2,3
-J2 League,2025,2025-09-26,JEF United,Roasso Kumamoto,2,2,2,2
-J2 League,2025,2025-09-26,Jubilo Iwata,Omiya Ardija,3,4,3,4
-J2 League,2025,2025-09-26,Imabari,Sagan Tosu,1,1,1,1
-J2 League,2025,2025-09-26,Oita Trinita,Ehime,0,3,0,3
-J3 League,2025,2025-09-26,Tochigi City,Gainare Tottori,1,0,1,0
-J3 League,2025,2025-09-26,ThespaKusatsu Gunma,Sagamihara,1,1,1,1
-J3 League,2025,2025-09-26,Zweigen Kanazawa,Kamatamare Sanuki,2,1,2,1
-J3 League,2025,2025-09-26,Azul Claro Numazu,Gifu,1,2,1,2
-J3 League,2025,2025-09-26,Nara Club,Osaka,1,1,1,1
-J3 League,2025,2025-09-26,Giravanz Kitakyushu,Kochi United,0,2,0,2
-J3 League,2025,2025-09-26,Tegevajaro Miyazaki,Ryūkyū,4,2,4,2
+J3 League,2025,2025-09-26,Vanraure Hachinohe,Kagoshima United,1,0,1,0
+J2 League,2025,2025-09-27,Consadole Sapporo,Vegalta Sendai,0,3,0,3
+J2 League,2025,2025-09-27,Montedio Yamagata,Renofa Yamaguchi,2,1,2,1
+J2 League,2025,2025-09-27,Iwaki,Ventforet Kofu,2,3,2,3
+J2 League,2025,2025-09-27,JEF United,Roasso Kumamoto,2,2,2,2
+J2 League,2025,2025-09-27,Jubilo Iwata,Omiya Ardija,3,4,3,4
+J2 League,2025,2025-09-27,Imabari,Sagan Tosu,1,1,1,1
+J2 League,2025,2025-09-27,Oita Trinita,Ehime,0,3,0,3
+J3 League,2025,2025-09-27,Tochigi City,Gainare Tottori,1,0,1,0
+J3 League,2025,2025-09-27,ThespaKusatsu Gunma,Sagamihara,1,1,1,1
+J3 League,2025,2025-09-27,Zweigen Kanazawa,Kamatamare Sanuki,2,1,2,1
+J3 League,2025,2025-09-27,Azul Claro Numazu,Gifu,1,2,1,2
+J3 League,2025,2025-09-27,Nara Club,Osaka,1,1,1,1
+J3 League,2025,2025-09-27,Giravanz Kitakyushu,Kochi United,0,2,0,2
+J3 League,2025,2025-09-27,Tegevajaro Miyazaki,Ryūkyū,4,2,4,2
 J1 League,2025,2025-09-27,Tokyo Verdy,Urawa Reds,0,0,0,0
 J1 League,2025,2025-09-27,Machida Zelvia,Fagiano Okayama,1,0,1,0
 J1 League,2025,2025-09-27,Nagoya Grampus,Kashima Antlers,0,4,0,4
 J1 League,2025,2025-09-27,Gamba Osaka,Albirex Niigata,4,2,4,2
 J1 League,2025,2025-09-27,Vissel Kobe,Shimizu S-Pulse,2,1,2,1
 J1 League,2025,2025-09-27,Avispa Fukuoka,Sanfrecce Hiroshima,1,2,1,2
-J2 League,2025,2025-09-27,Blaublitz Akita,V-Varen Nagasaki,0,0,0,0
-J2 League,2025,2025-09-27,Mito Hollyhock,Fujieda MYFC,2,0,2,0
-J2 League,2025,2025-09-27,Kataller Toyama,Tokushima Vortis,1,3,1,3
-J3 League,2025,2025-09-27,Fukushima United,Parceiro Nagano,1,4,1,4
-J3 League,2025,2025-09-27,Matsumoto Yamaga,Tochigi,1,1,1,1
+J2 League,2025,2025-09-28,Blaublitz Akita,V-Varen Nagasaki,0,0,0,0
+J2 League,2025,2025-09-28,Mito Hollyhock,Fujieda MYFC,2,0,2,0
+J2 League,2025,2025-09-28,Kataller Toyama,Tokushima Vortis,1,3,1,3
+J3 League,2025,2025-09-28,Fukushima United,Parceiro Nagano,1,4,1,4
+J3 League,2025,2025-09-28,Matsumoto Yamaga,Tochigi,1,1,1,1
 JFL,2025,2025-09-27,Biwako Shiga,Honda Lock,2,2,2,2
 JFL,2025,2025-09-27,Reinmeer Aomori,Suzuka Point Getters,1,0,1,0
 JFL,2025,2025-09-27,TIAMO Hirakata,Maruyasu Okazaki,1,2,1,2
@@ -16973,40 +16993,40 @@ J1 League,2025,2025-09-28,Cerezo Osaka,Kyoto Sanga,1,2,1,2
 JFL,2025,2025-09-28,Urayasu,YSCC,0,3,0,3
 JFL,2025,2025-09-28,Tokyo Musashino City,Porvenir Kashihara,0,0,0,0
 JFL,2025,2025-09-28,Verspah Oita,Criacao Shinjuku,1,2,1,2
-J1 League,2025,2025-10-02,Shonan Bellmare,Tokyo Verdy,0,1,0,1
-J1 League,2025,2025-10-03,Kashima Antlers,Gamba Osaka,0,0,0,0
-J1 League,2025,2025-10-03,Urawa Reds,Vissel Kobe,1,0,1,0
-J1 League,2025,2025-10-03,Kashiwa Reysol,Yokohama F. Marinos,1,0,1,0
-J1 League,2025,2025-10-03,Albirex Niigata,Fagiano Okayama,1,1,1,1
-J1 League,2025,2025-10-03,Shimizu S-Pulse,Tokyo,1,1,1,1
-J1 League,2025,2025-10-03,Nagoya Grampus,Cerezo Osaka,2,1,2,1
-J1 League,2025,2025-10-03,Kyoto Sanga,Kawasaki Frontale,1,1,1,1
-J1 League,2025,2025-10-03,Sanfrecce Hiroshima,Machida Zelvia,2,1,2,1
-J1 League,2025,2025-10-03,Avispa Fukuoka,Yokohama,1,0,1,0
-J2 League,2025,2025-10-03,Consadole Sapporo,Montedio Yamagata,1,2,1,2
-J2 League,2025,2025-10-03,Vegalta Sendai,Omiya Ardija,1,2,1,2
-J2 League,2025,2025-10-03,JEF United,V-Varen Nagasaki,0,2,0,2
-J2 League,2025,2025-10-03,Ventforet Kofu,Jubilo Iwata,0,1,0,1
-J2 League,2025,2025-10-03,Fujieda MYFC,Kataller Toyama,0,1,0,1
-J3 League,2025,2025-10-03,Sagamihara,Vanraure Hachinohe,0,1,0,1
-J3 League,2025,2025-10-03,Parceiro Nagano,Zweigen Kanazawa,1,3,1,3
-J3 League,2025,2025-10-03,Gifu,ThespaKusatsu Gunma,2,1,2,1
-J3 League,2025,2025-10-03,Kagoshima United,Tochigi City,0,3,0,3
-J3 League,2025,2025-10-03,Ryūkyū,Nara Club,0,2,0,2
-J2 League,2025,2025-10-04,Blaublitz Akita,Oita Trinita,0,0,0,0
-J2 League,2025,2025-10-04,Renofa Yamaguchi,Sagan Tosu,1,2,1,2
-J2 League,2025,2025-10-04,Tokushima Vortis,Imabari,1,0,1,0
-J2 League,2025,2025-10-04,Ehime,Mito Hollyhock,1,3,1,3
-J2 League,2025,2025-10-04,Roasso Kumamoto,Iwaki,0,2,0,2
-J3 League,2025,2025-10-04,Fukushima United,Matsumoto Yamaga,1,0,1,0
-J3 League,2025,2025-10-04,Tochigi,Giravanz Kitakyushu,0,1,0,1
-J3 League,2025,2025-10-04,Gainare Tottori,Osaka,1,2,1,2
-J3 League,2025,2025-10-04,Kamatamare Sanuki,Tegevajaro Miyazaki,1,5,1,5
-J3 League,2025,2025-10-04,Kochi United,Azul Claro Numazu,0,1,0,1
+J1 League,2025,2025-10-03,Shonan Bellmare,Tokyo Verdy,0,1,0,1
+J1 League,2025,2025-10-05,Kashima Antlers,Gamba Osaka,0,0,0,0
+J1 League,2025,2025-10-04,Urawa Reds,Vissel Kobe,1,0,1,0
+J1 League,2025,2025-10-04,Kashiwa Reysol,Yokohama F. Marinos,1,0,1,0
+J1 League,2025,2025-10-04,Albirex Niigata,Fagiano Okayama,1,1,1,1
+J1 League,2025,2025-10-04,Shimizu S-Pulse,Tokyo,1,1,1,1
+J1 League,2025,2025-10-04,Nagoya Grampus,Cerezo Osaka,2,1,2,1
+J1 League,2025,2025-10-04,Kyoto Sanga,Kawasaki Frontale,1,1,1,1
+J1 League,2025,2025-10-04,Sanfrecce Hiroshima,Machida Zelvia,2,1,2,1
+J1 League,2025,2025-10-04,Avispa Fukuoka,Yokohama,1,0,1,0
+J2 League,2025,2025-10-04,Consadole Sapporo,Montedio Yamagata,1,2,1,2
+J2 League,2025,2025-10-04,Vegalta Sendai,Omiya Ardija,1,2,1,2
+J2 League,2025,2025-10-04,JEF United,V-Varen Nagasaki,0,2,0,2
+J2 League,2025,2025-10-04,Ventforet Kofu,Jubilo Iwata,0,1,0,1
+J2 League,2025,2025-10-04,Fujieda MYFC,Kataller Toyama,0,1,0,1
+J3 League,2025,2025-10-04,Sagamihara,Vanraure Hachinohe,0,1,0,1
+J3 League,2025,2025-10-04,Parceiro Nagano,Zweigen Kanazawa,1,3,1,3
+J3 League,2025,2025-10-04,Gifu,ThespaKusatsu Gunma,2,1,2,1
+J3 League,2025,2025-10-04,Kagoshima United,Tochigi City,0,3,0,3
+J3 League,2025,2025-10-04,Ryūkyū,Nara Club,0,2,0,2
+J2 League,2025,2025-10-05,Blaublitz Akita,Oita Trinita,0,0,0,0
+J2 League,2025,2025-10-05,Renofa Yamaguchi,Sagan Tosu,1,2,1,2
+J2 League,2025,2025-10-05,Tokushima Vortis,Imabari,1,0,1,0
+J2 League,2025,2025-10-05,Ehime,Mito Hollyhock,1,3,1,3
+J2 League,2025,2025-10-05,Roasso Kumamoto,Iwaki,0,2,0,2
+J3 League,2025,2025-10-05,Fukushima United,Matsumoto Yamaga,1,0,1,0
+J3 League,2025,2025-10-05,Tochigi,Giravanz Kitakyushu,0,1,0,1
+J3 League,2025,2025-10-05,Gainare Tottori,Osaka,1,2,1,2
+J3 League,2025,2025-10-05,Kamatamare Sanuki,Tegevajaro Miyazaki,1,5,1,5
+J3 League,2025,2025-10-05,Kochi United,Azul Claro Numazu,0,1,0,1
 League Cup SF,2025,2025-10-08,Yokohama,Sanfrecce Hiroshima,0,2,0,2
 League Cup SF,2025,2025-10-08,Kawasaki Frontale,Kashiwa Reysol,3,1,3,1
 J3 League,2025,2025-10-10,Osaka,Ryūkyū,3,0,3,0
-JFL,2025,2025-10-10,Grulla Morioka,Tokyo Musashino City,3,1,3,1
+JFL,2025,2025-10-12,Grulla Morioka,Tokyo Musashino City,3,1,3,1
 J3 League,2025,2025-10-11,Tochigi City,Nara Club,3,0,3,0
 J3 League,2025,2025-10-11,Giravanz Kitakyushu,Kagoshima United,1,1,1,1
 JFL,2025,2025-10-11,Honda,TIAMO Hirakata,1,1,1,1
@@ -17083,7 +17103,7 @@ JFL,2025,2025-10-25,Urayasu,Tokyo Musashino City,1,1,1,1
 JFL,2025,2025-10-25,Okinawa SV,Biwako Shiga,1,3,1,3
 JFL,2025,2025-10-25,Honda Lock,Criacao Shinjuku,1,1,1,1
 JFL,2025,2025-10-25,Porvenir Kashihara,YSCC,1,3,1,3
-J1 League,2025,2025-10-26,Cerezo Osaka,Kawasaki Frontale,2,0,2,0
+J1 League,2025,2025-10-25,Cerezo Osaka,Kawasaki Frontale,2,0,2,0
 J1 League,2025,2025-10-26,Albirex Niigata,Vissel Kobe,2,2,2,2
 J1 League,2025,2025-10-26,Avispa Fukuoka,Shonan Bellmare,1,0,1,0
 J2 League,2025,2025-10-26,Vegalta Sendai,Sagan Tosu,3,2,3,2
@@ -17155,7 +17175,7 @@ J3 League,2025,2025-11-09,Kochi United,Matsumoto Yamaga,0,1,0,1
 J3 League,2025,2025-11-09,Giravanz Kitakyushu,Fukushima United,1,2,1,2
 J3 League,2025,2025-11-09,Ryūkyū,Azul Claro Numazu,2,3,2,3
 J3 League,2025,2025-11-09,Gifu,Gainare Tottori,2,4,2,4
-J3 League,2025,2025-11-09,Osaka,Parceiro Nagano,3,0,3,0
+J3 League,2025,2025-11-10,Osaka,Parceiro Nagano,3,0,3,0
 J2 League,2025,2025-11-09,Kataller Toyama,Sagan Tosu,3,1,3,1
 J2 League,2025,2025-11-09,Vegalta Sendai,Roasso Kumamoto,2,0,2,0
 J2 League,2025,2025-11-09,Tokushima Vortis,Ventforet Kofu,4,1,4,1
@@ -17837,36 +17857,36 @@ J2/3 100 Year Vision,2026,2026-05-31,Kamatamare Sanuki,Giravanz Kitakyushu,3,1,3
 J2/3 100 Year Vision,2026,2026-05-31,Imabari,Ryūkyū,1,2,1,2
 J2/3 100 Year Vision,2026,2026-05-31,Montedio Yamagata,Matsumoto Yamaga,1,2,1,1
 J2/3 100 Year Vision,2026,2026-06-01,Vanraure Hachinohe,Fukushima United,0,1,0,1
-J1 100 Year Vision,2026,2026-05-06,Kashima Antlers,Vissel Kobe,2,0,2,0
-J1 100 Year Vision,2026,2026-05-06,Kawasaki Frontale,Sanfrecce Hiroshima,0,1,0,1
-J1 100 Year Vision,2026,2026-05-06,Machida Zelvia,Nagoya Grampus,2,1,0,0
-J1 100 Year Vision,2026,2026-05-06,Tokyo,Cerezo Osaka,1,3,1,3
-J1 100 Year Vision,2026,2026-05-06,JEF United,Avispa Fukuoka,1,2,1,2
-J1 100 Year Vision,2026,2026-05-06,Tokyo Verdy,Gamba Osaka,2,4,2,4
-J1 100 Year Vision,2026,2026-05-06,Mito Hollyhock,V-Varen Nagasaki,0,1,0,1
-J1 100 Year Vision,2026,2026-05-06,Kashiwa Reysol,Kyoto Sanga,0,1,0,1
-J1 100 Year Vision,2026,2026-05-06,Yokohama F. Marinos,Shimizu S-Pulse,3,0,3,0
-J1 100 Year Vision,2026,2026-05-06,Urawa Reds,Fagiano Okayama,0,2,0,2
-J2/3 100 Year Vision,2026,2026-05-05,Kamatamare Sanuki,Parceiro Nagano,0,1,0,0
-J2/3 100 Year Vision,2026,2026-05-06,Fujieda MYFC,Ehime,1,0,1,0
-J2/3 100 Year Vision,2026,2026-05-06,Omiya Ardija,Kochi United,2,1,2,1
-J2/3 100 Year Vision,2026,2026-05-06,Albirex Niigata,Consadole Sapporo,1,0,0,0
-J2/3 100 Year Vision,2026,2026-05-06,Tegevajaro Miyazaki,Ventforet Kofu,2,1,2,1
-J2/3 100 Year Vision,2026,2026-05-06,Vegalta Sendai,Kataller Toyama,2,1,1,1
-J2/3 100 Year Vision,2026,2026-05-06,Tochigi City,Biwako Shiga,3,1,3,1
-J2/3 100 Year Vision,2026,2026-05-06,Sagamihara,Roasso Kumamoto,3,0,3,0
-J2/3 100 Year Vision,2026,2026-05-06,Matsumoto Yamaga,Nara Club,0,2,0,2
-J2/3 100 Year Vision,2026,2026-05-06,Yokohama,Renofa Yamaguchi,2,1,2,1
-J2/3 100 Year Vision,2026,2026-05-06,Gifu,Gainare Tottori,1,2,1,1
-J2/3 100 Year Vision,2026,2026-05-06,Jubilo Iwata,Osaka,2,3,2,2
-J2/3 100 Year Vision,2026,2026-05-06,Sagan Tosu,Shonan Bellmare,1,0,1,0
-J2/3 100 Year Vision,2026,2026-05-06,Vanraure Hachinohe,Imabari,1,2,1,1
-J2/3 100 Year Vision,2026,2026-05-06,Tokushima Vortis,Iwaki,2,0,2,0
-J2/3 100 Year Vision,2026,2026-05-06,Blaublitz Akita,Kagoshima United,0,2,0,2
-J2/3 100 Year Vision,2026,2026-05-06,Zweigen Kanazawa,ThespaKusatsu Gunma,4,1,4,1
-J2/3 100 Year Vision,2026,2026-05-06,Fukushima United,Ryūkyū,2,1,1,1
-J2/3 100 Year Vision,2026,2026-05-06,Tochigi,Giravanz Kitakyushu,2,1,1,1
-J2/3 100 Year Vision,2026,2026-05-06,Oita Trinita,Montedio Yamagata,1,0,1,0
+J1 100 Year Vision,2026,2026-06-06,Kashima Antlers,Vissel Kobe,2,0,2,0
+J1 100 Year Vision,2026,2026-06-06,Kawasaki Frontale,Sanfrecce Hiroshima,0,1,0,1
+J1 100 Year Vision,2026,2026-06-06,Machida Zelvia,Nagoya Grampus,2,1,0,0
+J1 100 Year Vision,2026,2026-06-06,Tokyo,Cerezo Osaka,1,3,1,3
+J1 100 Year Vision,2026,2026-06-06,JEF United,Avispa Fukuoka,1,2,1,2
+J1 100 Year Vision,2026,2026-06-06,Tokyo Verdy,Gamba Osaka,2,4,2,4
+J1 100 Year Vision,2026,2026-06-06,Mito Hollyhock,V-Varen Nagasaki,0,1,0,1
+J1 100 Year Vision,2026,2026-06-06,Kashiwa Reysol,Kyoto Sanga,0,1,0,1
+J1 100 Year Vision,2026,2026-06-06,Yokohama F. Marinos,Shimizu S-Pulse,3,0,3,0
+J1 100 Year Vision,2026,2026-06-06,Urawa Reds,Fagiano Okayama,0,2,0,2
+J2/3 100 Year Vision,2026,2026-06-05,Kamatamare Sanuki,Parceiro Nagano,0,1,0,0
+J2/3 100 Year Vision,2026,2026-06-06,Fujieda MYFC,Ehime,1,0,1,0
+J2/3 100 Year Vision,2026,2026-06-06,Omiya Ardija,Kochi United,2,1,2,1
+J2/3 100 Year Vision,2026,2026-06-06,Albirex Niigata,Consadole Sapporo,1,0,0,0
+J2/3 100 Year Vision,2026,2026-06-06,Tegevajaro Miyazaki,Ventforet Kofu,2,1,2,1
+J2/3 100 Year Vision,2026,2026-06-06,Vegalta Sendai,Kataller Toyama,2,1,1,1
+J2/3 100 Year Vision,2026,2026-06-06,Tochigi City,Biwako Shiga,3,1,3,1
+J2/3 100 Year Vision,2026,2026-06-06,Sagamihara,Roasso Kumamoto,3,0,3,0
+J2/3 100 Year Vision,2026,2026-06-06,Matsumoto Yamaga,Nara Club,0,2,0,2
+J2/3 100 Year Vision,2026,2026-06-06,Yokohama,Renofa Yamaguchi,2,1,2,1
+J2/3 100 Year Vision,2026,2026-06-06,Gifu,Gainare Tottori,1,2,1,1
+J2/3 100 Year Vision,2026,2026-06-06,Jubilo Iwata,Osaka,2,3,1,1
+J2/3 100 Year Vision,2026,2026-06-06,Sagan Tosu,Shonan Bellmare,1,0,1,0
+J2/3 100 Year Vision,2026,2026-06-07,Vanraure Hachinohe,Imabari,1,2,1,1
+J2/3 100 Year Vision,2026,2026-06-07,Tokushima Vortis,Iwaki,2,0,2,0
+J2/3 100 Year Vision,2026,2026-06-07,Blaublitz Akita,Kagoshima United,0,2,0,2
+J2/3 100 Year Vision,2026,2026-06-07,Zweigen Kanazawa,ThespaKusatsu Gunma,4,1,4,1
+J2/3 100 Year Vision,2026,2026-06-07,Fukushima United,Ryūkyū,2,1,1,1
+J2/3 100 Year Vision,2026,2026-06-07,Tochigi,Giravanz Kitakyushu,2,1,1,1
+J2/3 100 Year Vision,2026,2026-06-07,Oita Trinita,Montedio Yamagata,1,0,1,0
 J1 League,2026-27,2026-08-07,Yokohama F. Marinos,Kashima Antlers,3,4,3,4
 J1 League,2026-27,2026-08-07,Gamba Osaka,Urawa Reds,4,3,4,3
 J1 League,2026-27,2026-08-08,Cerezo Osaka,Fagiano Okayama,2,1,2,1
@@ -17927,17 +17947,17 @@ J3 League,2026-27,2026-08-16,Nara Club,Kagoshima United,1,3,1,3
 J3 League,2026-27,2026-08-16,Matsumoto Yamaga,Biwako Shiga,2,3,2,3
 J3 League,2026-27,2026-08-16,Ehime,Gainare Tottori,4,0,4,0
 Emperor Cup,2026-27,2026-08-19,Suzuka Point Getters,Basara Hyogo,2,1,1,1
-Emperor Cup,2026-27,2026-08-19,Gainare Tottori,Roasso Kumamoto,3,2,2,2
+Emperor Cup,2026-27,2026-08-19,Gainare Tottori,Roasso Kumamoto,3,2,1,1
 Emperor Cup,2026-27,2026-08-19,Tohoku Gakuin University,ThespaKusatsu Gunma,1,3,1,3
 Emperor Cup,2026-27,2026-08-19,Tochigi,Urayasu,2,0,2,0
 Emperor Cup,2026-27,2026-08-19,Biwako Shiga,Japan Soccer College,2,1,2,1
 Emperor Cup,2026-27,2026-08-19,FC Tokushima,Kawasoe Club,1,0,1,0
-Emperor Cup,2026-27,2026-08-19,Giravanz Kitakyushu,Okinawa SV,1,2,1,2
-Emperor Cup,2026-27,2026-08-19,Beluga Rosso Iwami,Nagasaki Institute of Applied Science FC,2,0,2,0
+Emperor Cup,2026-27,2026-08-19,Giravanz Kitakyushu,Okinawa SV,1,2,1,1
+Emperor Cup,2026-27,2026-08-19,Beluga Rosso Iwami,Nagasaki International University,2,0,2,0
 Emperor Cup,2026-27,2026-08-19,Arterivo Wakayama,Azul Claro Numazu,0,6,0,6
-Emperor Cup,2026-27,2026-08-19,Veroskronos Tsuno,Kamatamare Sanuki,3,1,3,1
+Emperor Cup,2026-27,2026-08-19,Veroskronos Tsuno,Kamatamare Sanuki,3,1,1,1
 Emperor Cup,2026-27,2026-08-19,Verspah Oita,Kochi United,3,0,3,0
-Emperor Cup,2026-27,2026-08-19,Ryutsu Keizai University,Criacao Shinjuku,1,2,1,2
+Emperor Cup,2026-27,2026-08-19,Ryutsu Keizai University,Criacao Shinjuku,1,2,1,1
 Emperor Cup,2026-27,2026-08-19,Senshu University,Tsukuba University,2,1,2,1
 Emperor Cup,2026-27,2026-08-19,Fukushima United,Oyama,7,0,7,0
 Emperor Cup,2026-27,2026-08-19,Kanazawa Seiryo Uni,Kyoto Sangyo University SC,1,4,1,4
@@ -17989,12 +18009,12 @@ Emperor Cup,2026-27,2026-08-26,Kashima Antlers,Suzuka Point Getters,3,0,3,0
 Emperor Cup,2026-27,2026-08-26,Consadole Sapporo,Ventforet Kofu,1,3,1,3
 Emperor Cup,2026-27,2026-08-26,Tokyo Verdy,ThespaKusatsu Gunma,4,1,4,1
 Emperor Cup,2026-27,2026-08-26,Kawasaki Frontale,Tochigi,3,1,3,1
-Emperor Cup,2026-27,2026-08-26,Jubilo Iwata,Tegevajaro Miyazaki,0,1,0,1
+Emperor Cup,2026-27,2026-08-26,Jubilo Iwata,Tegevajaro Miyazaki,0,1,0,0
 Emperor Cup,2026-27,2026-08-26,Gamba Osaka,Biwako Shiga,2,0,2,0
 Emperor Cup,2026-27,2026-08-26,Sanfrecce Hiroshima,Okinawa SV,4,1,4,1
-Emperor Cup,2026-27,2026-08-26,Iwaki,Oita Trinita,2,0,2,0
+Emperor Cup,2026-27,2026-08-26,Iwaki,Oita Trinita,2,0,0,0
 Emperor Cup,2026-27,2026-08-26,Fagiano Okayama,Beluga Rosso Iwami,3,0,3,0
-Emperor Cup,2026-27,2026-08-26,JEF United,Azul Claro Numazu,2,1,1,1
+Emperor Cup,2026-27,2026-08-26,JEF United,Azul Claro Numazu,2,1,0,0
 Emperor Cup,2026-27,2026-08-26,Vissel Kobe,Veroskronos Tsuno,2,1,2,1
 Emperor Cup,2026-27,2026-08-26,Sagan Tosu,Kataller Toyama,4,0,4,0
 Emperor Cup,2026-27,2026-08-26,Avispa Fukuoka,Verspah Oita,1,0,0,0
@@ -18006,8 +18026,8 @@ Emperor Cup,2026-27,2026-08-26,Urawa Reds,Yamanashi Gakuin,3,0,3,0
 Emperor Cup,2026-27,2026-08-26,Omiya Ardija,Vanraure Hachinohe,2,0,2,0
 Emperor Cup,2026-27,2026-08-26,Albirex Niigata,Kagoshima United,0,4,0,4
 Emperor Cup,2026-27,2026-08-26,Kyoto Sanga,Maruyasu Okazaki,1,0,1,0
-Emperor Cup,2026-27,2026-08-26,Montedio Yamagata,Fujieda MYFC,3,5,3,5
-Emperor Cup,2026-27,2026-08-26,Shimizu S-Pulse,Osaka,2,1,2,1
+Emperor Cup,2026-27,2026-08-26,Montedio Yamagata,Fujieda MYFC,3,5,3,3
+Emperor Cup,2026-27,2026-08-26,Shimizu S-Pulse,Osaka,2,1,1,1
 Emperor Cup,2026-27,2026-08-26,V-Varen Nagasaki,Ehime,3,2,3,2
 Emperor Cup,2026-27,2026-08-26,Vegalta Sendai,Tochigi City,1,2,1,2
 Emperor Cup,2026-27,2026-08-26,Tokyo,Parceiro Nagano,6,0,6,0
@@ -18261,7 +18281,7 @@ J3 League,2026-27,2026-10-03,Ehime,ThespaKusatsu Gunma,3,1,3,1
 J3 League,2026-27,2026-10-03,Sagamihara,Osaka,1,0,1,0
 J3 League,2026-27,2026-10-03,Giravanz Kitakyushu,Kochi United,2,0,2,0
 J3 League,2026-27,2026-10-03,Ryūkyū,Zweigen Kanazawa,0,2,0,2
-JFL,2026-27,2026-10-03,VONDS Ichihara,Grulla Morioka,1,1,1,1
+JFL,2026-27,2026-10-03,VONDS Ichihara,Grulla Morioka,1,0,1,0
 JFL,2026-27,2026-10-03,Honda,Honda Lock,0,1,0,1
 JFL,2026-27,2026-10-03,Veertien Mie,Verspah Oita,3,0,3,0
 JFL,2026-27,2026-10-03,Tokyo Musashino City,Azul Claro Numazu,0,2,0,2
@@ -18339,7 +18359,7 @@ J1 League,2026-27,2026-10-17,Kashima Antlers,V-Varen Nagasaki,2,0,2,0
 J1 League,2026-27,2026-10-17,Cerezo Osaka,Kawasaki Frontale,2,4,2,4
 J1 League,2026-27,2026-10-17,Mito Hollyhock,Urawa Reds,0,1,0,1
 J1 League,2026-27,2026-10-17,Kashiwa Reysol,Nagoya Grampus,1,3,1,3
-J1 League,2026-27,2026-10-17,Shimizu S-Pulse,Gamba Osaka,2,3,2,3
+J1 League,2026-27,2026-10-17,Shimizu S-Pulse,Gamba Osaka,2,2,2,2
 J2 League,2026-27,2026-10-17,Consadole Sapporo,Blaublitz Akita,1,0,1,0
 J2 League,2026-27,2026-10-17,Vegalta Sendai,Tokushima Vortis,0,0,0,0
 J2 League,2026-27,2026-10-17,Tochigi City,Yokohama,1,1,1,1
@@ -18442,7 +18462,7 @@ League Cup,2026-27,2026-10-28,Mito Hollyhock,Cerezo Osaka,1,3,1,3
 League Cup,2026-27,2026-10-28,Nagoya Grampus,Urawa Reds,1,2,1,1
 League Cup,2026-27,2026-10-28,Sagan Tosu,Kawasaki Frontale,0,2,0,2
 J1 League,2026-27,2026-10-31,Mito Hollyhock,Sanfrecce Hiroshima,0,3,0,3
-J1 League,2026-27,2026-10-31,Machida Zelvia,Gamba Osaka,0,0,0,0
+J1 League,2026-27,2026-11-01,Machida Zelvia,Gamba Osaka,0,0,0,0
 J1 League,2026-27,2026-10-31,Fagiano Okayama,Tokyo,0,4,0,4
 J1 League,2026-27,2026-10-31,Kashima Antlers,Cerezo Osaka,4,1,4,1
 J1 League,2026-27,2026-10-31,Kashiwa Reysol,Urawa Reds,4,0,4,0
