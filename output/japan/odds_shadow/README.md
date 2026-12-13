@@ -1,6 +1,6 @@
 # Odds shadow: live prices corrected by past closing odds
 
-Run 2026-12-13 10:00 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
+Run 2026-12-13 10:03 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
 
 States from 16888 league matches with closing odds (step k 0.3; a state unchanged for 365 days counts as 0). Tilts, fitted offline:
 
@@ -78,9 +78,9 @@ Positive: the closing market has rated the club above the model in its recent ma
 | j2 | 2027-02-20 | Jubilo Iwata | Ventforet Kofu | 1.8 | 3.45 | 4.25 | 1.5 | 4.0 | 7.0 | 0.1226 | 0.274 | -0.369 |
 | j2 | 2027-02-20 | Sagan Tosu | Albirex Niigata | 2.5 | 3.25 | 2.75 | 1.9 | 3.4 | 3.85 | 0.1226 | 0.507 | -0.203 |
 | j2 | 2027-04-24 | Sagan Tosu | Tokushima Vortis | 2.05 | 3.3 | 3.45 | 1.67 | 3.6 | 5.0 | 0.1146 | 0.507 | -0.095 |
-| j2 | 2027-03-13 | Sagan Tosu | Imabari | 1.72 | 3.5 | 4.75 | 1.45 | 4.15 | 7.5 | 0.1122 | 0.507 | -0.066 |
+| j2 | 2027-03-13 | Sagan Tosu | Imabari | 1.72 | 3.6 | 4.75 | 1.45 | 4.15 | 7.5 | 0.1122 | 0.507 | -0.066 |
 | j1 | 2027-02-13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.5 | 4.25 | 6.25 | 0.1119 | 0.444 | -0.228 |
 | j2 | 2027-03-17 | Fujieda MYFC | Sagan Tosu | 3.45 | 3.3 | 2.05 | 5.5 | 3.75 | 1.61 | -0.1059 | -0.248 | 0.507 |
 | j2 | 2027-03-06 | Sagan Tosu | Montedio Yamagata | 1.83 | 3.45 | 4.25 | 1.53 | 3.85 | 6.5 | 0.1048 | 0.507 | -0.013 |
-| j2 | 2027-03-17 | Blaublitz Akita | Jubilo Iwata | 2.62 | 3.25 | 2.6 | 3.6 | 3.35 | 2.0 | -0.1027 | -0.388 | 0.274 |
-| j1 | 2027-04-10 | Tokyo | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.5 | 4.25 | 6.0 | 0.1018 | 0.377 | -0.228 |
+| j2 | 2027-03-17 | Blaublitz Akita | Jubilo Iwata | 2.62 | 3.25 | 2.6 | 3.6 | 3.35 | 2.0 | -0.1026 | -0.388 | 0.274 |
+| j1 | 2027-04-10 | Tokyo | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.5 | 4.25 | 6.25 | 0.1017 | 0.377 | -0.228 |
