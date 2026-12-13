@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2026-12-13** (18,779 matches). Generated 2026-12-13 10:09 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2026-12-13** (18,779 matches). Generated 2026-12-13 10:19 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 
@@ -21,6 +21,7 @@ HFA 30.7 Elo · draw rate 0.259 (level teams; league average 0.251) · goals/gam
 | 2026‑12‑19 | Vissel Kobe | Yokohama F. Marinos | 2.3 | 3.5 | 2.75 | 1.8 | 1.95 | 1.476 | 1.29 |
 | 2026‑12‑19 | Kawasaki Frontale | Kashiwa Reysol | 3 | 3.5 | 2.15 | 1.44 | 2.65 | 1.539 | 1.882 |
 | 2026‑12‑19 | Gamba Osaka | Machida Zelvia | 3.45 | 3.6 | 1.95 | 1.9 | 1.8 | 1.077 | 1.537 |
+| 2026‑12‑19 | Kyoto Sanga | Fagiano Okayama | 2.37 | 3.5 | 2.65 | 2.05 | 1.67 | 1.277 | 1.171 |
 
 ### Table and projection
 
