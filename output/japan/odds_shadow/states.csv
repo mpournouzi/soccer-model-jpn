@@ -2,19 +2,19 @@ team,state,elo_points,last_odds,in_targets_now
 Sagan Tosu,0.507,88,2026-12-12,True
 Sanfrecce Hiroshima,0.444,77,2026-12-13,True
 Tokyo,0.377,65,2026-12-13,True
+Kashiwa Reysol,0.359,62,2026-12-16,True
 Nagoya Grampus,0.348,60,2026-12-13,True
 Matsumoto Yamaga,0.347,60,2026-12-13,False
-Kashiwa Reysol,0.32,56,2026-12-13,True
 JEF United,0.31,54,2026-12-13,True
+Machida Zelvia,0.289,50,2026-12-16,True
 Urawa Reds,0.285,50,2026-12-13,True
 Jubilo Iwata,0.274,48,2026-12-13,True
-Machida Zelvia,0.269,47,2026-12-12,True
 Shimizu S-Pulse,0.267,46,2026-12-12,True
-Gamba Osaka,0.264,46,2026-12-12,True
 Maruyasu Okazaki,0.263,46,2026-12-13,False
 Kochi United,0.262,46,2026-12-13,False
 Kawasaki Frontale,0.247,43,2026-12-13,True
 Okinawa SV,0.229,40,2026-12-13,False
+Gamba Osaka,0.226,39,2026-12-16,True
 Gifu,0.218,38,2026-12-13,False
 Cerezo Osaka,0.196,34,2026-12-12,True
 Iwaki,0.194,34,2026-12-12,True
@@ -30,11 +30,11 @@ Tochigi,0.041,7,2026-12-13,False
 Fukushima United,0.035,6,2026-12-12,False
 Ehime,0.029,5,2026-12-13,False
 Honda,0.028,5,2026-12-12,False
-Kashima Antlers,0.027,5,2026-12-13,True
 Kyoto Sanga,0.026,5,2026-12-13,True
 Tokyo Verdy,0.026,5,2026-12-12,True
 Parceiro Nagano,0.021,4,2026-12-12,False
 Yokohama F. Marinos,0.017,3,2026-12-13,True
+Kashima Antlers,0.007,1,2026-12-16,True
 Cerezo Osaka U23,0.0,0,2020-12-20,False
 Cobaltore Onagawa,0.0,0,2018-11-18,False
 FC Kariya,0.0,0,2021-11-28,False
@@ -57,19 +57,19 @@ Renofa Yamaguchi,-0.029,-5,2026-12-13,False
 Oita Trinita,-0.032,-6,2026-12-12,True
 Shonan Bellmare,-0.038,-7,2026-12-13,True
 Nara Club,-0.04,-7,2026-12-12,False
+Azul Claro Numazu,-0.047,-8,2026-12-16,False
 Honda Lock,-0.056,-10,2026-12-13,False
 Omiya Ardija,-0.057,-10,2026-12-12,True
 Mito Hollyhock,-0.06,-10,2026-12-13,True
 Imabari,-0.066,-11,2026-12-13,True
-Azul Claro Numazu,-0.076,-13,2026-12-12,False
 Yokohama,-0.083,-14,2026-12-12,True
-TIAMO Hirakata,-0.089,-15,2026-12-13,False
 Grulla Morioka,-0.091,-16,2026-12-12,False
 Tokushima Vortis,-0.095,-17,2026-12-12,True
 J-Lease FC,-0.108,-19,2026-12-13,False
 Veertien Mie,-0.11,-19,2026-12-13,False
 Kataller Toyama,-0.116,-20,2026-12-12,True
 Sagamihara,-0.118,-20,2026-12-12,False
+TIAMO Hirakata,-0.118,-20,2026-12-16,False
 VONDS Ichihara,-0.123,-21,2026-12-13,False
 Biwako Shiga,-0.154,-27,2026-12-12,False
 V-Varen Nagasaki,-0.179,-31,2026-12-13,True

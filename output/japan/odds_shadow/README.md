@@ -1,8 +1,8 @@
 # Odds shadow: live prices corrected by past closing odds
 
-Run 2026-12-13 10:19 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
+Run 2026-12-16 18:02 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
 
-States from 16888 league matches with closing odds (step k 0.3; a state unchanged for 365 days counts as 0). Tilts, fitted offline:
+States from 16891 league matches with closing odds (step k 0.3; a state unchanged for 365 days counts as 0). Tilts, fitted offline:
 
 | target | a (live logit) | b (state difference) |
 |---|---|---|
@@ -17,11 +17,11 @@ Each side's last price before kick-off, 1X2 log loss on 90-minute results (negat
 
 | competition | matches | live | shadow | change % | se % | market |
 |---|---|---|---|---|---|---|
-| all | 89 | 1.05869 | 1.0486 | -0.95 | 1.22 |  |
+| all | 91 | 1.06017 | 1.05205 | -0.77 | 1.2 |  |
 | emperors_cup | 8 | 0.98954 | 0.98951 | -0.0 | 4.7 |  |
-| j1 | 42 | 1.10797 | 1.09884 | -0.82 | 1.53 |  |
+| j1 | 44 | 1.1088 | 1.10369 | -0.46 | 1.49 |  |
 | j2 | 39 | 1.0198 | 1.00662 | -1.29 | 2.11 |  |
-| with free closing odds | 32 | 1.14029 | 1.14624 |  |  | 1.1314 |
+| with free closing odds | 42 | 1.10797 | 1.09884 |  |  | 1.09374 |
 
 ## Club states
 
@@ -32,15 +32,15 @@ Positive: the closing market has rated the club above the model in its recent ma
 | Sagan Tosu | 0.507 | 88 | 2026-12-12 |
 | Sanfrecce Hiroshima | 0.444 | 77 | 2026-12-13 |
 | Tokyo | 0.377 | 65 | 2026-12-13 |
+| Kashiwa Reysol | 0.359 | 62 | 2026-12-16 |
 | Nagoya Grampus | 0.348 | 60 | 2026-12-13 |
-| Kashiwa Reysol | 0.32 | 56 | 2026-12-13 |
 | JEF United | 0.31 | 54 | 2026-12-13 |
+| Machida Zelvia | 0.289 | 50 | 2026-12-16 |
 | Urawa Reds | 0.285 | 50 | 2026-12-13 |
 | Jubilo Iwata | 0.274 | 48 | 2026-12-13 |
-| Machida Zelvia | 0.269 | 47 | 2026-12-12 |
 | Shimizu S-Pulse | 0.267 | 46 | 2026-12-12 |
-| Gamba Osaka | 0.264 | 46 | 2026-12-12 |
 | Kawasaki Frontale | 0.247 | 43 | 2026-12-13 |
+| Gamba Osaka | 0.226 | 39 | 2026-12-16 |
 | Cerezo Osaka | 0.196 | 34 | 2026-12-12 |
 | Iwaki | 0.194 | 34 | 2026-12-12 |
 | Vegalta Sendai | 0.189 | 33 | 2026-12-12 |
@@ -48,10 +48,10 @@ Positive: the closing market has rated the club above the model in its recent ma
 | Tegevajaro Miyazaki | 0.132 | 23 | 2026-12-12 |
 | Vissel Kobe | 0.084 | 15 | 2026-12-12 |
 | Avispa Fukuoka | 0.078 | 14 | 2026-12-13 |
-| Kashima Antlers | 0.027 | 5 | 2026-12-13 |
 | Kyoto Sanga | 0.026 | 5 | 2026-12-13 |
 | Tokyo Verdy | 0.026 | 5 | 2026-12-12 |
 | Yokohama F. Marinos | 0.017 | 3 | 2026-12-13 |
+| Kashima Antlers | 0.007 | 1 | 2026-12-16 |
 | Montedio Yamagata | -0.013 | -2 | 2026-12-13 |
 | Consadole Sapporo | -0.017 | -3 | 2026-12-12 |
 | Oita Trinita | -0.032 | -6 | 2026-12-12 |
@@ -79,8 +79,8 @@ Positive: the closing market has rated the club above the model in its recent ma
 | j2 | 2027-02-20 | Sagan Tosu | Albirex Niigata | 2.5 | 3.25 | 2.75 | 1.9 | 3.4 | 3.85 | 0.1226 | 0.507 | -0.203 |
 | j2 | 2027-04-24 | Sagan Tosu | Tokushima Vortis | 2.05 | 3.3 | 3.45 | 1.67 | 3.6 | 5.0 | 0.1146 | 0.507 | -0.095 |
 | j2 | 2027-03-13 | Sagan Tosu | Imabari | 1.72 | 3.6 | 4.75 | 1.45 | 4.15 | 7.5 | 0.1122 | 0.507 | -0.066 |
-| j1 | 2027-02-13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.5 | 4.25 | 6.25 | 0.1119 | 0.444 | -0.228 |
+| j1 | 2027-02-13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.5 | 4.3 | 6.25 | 0.1118 | 0.444 | -0.228 |
 | j2 | 2027-03-17 | Fujieda MYFC | Sagan Tosu | 3.45 | 3.3 | 2.05 | 5.5 | 3.75 | 1.61 | -0.1059 | -0.248 | 0.507 |
 | j2 | 2027-03-06 | Sagan Tosu | Montedio Yamagata | 1.83 | 3.45 | 4.25 | 1.53 | 3.85 | 6.5 | 0.1048 | 0.507 | -0.013 |
-| j2 | 2027-03-17 | Blaublitz Akita | Jubilo Iwata | 2.62 | 3.25 | 2.6 | 3.6 | 3.35 | 2.0 | -0.1026 | -0.388 | 0.274 |
-| j1 | 2027-04-10 | Tokyo | Fagiano Okayama | 1.75 | 3.75 | 4.15 | 1.5 | 4.25 | 6.25 | 0.1017 | 0.377 | -0.228 |
+| j2 | 2027-03-17 | Blaublitz Akita | Jubilo Iwata | 2.62 | 3.25 | 2.6 | 3.6 | 3.35 | 2.0 | -0.1027 | -0.388 | 0.274 |
+| j1 | 2027-04-10 | Tokyo | Fagiano Okayama | 1.75 | 3.8 | 4.15 | 1.5 | 4.25 | 6.25 | 0.1017 | 0.377 | -0.228 |
