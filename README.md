@@ -17,10 +17,19 @@ of each competition 20,000 times.
 
 ## Data
 
-- **Results** since 2014 are in `data/japan/results.csv`. In December 2026 they were checked against official records.
+- **Results** since 2014 are in `data/japan/results.csv`. In December 2026 every score was traced to at least one of the sources
+  below, and the file was checked against official records.
 - **Fixtures, cup draws and competition rules** are entered by hand.
 - **Bookmaker odds** are used only to measure accuracy and in a [comparison run](docs/PIPELINE.md#9-the-comparison-run-with-bookmakers).
   The J1 odds come from [football-data.co.uk](https://www.football-data.co.uk/). The others aren't in this repository.
+
+**Sources of the results**
+
+- [Football data by 5DollarFootballAPI](https://5dollarfootballapi.com)
+- [RSSF](https://www.rsssf.org/tablesj/japchamp.html), Japan 2014 to 2025, by Andrei Balitskiy
+- Wikipedia, season and cup pages for Japanese football ([English](https://en.wikipedia.org/) and
+  [Japanese](https://ja.wikipedia.org/)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Own entries, for matches since September 2025
 
 Found a wrong score or a bug, or have a question? Please open an issue.
 
@@ -90,5 +99,5 @@ In the fixture and cup files, `hg_90,ag_90` can stay empty when they equal the f
 
 ## License
 
-The code and documentation are under the [Apache License 2.0](LICENSE). The match data in `data/` is **not** licensed for reuse: see
-[NOTICE](NOTICE).
+The code and documentation are under the [Apache License 2.0](LICENSE). The match data in `data/` is **not** licensed for reuse, and
+material from the sources above stays under their own terms: see [NOTICE](NOTICE).

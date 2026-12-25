@@ -6,3 +6,17 @@ The Apache License 2.0 in LICENSE applies to the source code in this repository
 
 It does not apply to the match data in data/. That data is not licensed for
 reuse: all rights reserved. Please ask before copying or redistributing it.
+
+Sources of the results in data/japan/results.csv:
+
+- Football data by 5DollarFootballAPI (https://5dollarfootballapi.com)
+- RSSF, Japan 2014 to 2025, by Andrei Balitskiy
+  (https://www.rsssf.org/tablesj/japchamp.html)
+- Wikipedia, season and cup pages for Japanese football
+  (https://en.wikipedia.org, https://ja.wikipedia.org), CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/). Scores and dates were
+  extracted and converted to this file's format.
+- Own entries, for matches since September 2025
+
+Material from these sources stays under their own terms. The reservation above
+does not limit any rights those terms give you.
