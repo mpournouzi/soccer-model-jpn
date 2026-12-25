@@ -225,7 +225,7 @@ cups:
     rounds:
       - {name: R16, tournament: Emperor Cup R16, legs: 1}
       - {name: QF, tournament: Emperor Cup QF, legs: 1}
-      - {name: SF, tournament: Emperor Cup SF, legs: 1}
+      - {name: SF, tournament: Emperor Cup SF, legs: 1, neutral: true}   # 2026-27: Chiba and Saitama
       - {name: Final, tournament: Emperor Cup Final, legs: 1, neutral: true}
   league_cup:
     name: League Cup
