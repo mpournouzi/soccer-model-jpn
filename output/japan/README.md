@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2026-12-23** (18,804 matches). Generated 2026-12-25 17:06 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2026-12-23** (18,804 matches). Generated 2026-12-25 17:10 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 
@@ -150,7 +150,7 @@ HFA 41.5 Elo · draw rate 0.250 (level teams; league average 0.242) · goals/gam
 | date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026‑12‑06 | Kamatamare Sanuki | Fukushima United | 3.1 | 3.75 | 2.05 | 1.57 | 2.25 | 1.363 | 1.741 |
-| 2026‑12‑06 | Ehime | Ryūkyū | 2.25 | 3.6 | 2.75 | 1.72 | 2 | 1.522 | 1.34 |
+| 2027‑02‑24 | Ehime | Ryūkyū | 2.25 | 3.6 | 2.75 | 1.72 | 2 | 1.522 | 1.34 |
 | 2027‑02‑20 | Tochigi | Gainare Tottori | 2 | 3.75 | 3.25 | 2.25 | 1.57 | 1.335 | 0.949 |
 | 2027‑02‑20 | ThespaKusatsu Gunma | Parceiro Nagano | 2.62 | 3.6 | 2.37 | 1.95 | 1.75 | 1.239 | 1.322 |
 | 2027‑02‑20 | Sagamihara | Matsumoto Yamaga | 1.7 | 4 | 4.35 | 2 | 1.72 | 1.639 | 0.86 |
