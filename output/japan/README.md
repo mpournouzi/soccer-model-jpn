@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2026-12-23** (18,804 matches). Generated 2026-12-25 16:54 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2026-12-23** (18,804 matches). Generated 2026-12-25 16:56 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 
@@ -281,17 +281,17 @@ Parameters — early: HFA 27.5, draw 0.261, goals 2.99 · late: HFA 37.2, draw 0
 
 | date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026‑12‑27 | Kashima Antlers | Yokohama | 1.55 | 4.15 | 5.5 | 1.62 | 2.15 | 2.119 | 0.889 |
-| 2026‑12‑27 | Kashiwa Reysol | Gamba Osaka | 2 | 3.6 | 3.4 | 1.7 | 2 | 1.692 | 1.18 |
+| 2026‑12‑27 | Kashima Antlers | Yokohama | 1.65 | 3.85 | 4.85 | 1.62 | 2.15 | 2.031 | 0.977 |
+| 2026‑12‑27 | Kashiwa Reysol | Gamba Osaka | 2.15 | 3.5 | 3 | 1.7 | 2 | 1.6 | 1.273 |
 
 ### Outrights
 
 | team | Reach QF % | Reach QF Yes | Reach SF % | Reach SF Yes | Reach Final % | Reach Final Yes | Winner % | Winner Yes |
 |---|---|---|---|---|---|---|---|---|
-| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 75.8 | 1.28 | 41.6 | 2.2 |
-| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 60.9 | 1.55 | 32.4 | 2.75 |
-| Gamba Osaka | 100 | 1.001 | 100 | 1.001 | 39.1 | 2.3 | 18.1 | 4.6 |
-| Yokohama | 100 | 1.001 | 100 | 1.001 | 24.2 | 3.5 | 7.9 | 9.5 |
+| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 72.4 | 1.33 | 40.6 | 2.25 |
+| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 57.4 | 1.65 | 30.3 | 2.9 |
+| Gamba Osaka | 100 | 1.001 | 100 | 1.001 | 42.6 | 2.15 | 20.1 | 4.15 |
+| Yokohama | 100 | 1.001 | 100 | 1.001 | 27.6 | 3.15 | 9 | 8.5 |
 | Machida Zelvia | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Sanfrecce Hiroshima | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Shimizu S-Pulse | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
@@ -324,10 +324,10 @@ Parameters — early: HFA 42.7, draw 0.265, goals 2.61 · late: HFA 57.3, draw 0
 
 | team | Reach QF % | Reach QF Yes | Reach SF % | Reach SF Yes | Reach Final % | Reach Final Yes | Winner % | Winner Yes |
 |---|---|---|---|---|---|---|---|---|
-| Machida Zelvia | 100 | 1.001 | 100 | 1.001 | 67.1 | 1.42 | 32.3 | 2.75 |
-| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 52.9 | 1.75 | 29.9 | 2.9 |
-| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 47.1 | 1.95 | 25.7 | 3.35 |
-| Urawa Reds | 100 | 1.001 | 100 | 1.001 | 32.9 | 2.65 | 12.1 | 6.5 |
+| Machida Zelvia | 100 | 1.001 | 100 | 1.001 | 67.2 | 1.42 | 32.9 | 2.65 |
+| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 53.7 | 1.75 | 30.2 | 2.9 |
+| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 46.3 | 2 | 24.9 | 3.45 |
+| Urawa Reds | 100 | 1.001 | 100 | 1.001 | 32.8 | 2.65 | 12 | 6.5 |
 | Cerezo Osaka | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Kawasaki Frontale | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Yokohama F. Marinos | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
