@@ -48,6 +48,7 @@ def write_report(summary: dict, out_dir: Path):
                   + (f" (level teams; league average {p['league_draw_rate']:.3f})" if 'league_draw_rate' in p else '')
                   + f" · goals/game {p['total_goals']:.2f} · "
                   + (f"scale {p['scale']:.0f} · " if p.get('scale', 400) != 400 else '')
+                  + (f"rating error in the simulations ±{p['rating_error']:.0f} Elo · " if p.get('rating_error') else '')
                   + f"{lg['remaining']} matches left", '']
         if lg.get('phases'):
             lines += [f"Format {lg['phases'][0]}", '']

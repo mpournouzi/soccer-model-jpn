@@ -10,10 +10,10 @@ from . import odds as odds_mod
 from .cup import CupSimulator, PenaltyModel, alive_from_results, bracket_problem, cup_rounds, resolve_winners
 from .data import load_config, load_fixture_file, load_initial_elo, load_results, validate
 from .elo import ClubEloWeights, run_elo, season_lengths
-from .goals import LambdaLookup, MatchModel, compute_tilts
+from .goals import TILT_UPDATE, GoalSplit, LambdaLookup, MatchModel, compute_tilts, fit_totals
 from .hierarchical import run_hierarchical
-from .league import (DEFAULT_TIEBREAK, PairSampler, check_tiebreak, league_table, market_table, season_outputs, simulate_final_group,
-                     simulate_season)
+from .league import (DEFAULT_TIEBREAK, PairSampler, check_tiebreak, league_table, market_table, rating_errors, season_outputs,
+                     simulate_final_group, simulate_season)
 from .params import TournamentParams, cup_phase_params, tournament_stats
 from .poisson import calibrate_draw_rate, over_prob
 from .report import write_report
@@ -227,6 +227,19 @@ def league_pred_params(cfg: dict, lg: dict, params: TournamentParams, history: p
     return pred_params
 
 
+def progress_today(teams, season_res: pd.DataFrame, to_play: pd.DataFrame, lengths: dict) -> dict:
+    """
+    team -> how far through its season it is at its next match: (matches played + 0.5) / all its matches, which are the
+    played ones and `to_play`, or `lengths` (team -> matches) if longer. 1 once its season is over.
+    """
+    count, left = (pd.concat([x['home'], x['away']]).value_counts().to_dict() for x in (season_res, to_play))
+    out = {}
+    for t in teams:
+        n = count.get(t, 0)
+        out[t] = min((n + 0.5) / max(n + left.get(t, 0), lengths.get(t, 0), 1), 1.0)
+    return out
+
+
 def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engine: str = None) -> dict:
     """Matchday run into out_dir. engine: rating engine replacing the config's elo.engine (shadow runs)."""
     cfg = load_config(country_dir)
@@ -245,7 +258,17 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
 
     # ---- parameters, Elo, tilts
     stats, params, ratings, history, lengths, engine = rate(cfg, results, initial_elo, engine)
-    tilts = compute_tilts(results, params)
+    totals_cfg = cfg.get('total_goals') or {}
+    fitted_totals = totals_cfg.get('method', 'tilts') == 'fitted'
+    if totals_cfg.get('method', 'tilts') not in ('tilts', 'fitted'):
+        raise ValueError(f"total_goals.method must be tilts or fitted, not {totals_cfg['method']!r}")
+    cup_tilts = compute_tilts(results, params)               # the cups keep goals per game x both tilts
+    tilts, tilt_product = compute_tilts(results, params, float(totals_cfg.get('tilt_update', TILT_UPDATE)), history=True)
+    history['tilt_product'] = tilt_product
+    split = GoalSplit() if fitted_totals else None
+    unknown = set(sim_cfg.get('rating_error') or {}) - {lg['tournament'] for lg in cfg['leagues'].values()}
+    if unknown:
+        raise ValueError(f"simulation.rating_error: {', '.join(sorted(unknown))} isn't the tournament of a league")
     log(f"Ratings ({engine}) and tilts updated")
 
     last = pd.concat([history[['date', 'home', 'tournament']].rename(columns={'home': 'team'}),
@@ -268,16 +291,31 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
 
     # ---- leagues
     lookup_step = int(cfg.get('elo', {}).get('expg_lookup_step', 5))
+    club_error_sd = {}                                       # club -> rating error today, for the cups
     for key, lg in cfg['leagues'].items():
         tournament = lg['tournament']
         pred_params = league_pred_params(cfg, lg, params, history)
-        lookup = LambdaLookup(pred_params['draw_rate'], pred_params['total_goals'], lookup_step, CACHE_DIR)
-        model = MatchModel(ratings, tilts, pred_params, lookup)
+        if fitted_totals:
+            past = history[history['tournament'] == tournament]
+            gaps = (past['home_elo'] - past['away_elo']) * 400 / pred_params['scale'] + pred_params['hfa']
+            pred_params['totals'] = fit_totals(gaps, past['tilt_product'], pred_params['total_goals'],
+                                               past['hg_90'] + past['ag_90'])
+        lookup = None if fitted_totals else LambdaLookup(pred_params['draw_rate'], pred_params['total_goals'], lookup_step,
+                                                         CACHE_DIR)
+        model = MatchModel(ratings, tilts, pred_params, lookup, split)
 
         fixtures = load_fixture_file(cfg['dir'] / lg['fixtures'], cfg['aliases'])
         season_res = results[(results['season'] == season) & (results['tournament'] == tournament)]
-        sampler = PairSampler(sorted(set(fixtures['home']) | set(fixtures['away']) |
-                                     set(season_res['home']) | set(season_res['away'])), model)
+        teams = sorted(set(fixtures['home']) | set(fixtures['away']) | set(season_res['home']) | set(season_res['away']))
+        error_sd = float((sim_cfg.get('rating_error') or {}).get(tournament, 0))
+        errors = None
+        if error_sd:
+            today = progress_today(teams, season_res, _unplayed(fixtures, season_res),
+                                   {team: n for (team, t, s), n in lengths.items() if (t, s) == (tournament, season)})
+            errors = rating_errors(error_sd, teams, today, n_sims, rng)
+            pred_params['rating_error'] = error_sd * np.sqrt(1 - np.mean(list(today.values())))      # for the report
+            club_error_sd.update({t: error_sd * np.sqrt(1 - today[t]) for t in teams})
+        sampler = PairSampler(teams, model, errors)
         if 'group' in fixtures:
             fixtures['group'] = fixtures['group'].astype(str)
             group_of = dict(zip(fixtures['home'], fixtures['group'])) | dict(zip(fixtures['away'], fixtures['group']))
@@ -377,7 +415,7 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
         phase_models = {}
         for ph, pp in phase_params.items():
             lookup = LambdaLookup(pp['draw_rate'], pp['total_goals'], lookup_step, CACHE_DIR)
-            phase_models[ph] = MatchModel(ratings, tilts, pp, lookup)
+            phase_models[ph] = MatchModel(ratings, cup_tilts, pp, lookup)
         models = {name: phase_models[ph] for name, ph in round_phase.items()}
 
         draw = load_fixture_file(cfg['dir'] / cup['draw'], cfg['aliases'])
@@ -413,7 +451,8 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
         if problem:
             summary['warnings'].append(f"{cup['name']}: {len(start)} teams in the first round; {problem}")
 
-        sim = CupSimulator(cup, draw, start, models, rng, penalties)
+        sim = CupSimulator(cup, draw, start, models, rng, penalties,
+                           club_error_sd if sim_cfg.get('cup_rating_error') else None)
         probs = sim.run(n_sims)
         outrights = _outright_prices(probs, margins['outright'])
         lp_table = None

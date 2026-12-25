@@ -57,9 +57,9 @@ reads the odds API key from the environment variable `FDFA_KEY` (in the Action: 
    J1 at K 20 v 30 a further −0.23% on J1 matches.
 3. **Tilts** — each team's tendency for high/low-scoring games (0.98/0.02 exponential update).
 4. **Match prices** — 1X2 from Elo-Davidson with the draw parameter calibrated per league; expected goals from the
-   lambda lookup × both teams' tilts; O/U 2.5 from Poisson. Configurable power-method margins (1.08 for 1X2, 1.08
+   rating gap and both teams' tilts, fitted per league (cups: lambda lookup × tilts); O/U 2.5 from Poisson. Configurable power-method margins (1.08 for 1X2, 1.08
    for O/U), rounded to the price ladder.
-5. **Season simulation** — 20,000 runs of the remaining fixtures (Davidson outcome probabilities,
+5. **Season simulation** — 20,000 runs of the remaining fixtures, each with a random error on every rating (Davidson outcome probabilities,
    Poisson scorelines; ranked on points, GD, goals scored). Outright markets are defined per league in
    the config and priced yes/no with a 1.08 margin.
 6. **Cups** — knockout simulation with one- or two-legged ties, seeded entrants, extra time and per-team penalty
@@ -79,6 +79,8 @@ engine's other options, all off for Japan (recency-weighted HFA, Davidson scale,
 | `elo.lambda_match` | `win_prob` (original) / `expected_score` | How an Elo edge becomes Poisson goal rates for the ClubElo goal weights. `expected_score` stops counting draws twice. |
 | `prediction_params.method` | `history` / `shrink` | Pricing HFA, draw rate and goals/game from all seasons, or this season blended with earlier ones (`prior_matches`). |
 | `prediction_params.draw_model` | `league_rate` / `calibrated` | Davidson draw parameter set to the league draw rate, or calibrated per league so average predicted draws match observed draws. |
+| `total_goals.method` | `tilts` / `fitted` | League over/under 2.5: goals per game × both tilts, or a fit in which uneven matches have more goals and tilts count in part (live). |
+| `simulation.rating_error` | Elo points per league | Random error on every club's rating in each simulated season, so the outrights aren't overconfident. `cup_rating_error: true` uses it in the cups too. |
 | `cup_params.method` | `first_round` / `anchored` | Cup pricing parameters from the first remaining round's raw history, or rating-adjusted early/late fits blended with the J1–J3 anchor (`anchor_matches`). |
 | `penalties.method` | `coin` / `skill` | Cup shoot-outs 50/50, or per-team conversion rates from `data/japan/penalties.csv` (5 kicks each, then sudden death). |
 

@@ -30,6 +30,8 @@ import pandas as pd
 
 from .league import scoreline_cdf, sample_scores
 
+ERROR_STEP = 10            # Elo: rating errors are rounded to this, so priced matches can be reused
+
 
 def alive_from_results(results: pd.DataFrame, prefix: str, season: str, warnings: list) -> list:
     cup = results[(results['season'] == season) & results['tournament'].str.startswith(prefix)]
@@ -186,8 +188,11 @@ def bracket_problem(start_teams: list, rounds: list):
 
 class CupSimulator:
     def __init__(self, cup_cfg: dict, draw: pd.DataFrame, start_teams: list, models, rng,
-                 penalties: PenaltyModel = None):
-        """models: one MatchModel for every round, or a dict round name -> MatchModel."""
+                 penalties: PenaltyModel = None, error_sd: dict = None):
+        """
+        models: one MatchModel for every round, or a dict round name -> MatchModel.
+        error_sd: team -> sd (Elo) of the random error on its rating, one draw per simulated competition.
+        """
         self.rounds = cup_cfg['rounds']
         self.lp = cup_cfg.get('league_phase')
         self.models = models if isinstance(models, dict) else {r['name']: models for r in cup_rounds(cup_cfg)}
@@ -198,22 +203,41 @@ class CupSimulator:
         for row in draw.sort_values(['round', 'tie', 'leg']).itertuples(index=False):
             self.ties[row.round].setdefault(int(row.tie), []).append(row)
         self._cache = {}
+        self.error_sd = error_sd or {}
+        self.errors = {}                 # team -> its error in every simulation
+        self.sim = 0                     # the simulation being played
 
-    def _match(self, home, away, neutral, model):
-        key = (id(model), home, away, neutral)
+    def _shift(self, home, away, model):
+        """Elo points the rating errors give the home side: in every simulation, or 0 without errors."""
+        if not self.errors:
+            return 0
+        diff = (self.errors[home] - self.errors[away]) * model.spread
+        return (np.rint(diff / ERROR_STEP) * ERROR_STEP).astype(int)
+
+    def _match(self, home, away, neutral, model, shift=0):
+        key = (id(model), home, away, neutral, shift)
         if key not in self._cache:
-            p = model.predict(home, away, neutral)
+            p = model.predict(home, away, neutral, shift)
             cdf = scoreline_cdf(p['prob1'], p['probX'], p['prob2'], p['expg1'], p['expg2'])
             self._cache[key] = (cdf, p['expg1'], p['expg2'])
         return self._cache[key]
 
+    def _now(self, home, away, neutral, model):
+        """The match as priced in the simulation being played."""
+        if not self.errors:
+            return self._match(home, away, neutral, model)
+        key = (id(model), home, away)
+        if key not in self._shifts:
+            self._shifts[key] = self._shift(home, away, model)
+        return self._match(home, away, neutral, model, int(self._shifts[key][self.sim]))
+
     def _play_90(self, home, away, neutral, model):
-        cdf, _, _ = self._match(home, away, neutral, model)
+        cdf, _, _ = self._now(home, away, neutral, model)
         hg, ag = sample_scores(cdf, self.rng.random(1))
         return int(hg[0]), int(ag[0])
 
     def _extra_time_and_pens(self, home, away, neutral, model):
-        _, e1, e2 = self._match(home, away, neutral, model)
+        _, e1, e2 = self._now(home, away, neutral, model)
         hg, ag = self.rng.poisson(e1 / 3), self.rng.poisson(e2 / 3)
         if hg != ag:
             return home if hg > ag else away
@@ -253,8 +277,13 @@ class CupSimulator:
         model = self.models[self.lp['round']]
 
         def sample(r, n):
-            cdf, _, _ = self._match(r.home, r.away, False, model)
-            return sample_scores(cdf, self.rng.random(n))
+            u = self.rng.random(n)
+            shifts = np.broadcast_to(self._shift(r.home, r.away, model), n)
+            hg, ag = np.empty(n, int), np.empty(n, int)
+            for s in np.unique(shifts):
+                k = shifts == s
+                hg[k], ag[k] = sample_scores(self._match(r.home, r.away, False, model, int(s))[0], u[k])
+            return hg, ag
 
         return league_phase_order(self.lp, self.start_teams, [r for r in rows if r.played],
                                   [r for r in rows if not r.played], n_sims, self.rng, sample)
@@ -262,11 +291,18 @@ class CupSimulator:
     def run(self, n_sims: int) -> pd.DataFrame:
         names = [r['name'] for r in self.rounds]
         reached = defaultdict(lambda: np.zeros(len(names) + 1))
+        self._shifts = {}
+        if self.error_sd:
+            rows = [r for ties in self.ties.values() for legs in ties.values() for r in legs]
+            teams = {t for r in rows for t in (r.home, r.away) if not t.startswith('W:')}
+            teams |= set(self.start_teams) | {t for r in self.rounds for t in r.get('entrants', []) or []}
+            self.errors = {t: self.rng.normal(size=n_sims) * self.error_sd.get(t, 0.0) for t in sorted(teams)}
         lp_order = None
         if self.lp:
             lp_order, lp_pts = self._league_phase(n_sims)
             self.league_phase = self._league_phase_summary(lp_order, lp_pts)
         for s in range(n_sims):
+            self.sim = s
             teams = list(self.start_teams)
             refs = {}
             seeds = [self.start_teams[i] for i in lp_order[s]] if lp_order is not None else None

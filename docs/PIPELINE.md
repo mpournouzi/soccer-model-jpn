@@ -34,10 +34,37 @@ flowchart TD
 | `prediction_params.draw_model` | `calibrated` | `league_rate` (original) / `calibrated` |
 | `cup_params.method` | `anchored` | `first_round` (original) / `anchored` (with `anchor`, `anchor_matches` 300) |
 | `penalties.method` | `skill` | `coin` / `skill` |
+| `total_goals.method` | `fitted` (leagues; the cups always use `tilts`) | `tilts` / `fitted` (with `tilt_update`, 0.04) |
+| `simulation.rating_error` | J1 60, J2 80, J3 100, JFL 80 | Elo points per league; leave out for none |
+| `simulation.cup_rating_error` | `true` | `true` / `false` |
 | `margins` | 1.08 / 1.08 / 1.08 | 1X2, over/under 2.5, outrights |
 | `simulation.n_sims` | 20,000 | any number; a fixed `seed` makes output reproducible |
 
-The engine also supports the options below. With all of them off the outputs are what the original Japan engine gave
+**Rating error in the simulations.** A rating is an estimate, and clubs change during a season. So every simulated season
+first moves each club's rating by one random amount, which lasts for that whole season. Its standard deviation is
+`rating_error` × √(share of the club's season left). The match odds don't change; only the outrights and cup chances do.
+Without it the simulations were too sure: at 5% of the season, clubs finished inside the simulated 80% points range only
+57 to 71% of the time (2021 to 2025), depending on the league. With an error of 80 it was 79 to 88%.
+
+The size was tested on finished seasons from 2016 on (change in the average error of the points forecast, CRPS):
+
+| League | Used | 2016 to 2020 | 2021 to 2025 |
+|---|---|---|---|
+| J1 | 60 | −1.3% | −0.1% |
+| J2 | 80 | −0.9% | −1.5% |
+| J3 | 100 | −1.7% | −2.1% |
+| JFL | 80 | −0.1% | −1.1% |
+
+In the cups each club takes the error of its league; clubs from outside J1 to JFL get none. Replaying 22 past cups from the quarter-finals,
+the winner was forecast about as well with it as without.
+
+**Expected total goals (`fitted`).** Total = league average × exp(level + gap × |Elo difference| / 100) × (home tilt × away tilt)^tilt,
+fitted per league on every run (`fit_totals`). One-sided matches have more goals, and only about half of a club's tilt carries over.
+The total is then split so that P(home win) − P(away win) agrees with the 1X2 price. Over/under 2.5, seasons 2021 on, log loss
+against `tilts`: J1 −0.62% ±0.27, J2 −0.40% ±0.31, J3 −0.13% ±0.34, JFL +0.01% ±0.38, all leagues −0.32% ±0.16. In the cups there was no clear
+gain (Emperor's Cup −0.7% ±1.1, League Cup +1.2% ±1.2), so they keep `tilts`.
+
+The engine also supports the options below. With all of them and the two settings above off, the outputs are what the original Japan engine gave
 (checked: every output CSV byte-for-byte identical). Japan uses the hierarchical rating engine since 2026-10-28 (J1 at
 K 20 since 2026-10-29); the others stay off until a Japan backtest supports them. Tested so far: the Davidson scale is
 best at 400 (the default) and stakes showed no effect in Japan.
@@ -282,6 +309,7 @@ new tilt = 0.98 · old tilt + 0.02 · (match goals / opponent's tilt / tournamen
 ```
 
 - The 0.98/0.02 split means the tilt is a slowly fading average, with a memory of roughly the last 50 matches.
+- The league odds use 0.96/0.04 instead (`total_goals.tilt_update`), so their tilts react faster; the cups use 0.98/0.02.
 - Dividing by the opponent's tilt stops a team being labelled "high-scoring" just because it kept meeting high-scoring opponents.
 - Each match is measured against its own tournament's goals per game, using 90-minute scores.
 
@@ -333,7 +361,7 @@ Cups have their own parameters; see step 8.
 
 **Expected goals.** For each Elo difference, the model finds Poisson goal rates that give the same home-win probability
 as Davidson and add up to the league's goals per game. This is stored as a share, "home gets X% of the goals",
-for every 5 Elo points: the lambda lookup table. For a real match:
+for every 5 Elo points: the lambda lookup table. For a real cup match (league totals are fitted, see "Expected total goals" above):
 
 ```
 total = goals per game × home tilt × away tilt

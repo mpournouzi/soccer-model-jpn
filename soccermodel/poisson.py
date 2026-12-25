@@ -51,6 +51,11 @@ def nu_from_draw_rate(draw_rate: float) -> float:
     return 2 * draw_rate / (1 - draw_rate)
 
 
+def davidson_from_probs(p1, px, p2) -> tuple:
+    """(Elo difference incl. HFA, nu) at which davidson() gives these probabilities; any three have one."""
+    return 400 * np.log10(p1 / p2), px / np.sqrt(p1 * p2)
+
+
 def davidson(elo_diff_adj, nu: float, scale: float = 400):
     """
     (p_home, p_draw, p_away) from an Elo difference that already includes HFA.

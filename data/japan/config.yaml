@@ -56,6 +56,14 @@ prediction_params:
   #              real matchups equals the observed rate (backtest: -0.07% log loss)
   draw_model: calibrated
 
+# Expected total goals in the league prices (over/under 2.5, goal difference in the simulations):
+#   tilts    goals per game x home tilt x away tilt
+#   fitted   also rises with the rating gap, tilts count in part; refitted per league on every run
+# The cups always use `tilts` (fitted: no clear gain there).
+total_goals:
+  method: fitted
+  tilt_update: 0.04             # weight of a club's latest match in its tilt (tilts method and cups: 0.02)
+
 # Cup pricing parameters (HFA, level-teams draw rate, goals/game):
 #   first_round  raw values from the first remaining round's label (original)
 #   anchored     Elo-adjusted maximum-likelihood fit for each cup's early and late rounds
@@ -158,6 +166,10 @@ margins:
 
 simulation:
   n_sims: 20000
+  # Each simulated season moves every club's rating by a random error for that season: sd (Elo) for a whole
+  # season, shrinking with the square root of the share left. Without it the simulations are far too confident.
+  rating_error: {J1 League: 60, J2 League: 80, J3 League: 100, JFL: 80}
+  cup_rating_error: true        # the same errors in the cup simulations, from each club's league
   seed: 2026                    # fixed seed = reproducible output; remove for fresh randomness
 
 # League fixtures: enter scores straight into the hg/ag columns (hg_90/ag_90 only if

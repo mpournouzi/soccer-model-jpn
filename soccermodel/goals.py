@@ -10,10 +10,10 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy.optimize import minimize
 
-from .poisson import davidson, nu_from_draw_rate, solve_lambdas
+from .poisson import davidson, nu_from_draw_rate, pmf, solve_lambdas
 
-TILT_DECAY = 0.98
 TILT_UPDATE = 0.02
 LOOKUP_RANGE = 800
 
@@ -53,26 +53,72 @@ class LambdaLookup:
                              'away_ratio': (1 - self.ratios).round(6)})
 
 
-def compute_tilts(results: pd.DataFrame, params) -> dict:
+class GoalSplit:
+    """
+    Home share of a match's expected goals: the share at which the Poisson P(home win) - P(away win) equals
+    the priced one at that match's own expected total. Interpolated from a table over totals and shares.
+    """
+    TOTALS = np.arange(0.5, 8.01, 0.25)
+    SHARES = np.linspace(0.02, 0.98, 97)
+
+    def __init__(self):
+        self.edge = np.empty((len(self.TOTALS), len(self.SHARES)))
+        for i, total in enumerate(self.TOTALS):
+            for j, share in enumerate(self.SHARES):
+                home, away = np.cumsum(pmf(total * share)), np.cumsum(pmf(total * (1 - share)))
+                p_home = np.diff(home) @ away[:-1]              # sum over h of P(home = h) P(away < h)
+                p_away = np.diff(away) @ home[:-1]
+                self.edge[i, j] = p_home - p_away
+
+    def share(self, edge: float, total: float) -> float:
+        x = float(np.clip((total - self.TOTALS[0]) / 0.25, 0, len(self.TOTALS) - 1.001))
+        i = int(x)
+        lo, hi = (np.interp(edge, self.edge[k], self.SHARES) for k in (i, i + 1))
+        return float(lo + (hi - lo) * (x - i))
+
+
+def fit_totals(elo_diff_adj, tilt_product, league_goals, goals) -> dict:
+    """
+    Expected total goals = league goals x exp(level + gap x |elo_diff_adj| / 100) x (home tilt x away tilt) ** tilt.
+    Poisson maximum likelihood on past matches: one-sided matches have more goals than even ones, and
+    only part of a tilt carries over to the next match.
+    """
+    x = np.column_stack([np.ones(len(goals)), np.abs(elo_diff_adj) / 100, np.log(tilt_product)])
+    offset, y = np.log(np.broadcast_to(league_goals, len(x)).astype(float)), np.asarray(goals, dtype=float)
+    ridge = np.array([0.0, 1.0, 1.0])
+
+    def nll(b):
+        eta = offset + x @ b
+        lam = np.exp(eta)
+        return (lam - y * eta).sum() + 0.5 * (ridge * b * b).sum(), x.T @ (lam - y) + ridge * b
+
+    b = minimize(nll, [0.0, 0.0, 0.5], jac=True, method='L-BFGS-B').x
+    return {'level': float(b[0]), 'gap': float(b[1]), 'tilt': float(b[2])}
+
+
+def compute_tilts(results: pd.DataFrame, params, update: float = TILT_UPDATE, history: bool = False):
     """
     Team tilt = tendency for a team's matches to have more (>1) or fewer (<1) goals.
-    Each tournament is measured against its own average total goals.
+    Each tournament is measured against its own average total goals. update: weight of the latest match.
+    history: also return home tilt x away tilt before every match.
     """
-    tilts = {}
+    tilts, before = {}, []
     base_by_t = {t: params.avg_goals(t) for t in results['tournament'].unique()}
     for t, home, away, hg, ag in results[['tournament', 'home', 'away', 'hg_90', 'ag_90']].itertuples(index=False):
         base = base_by_t[t]
         th, ta = tilts.get(home, 1.0), tilts.get(away, 1.0)
         total = hg + ag
-        tilts[home] = TILT_DECAY * th + TILT_UPDATE * (total / ta / base)
-        tilts[away] = TILT_DECAY * ta + TILT_UPDATE * (total / th / base)
-    return tilts
+        before.append(th * ta)
+        tilts[home] = (1 - update) * th + update * (total / ta / base)
+        tilts[away] = (1 - update) * ta + update * (total / th / base)
+    return (tilts, np.array(before)) if history else tilts
 
 
 class MatchModel:
     """Everything needed to price a match in one competition."""
 
-    def __init__(self, ratings: dict, tilts: dict, pred: dict, lookup: LambdaLookup):
+    def __init__(self, ratings: dict, tilts: dict, pred: dict, lookup: LambdaLookup, split: GoalSplit = None):
+        """split: needed when pred has fitted `totals` (fit_totals); it then replaces the lookup."""
         self.ratings = ratings
         self.tilts = tilts
         self.hfa = pred['hfa']
@@ -80,6 +126,8 @@ class MatchModel:
         self.total_goals = pred['total_goals']
         self.nu = nu_from_draw_rate(pred['draw_rate'])
         self.lookup = lookup
+        self.totals = pred.get('totals')
+        self.split = split
 
     def predict(self, home: str, away: str, neutral: bool = False, shift: float = 0.0) -> dict:
         """
@@ -90,7 +138,13 @@ class MatchModel:
         diff_adj = diff * self.spread + (0.0 if neutral else self.hfa) + shift
         p1, px, p2 = davidson(diff_adj, self.nu)
         th, ta = self.tilts.get(home, 1.0), self.tilts.get(away, 1.0)
-        expg1, expg2 = self.lookup.expg(diff_adj, self.total_goals * th * ta)
+        if self.totals:
+            f = self.totals
+            total = self.total_goals * np.exp(f['level'] + f['gap'] * abs(diff_adj) / 100) * (th * ta) ** f['tilt']
+            share = self.split.share(p1 - p2, total)
+            expg1, expg2 = total * share, total * (1 - share)
+        else:
+            expg1, expg2 = self.lookup.expg(diff_adj, self.total_goals * th * ta)
         return {'home_elo': self.ratings[home], 'away_elo': self.ratings[away],
                 'elo_diff_adj': diff_adj, 'home_tilt': th, 'away_tilt': ta,
                 'prob1': float(p1), 'probX': float(px), 'prob2': float(p2),

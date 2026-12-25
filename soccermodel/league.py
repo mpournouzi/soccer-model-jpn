@@ -19,10 +19,12 @@ Formats beyond a plain round robin (all optional, see config.yaml):
                  (see simulate_final_group for play-offs between group winners).
 """
 
+from types import SimpleNamespace
+
 import numpy as np
 import pandas as pd
 
-from .poisson import MAX_GOALS, score_matrix
+from .poisson import MAX_GOALS, davidson, davidson_from_probs, score_matrix
 
 _G = MAX_GOALS + 1
 _H, _A = np.divmod(np.arange(_G * _G), _G)
@@ -85,30 +87,79 @@ def carry_points(pts: np.ndarray, rule: str) -> np.ndarray:
 
 
 class PairSampler:
-    """Scorelines for (home, away) team-index arrays, one match per simulation; CDFs built on first use."""
+    """Scorelines for (home, away) team-index arrays, one match per simulation; CDFs built on first use.
 
-    def __init__(self, teams, model):
+    errors: simulations x teams, Elo points added to each team's rating in that simulation (rating_errors):
+    a club stays better or worse than its rating for the whole simulated season."""
+
+    def __init__(self, teams, model, errors: np.ndarray = None):
         self.teams = list(teams)
         self.index = {t: i for i, t in enumerate(self.teams)}
         self.model = model
+        self.errors = errors
         self._cdfs = {}
+        self._shapes = {}
+        self._priced = {}
+
+    def _price(self, h: int, a: int) -> dict:
+        if (h, a) not in self._priced:
+            self._priced[(h, a)] = self.model.predict(self.teams[h], self.teams[a])
+        return self._priced[(h, a)]
 
     def _cdf(self, h: int, a: int) -> np.ndarray:
         if (h, a) not in self._cdfs:
-            p = self.model.predict(self.teams[h], self.teams[a])
+            p = self._price(h, a)
             self._cdfs[(h, a)] = scoreline_cdf(p['prob1'], p['probX'], p['prob2'], p['expg1'], p['expg2'])
         return self._cdfs[(h, a)]
+
+    def _with_errors(self, h: int, a: int, sims, p, rng):
+        """p: the priced match (prob1, probX, prob2, expg1, expg2).
+        One match in the simulations `sims`: the outcome from the ratings as they are in each simulation,
+        then a scoreline with that outcome from the match's Poisson shape."""
+        elo_diff_adj, nu = davidson_from_probs(p.prob1, p.probX, p.prob2)
+        p1, px, _ = davidson(elo_diff_adj + (self.errors[sims, h] - self.errors[sims, a]) * self.model.spread, nu)
+        u = rng.random(len(p1))
+        outcome = np.where(u < p1, 1, np.where(u < p1 + px, 0, -1))
+        key = (h, a, round(p.expg1, 4), round(p.expg2, 4))
+        if key not in self._shapes:
+            self._shapes[key] = {o: scoreline_cdf(o == 1, o == 0, o == -1, p.expg1, p.expg2) for o in (1, 0, -1)}
+        hg, ag = np.empty(len(u), int), np.empty(len(u), int)
+        v = rng.random(len(u))
+        for o, cdf in self._shapes[key].items():
+            k = outcome == o
+            hg[k], ag[k] = sample_scores(cdf, v[k])
+        return hg, ag
+
+    def fixture(self, f, n_sims: int, rng):
+        """A listed fixture (a priced row) in every simulation."""
+        if self.errors is None:
+            return _sample_fixture(f, n_sims, rng)
+        return self._with_errors(self.index[f.home], self.index[f.away], slice(None), f, rng)
 
     def sample(self, h: np.ndarray, a: np.ndarray, rng):
         n = len(self.teams)
         code = h * n + a
-        u = rng.random(len(code))
+        u = rng.random(len(code)) if self.errors is None else None
         hg, ag = np.empty(len(code), int), np.empty(len(code), int)
         order = np.argsort(code, kind='stable')
         uniq, starts = np.unique(code[order], return_index=True)
         for c, rows in zip(uniq, np.split(order, starts[1:])):
+            if self.errors is not None:
+                p = SimpleNamespace(**self._price(c // n, c % n))
+                hg[rows], ag[rows] = self._with_errors(c // n, c % n, rows, p, rng)
+                continue
             hg[rows], ag[rows] = sample_scores(self._cdf(c // n, c % n), u[rows])
         return hg, ag
+
+
+def rating_errors(sd: float, teams, progress: dict, n_sims: int, rng) -> np.ndarray:
+    """
+    simulations x teams: how far each club's strength over the rest of the season is from its rating today
+    (rating error now plus change to come). sd: for a whole season; it shrinks with the square root of the
+    share of the club's season still to play.
+    """
+    left = np.array([1 - min(progress.get(t, 0.0), 1.0) for t in teams])
+    return rng.normal(size=(n_sims, len(left))) * sd * np.sqrt(left)
 
 
 DEFAULT_TIEBREAK = ('GD', 'GF')
@@ -257,7 +308,7 @@ def _play_phase(phase, members, tally, sampler, glob, n_sims, rng):
         for r in known['results'].itertuples(index=False):
             sub.add(slot[r.home], slot[r.away], np.full(n_sims, r.hg), np.full(n_sims, r.ag))
         for f in known['remaining'].itertuples(index=False):
-            hg, ag = _sample_fixture(f, n_sims, rng)
+            hg, ag = sampler.fixture(f, n_sims, rng)
             sub.add(slot[f.home], slot[f.away], hg, ag)
     else:
         legs = int(phase.get('rounds', 2))
@@ -302,7 +353,7 @@ def simulate_season(table: pd.DataFrame, fixtures: pd.DataFrame, n_sims: int, rn
         raise ValueError(f"tiebreak {all_tb} needs this season's results")
     tally = Tally.from_table(table, n_sims, results if needs_results(all_tb) else None, h2h)
     for f in fixtures.itertuples(index=False):
-        hg, ag = _sample_fixture(f, n_sims, rng)
+        hg, ag = sampler.fixture(f, n_sims, rng) if sampler is not None else _sample_fixture(f, n_sims, rng)
         tally.add(idx[f.home], idx[f.away], hg, ag)
 
     order = tally.order(rng, tiebreak)

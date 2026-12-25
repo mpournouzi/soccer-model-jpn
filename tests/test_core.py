@@ -175,7 +175,7 @@ def test_cup_entrants_join_and_one_winner():
     from soccermodel.cup import CupSimulator
 
     class Flat:
-        def predict(self, h, a, neutral=False):
+        def predict(self, h, a, neutral=False, shift=0.0):
             return {'prob1': .4, 'probX': .3, 'prob2': .3, 'expg1': 1.3, 'expg2': 1.1}
 
     cfg = {'rounds': [{'name': 'PO', 'legs': 2}, {'name': 'QF', 'entrants': ['E1', 'E2', 'E3', 'E4']},
@@ -643,3 +643,84 @@ def test_resolve_winners_replaces_decided_references():
     # R16-1 on score, R16-2 by `winner`, R16-3 level on aggregate (2-2) without a winner stays open
     assert out.loc[4, ['home', 'away']].tolist() == ['B', 'D']
     assert out.loc[5, ['home', 'away']].tolist() == ['W:QF-1', 'W:R16-3']
+
+
+def test_rating_errors_shrink_with_the_season_and_widen_the_simulations():
+    from soccermodel.goals import MatchModel
+    from soccermodel.league import PairSampler, rating_errors
+    from soccermodel.pipeline import _predict
+    teams = ['A', 'B', 'C', 'D']
+    err = rating_errors(100, teams, {'A': 0.0, 'B': 0.75, 'C': 1.0, 'D': 0.0}, 40000, np.random.default_rng(1))
+    assert err.std(axis=0) == pytest.approx([100, 50, 0, 100], rel=0.02)
+
+    class Lookup:
+        def expg(self, d, total):
+            return total / 2, total / 2
+
+    model = MatchModel({'A': 1600, 'B': 1500, 'C': 1500, 'D': 1400}, {}, {'hfa': 0.0, 'draw_rate': 0.27, 'total_goals': 2.5},
+                       Lookup())
+    fx = pd.DataFrame([(h, a) for h in teams for a in teams if h != a], columns=['home', 'away']).assign(date=pd.NaT)
+    table = league_table(pd.DataFrame(columns=['home', 'away', 'hg', 'ag']), teams)
+    preds = _predict(model, fx)
+
+    def run(errors):
+        sim = simulate_season(table, preds, 20000, np.random.default_rng(2), sampler=PairSampler(teams, model, errors=errors))
+        return sim['points'][:, sim['teams'].index('A')]
+
+    none, zero, wide = run(None), run(np.zeros((20000, 4))), run(rating_errors(150, teams, {}, 20000, np.random.default_rng(3)))
+    assert zero.mean() == pytest.approx(none.mean(), abs=0.12) and zero.std() == pytest.approx(none.std(), rel=0.03)
+    assert wide.std() > 1.15 * none.std()                              # a club's error lasts the whole season
+
+
+def test_fitted_totals_recover_the_gap_effect():
+    from soccermodel.goals import GoalSplit, MatchModel, fit_totals
+    rng = np.random.default_rng(4)
+    diff, tilt = rng.normal(50, 200, 40000), np.exp(rng.normal(0, 0.2, 40000))
+    lam = 2.4 * np.exp(-0.1 + 0.08 * np.abs(diff) / 100) * tilt ** 0.4
+    fit = fit_totals(diff, tilt, 2.4, rng.poisson(lam))
+    assert (fit['level'], fit['gap'], fit['tilt']) == pytest.approx((-0.1, 0.08, 0.4), abs=0.03)
+    model = MatchModel({'A': 1900, 'B': 1500, 'C': 1500}, {}, {'hfa': 0.0, 'draw_rate': 0.27, 'total_goals': 2.4, 'totals': fit},
+                       None, GoalSplit())
+    even, uneven = model.predict('B', 'C'), model.predict('A', 'B')
+    assert uneven['expg1'] + uneven['expg2'] > 1.2 * (even['expg1'] + even['expg2'])
+    assert even['expg1'] == pytest.approx(even['expg2'], rel=1e-3)
+
+
+def test_goal_split_matches_the_priced_edge():
+    from soccermodel.goals import GoalSplit
+    from soccermodel.poisson import outcome_probs
+    split = GoalSplit()
+    for edge, total in ((0.0, 2.4), (0.45, 2.9), (-0.3, 2.1), (0.7, 3.6)):
+        s = split.share(edge, total)
+        p1, _, p2 = outcome_probs(total * s, total * (1 - s))
+        assert p1 - p2 == pytest.approx(edge, abs=0.003)
+
+
+def test_cup_rating_errors_keep_the_bracket_whole_and_help_the_weaker_side():
+    from soccermodel.cup import CupSimulator
+
+    class Model:
+        spread = 1.0
+
+        def predict(self, h, a, neutral=False, shift=0.0):
+            p1, px, p2 = davidson(300 * ((h == 'Best') - (a == 'Best')) + shift, 0.7)
+            return {'prob1': p1, 'probX': px, 'prob2': p2, 'expg1': 1.3, 'expg2': 1.3}
+
+    cfg = {'rounds': [{'name': 'SF'}, {'name': 'Final', 'neutral': True}]}
+    draw = pd.DataFrame(columns=['round', 'tie', 'leg', 'home', 'away', 'played', 'hg', 'ag', 'winner'])
+    teams = ['Best', 'B', 'C', 'D']
+    wins = {}
+    for sd in (0, 300):
+        out = CupSimulator(cfg, draw, teams, Model(), np.random.default_rng(1),
+                           error_sd=dict.fromkeys(teams, sd) if sd else None).run(4000).set_index('team')
+        assert out['Winner'].sum() == pytest.approx(1) and out['Reach Final'].sum() == pytest.approx(2)
+        wins[sd] = out.loc['Best', 'Winner']
+    assert wins[300] < wins[0] - 0.05
+
+
+def test_progress_counts_matches_missing_from_the_fixture_file():
+    from soccermodel.pipeline import progress_today
+    played = pd.DataFrame({'home': ['A', 'A', 'B'], 'away': ['B', 'B', 'A']})
+    left = pd.DataFrame({'home': ['A'], 'away': ['B']})
+    assert progress_today(['A', 'B'], played, left, {'A': 2}) == {'A': 3.5 / 4, 'B': 3.5 / 4}
+    assert progress_today(['A'], played, left.iloc[:0], {}) == {'A': 1.0}
