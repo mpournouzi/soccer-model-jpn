@@ -20,7 +20,7 @@ the full history (soccer-model-odds tools/seed_odds_shadow.py, which also writes
 in the config.
 
 Backtest (walk-forward, seasons 2019+, base = live engines' backtest prices): 1X2 log loss J1 -0.57%,
-J2 -0.92%, cups -0.48% (8 of 8 seasons each); J3 -0.22%, JFL none (not shadowed). docs/PIPELINE.md.
+J2 -0.92%, cups -0.48% (8 of 8 seasons each); J3 -0.22%, JFL none (not shadowed). docs/TESTS.md.
 
 Config (`odds_shadow:` in the country's config.yaml):
     targets: {j1: [a, b], ...}         league or cup keys to shadow-price, with their tilt

@@ -17,7 +17,7 @@ elo:
   #   expected_score  Poisson P(win) + P(draw)/2 = Elo expected score
   lambda_match: expected_score
   # Rating engine: elo (above) or hierarchical (division level + club deviation, settings below).
-  # Hierarchical from 2026-10-28: cups -1.34%, league -0.09% v elo (docs/PIPELINE.md).
+  # Hierarchical from 2026-10-28: cups -1.34%, league -0.09% v elo (docs/TESTS.md).
   engine: hierarchical
 
 # Hierarchical rating (elo.engine: hierarchical; docs/PIPELINE.md). Values are Elo points, fitted by

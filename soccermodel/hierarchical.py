@@ -1,7 +1,7 @@
 """
 Hierarchical rating (`elo.engine: hierarchical`): a club's rating is its division's level plus its own
 deviation, each with an uncertainty, updated by the simplified Kalman filter of Szczecinski & Tihon (2023).
-Parameters and rolling-origin backtests: docs/PIPELINE.md.
+How it works: docs/PIPELINE.md; test results: docs/TESTS.md.
 
 For a match, d = r_home - r_away + HFA, E = logistic(d), I = E(1 - E) / c^2 with c = 400 / ln 10; w is
 the tournament's K relative to elo.default_k and g the ClubElo goal multiplier (as in elo.py):

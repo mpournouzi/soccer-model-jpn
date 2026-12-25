@@ -7,8 +7,8 @@ import numpy as np
 import pandas as pd
 
 from . import odds as odds_mod
-from .cup import CupSimulator, PenaltyModel, alive_from_results, bracket_problem, cup_rounds, resolve_winners
-from .data import load_config, load_fixture_file, load_initial_elo, load_results, validate
+from .cup import CupSimulator, PenaltyModel, alive_from_results, bracket_problem, cup_rounds
+from .data import load_config, load_cup_draw, load_fixture_file, load_initial_elo, load_results, validate
 from .elo import ClubEloWeights, run_elo, season_lengths
 from .goals import TILT_UPDATE, GoalSplit, LambdaLookup, MatchModel, compute_tilts, fit_totals
 from .hierarchical import run_hierarchical
@@ -306,6 +306,8 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
 
         fixtures = load_fixture_file(cfg['dir'] / lg['fixtures'], cfg['aliases'])
         season_res = results[(results['season'] == season) & (results['tournament'] == tournament)]
+        # promotion play-offs carry the league's label too: a pair's second meeting on one ground isn't a table match
+        season_res = season_res[~season_res.duplicated(['home', 'away'])]
         teams = sorted(set(fixtures['home']) | set(fixtures['away']) | set(season_res['home']) | set(season_res['away']))
         error_sd = float((sim_cfg.get('rating_error') or {}).get(tournament, 0))
         errors = None
@@ -418,29 +420,7 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
             phase_models[ph] = MatchModel(ratings, cup_tilts, pp, lookup)
         models = {name: phase_models[ph] for name, ph in round_phase.items()}
 
-        draw = load_fixture_file(cfg['dir'] / cup['draw'], cfg['aliases'])
-        draw['tie'] = draw.get('tie', pd.Series(range(1, len(draw) + 1))).fillna(0).astype(int)
-        draw['leg'] = draw.get('leg', 1)
-        draw['leg'] = draw['leg'].fillna(1).astype(int)
-        if 'winner' not in draw:
-            draw['winner'] = np.nan
-        # fill in scores that were entered in results.csv instead of the draw file, then replace
-        # "W:<round>-<tie>" by decided winners (repeated: a resolved tie can be played already)
-        labels = {r['name']: r['tournament'] for r in cup_rounds(cup)}
-        res_scores = results[results['season'] == season].set_index(['tournament', 'home', 'away'])
-        while True:
-            for i, row in draw[~draw['played']].iterrows():
-                k = (labels.get(row['round']), row['home'], row['away'])
-                if k in res_scores.index:
-                    r = res_scores.loc[k]
-                    r = r.iloc[0] if isinstance(r, pd.DataFrame) else r
-                    draw.loc[i, ['hg', 'ag', 'hg_90', 'ag_90']] = r[['hg', 'ag', 'hg_90', 'ag_90']].values
-                    draw.loc[i, 'played'] = True
-            resolved = resolve_winners(draw)
-            if resolved[['home', 'away']].equals(draw[['home', 'away']]):
-                break
-            draw = resolved
-
+        draw = load_cup_draw(cfg, cup, results)
         first_round = cup_rounds(cup)[0]['name']
         first_rows = draw[draw['round'] == first_round]
         if len(first_rows):
