@@ -1,7 +1,7 @@
 tournament,matches,hfa_elo,draw_rate,avg_goals_x,season_matches,season_hfa_elo,season_draw_rate,season_avg_goals,k,elo_hfa,avg_goals_y
 Emperor Cup,968,164.742,0.205,3.133,72,255.939,0.181,3.125,20.0,23.0,3.133
 Emperor Cup Final,12,190.849,0.333,2.083,0,,,,40.0,0.0,2.083
-Emperor Cup QF,46,78.518,0.217,2.565,0,,,,30.0,78.5,2.565
+Emperor Cup QF,50,52.512,0.2,2.58,4,-190.849,0.0,2.75,30.0,52.5,2.58
 Emperor Cup R16,40,11.211,0.225,2.6,8,70.437,0.375,2.875,30.0,0.0,2.6
 Emperor Cup SF,24,204.753,0.292,2.708,0,,,,30.0,204.8,2.708
 J1 100 Year Vision,200,29.431,0.29,2.645,0,,,,30.0,29.4,2.645
