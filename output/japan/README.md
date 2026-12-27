@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2026-12-23** (18,804 matches). Generated 2026-12-25 19:18 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2026-12-27** (18,806 matches). Generated 2026-12-27 09:19 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 
@@ -10,14 +10,14 @@ HFA 31.4 Elo · draw rate 0.259 (level teams; league average 0.251) · goals/gam
 
 | date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
 |---|---|---|---|---|---|---|---|---|---|
-| 2027‑02‑13 | Kashima Antlers | Mito Hollyhock | 1.55 | 4.15 | 5.5 | 1.87 | 1.83 | 1.845 | 0.795 |
-| 2027‑02‑13 | Kashiwa Reysol | Shimizu S-Pulse | 1.7 | 3.85 | 4.5 | 1.83 | 1.9 | 1.772 | 0.949 |
+| 2027‑02‑13 | Kashima Antlers | Mito Hollyhock | 1.55 | 4.15 | 5.5 | 1.9 | 1.8 | 1.823 | 0.776 |
+| 2027‑02‑13 | Kashiwa Reysol | Shimizu S-Pulse | 1.75 | 3.8 | 4.15 | 1.8 | 1.9 | 1.734 | 0.998 |
 | 2027‑02‑13 | Machida Zelvia | JEF United | 1.66 | 3.85 | 4.75 | 1.9 | 1.8 | 1.748 | 0.878 |
 | 2027‑02‑13 | Nagoya Grampus | Tokyo | 3.5 | 3.6 | 1.95 | 1.9 | 1.8 | 1.054 | 1.556 |
 | 2027‑02‑13 | Kyoto Sanga | Yokohama F. Marinos | 2.65 | 3.5 | 2.4 | 1.75 | 1.95 | 1.349 | 1.434 |
-| 2027‑02‑13 | Cerezo Osaka | Gamba Osaka | 2.75 | 3.5 | 2.3 | 1.83 | 1.87 | 1.262 | 1.427 |
-| 2027‑02‑13 | Vissel Kobe | Kawasaki Frontale | 2.1 | 3.6 | 3.05 | 1.72 | 2 | 1.582 | 1.254 |
-| 2027‑02‑13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.72 | 3.8 | 4.3 | 1.8 | 1.9 | 1.756 | 0.978 |
+| 2027‑02‑13 | Cerezo Osaka | Gamba Osaka | 2.95 | 3.5 | 2.2 | 1.83 | 1.9 | 1.229 | 1.488 |
+| 2027‑02‑13 | Vissel Kobe | Kawasaki Frontale | 2.1 | 3.6 | 3.1 | 1.72 | 2 | 1.582 | 1.254 |
+| 2027‑02‑13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.72 | 3.8 | 4.3 | 1.8 | 1.9 | 1.755 | 0.979 |
 | 2027‑02‑13 | V-Varen Nagasaki | Avispa Fukuoka | 2.1 | 3.6 | 3.1 | 2.2 | 1.6 | 1.306 | 1.005 |
 | 2027‑02‑14 | Tokyo Verdy | Urawa Reds | 2.75 | 3.5 | 2.3 | 2.1 | 1.65 | 1.134 | 1.272 |
 
@@ -25,50 +25,50 @@ HFA 31.4 Elo · draw rate 0.259 (level teams; league average 0.251) · goals/gam
 
 | pos | team | P | W | D | L | GF | GA | GD | Pts | exp_pts | exp_pos |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Tokyo | 20 | 13 | 6 | 1 | 43 | 12 | 31 | 45 | 75.6 | 1.79 |
-| 2 | Sanfrecce Hiroshima | 20 | 11 | 5 | 4 | 44 | 19 | 25 | 38 | 68.8 | 3.5 |
-| 3 | Kashiwa Reysol | 20 | 12 | 2 | 6 | 35 | 27 | 8 | 38 | 68 | 3.97 |
-| 4 | Machida Zelvia | 20 | 10 | 7 | 3 | 37 | 15 | 22 | 37 | 67.2 | 4.03 |
-| 5 | Vissel Kobe | 19 | 11 | 3 | 5 | 32 | 21 | 11 | 36 | 66.2 | 4.55 |
-| 6 | Kawasaki Frontale | 20 | 10 | 4 | 6 | 39 | 28 | 11 | 34 | 60.7 | 6.55 |
+| 1 | Tokyo | 20 | 13 | 6 | 1 | 43 | 12 | 31 | 45 | 75.6 | 1.76 |
+| 2 | Sanfrecce Hiroshima | 20 | 11 | 5 | 4 | 44 | 19 | 25 | 38 | 68.8 | 3.46 |
+| 3 | Kashiwa Reysol | 20 | 12 | 2 | 6 | 35 | 27 | 8 | 38 | 66.8 | 4.34 |
+| 4 | Machida Zelvia | 20 | 10 | 7 | 3 | 37 | 15 | 22 | 37 | 67.3 | 3.97 |
+| 5 | Vissel Kobe | 19 | 11 | 3 | 5 | 32 | 21 | 11 | 36 | 66.2 | 4.5 |
+| 6 | Kawasaki Frontale | 20 | 10 | 4 | 6 | 39 | 28 | 11 | 34 | 60.6 | 6.57 |
 | 7 | Yokohama F. Marinos | 20 | 7 | 10 | 3 | 28 | 21 | 7 | 31 | 58.3 | 7.52 |
-| 8 | Kashima Antlers | 20 | 9 | 4 | 7 | 37 | 33 | 4 | 31 | 61.5 | 6.24 |
-| 9 | Fagiano Okayama | 20 | 7 | 5 | 8 | 22 | 29 | -7 | 26 | 48.9 | 11.85 |
-| 10 | Kyoto Sanga | 19 | 7 | 4 | 8 | 31 | 30 | 1 | 25 | 50 | 11.16 |
-| 11 | Gamba Osaka | 20 | 6 | 7 | 7 | 21 | 26 | -5 | 25 | 51.5 | 10.56 |
-| 12 | JEF United | 20 | 7 | 4 | 9 | 26 | 32 | -6 | 25 | 45.5 | 13.44 |
-| 13 | Urawa Reds | 20 | 7 | 4 | 9 | 27 | 38 | -11 | 25 | 48.6 | 12.04 |
-| 14 | Nagoya Grampus | 20 | 6 | 5 | 9 | 19 | 29 | -10 | 23 | 46 | 13.22 |
-| 15 | Shimizu S-Pulse | 20 | 6 | 5 | 9 | 18 | 31 | -13 | 23 | 43.9 | 14.34 |
-| 16 | Mito Hollyhock | 20 | 5 | 6 | 9 | 18 | 29 | -11 | 21 | 40.3 | 15.91 |
-| 17 | Cerezo Osaka | 20 | 4 | 7 | 9 | 21 | 38 | -17 | 19 | 41.3 | 15.53 |
-| 18 | Tokyo Verdy | 20 | 4 | 6 | 10 | 15 | 30 | -15 | 18 | 38.5 | 16.64 |
-| 19 | V-Varen Nagasaki | 20 | 3 | 7 | 10 | 21 | 29 | -8 | 16 | 35.8 | 17.49 |
+| 8 | Kashima Antlers | 20 | 9 | 4 | 7 | 37 | 33 | 4 | 31 | 61.6 | 6.2 |
+| 9 | Fagiano Okayama | 20 | 7 | 5 | 8 | 22 | 29 | -7 | 26 | 48.9 | 11.89 |
+| 10 | Kyoto Sanga | 19 | 7 | 4 | 8 | 31 | 30 | 1 | 25 | 50 | 11.21 |
+| 11 | Gamba Osaka | 20 | 6 | 7 | 7 | 21 | 26 | -5 | 25 | 52.6 | 10.07 |
+| 12 | JEF United | 20 | 7 | 4 | 9 | 26 | 32 | -6 | 25 | 45.5 | 13.48 |
+| 13 | Urawa Reds | 20 | 7 | 4 | 9 | 27 | 38 | -11 | 25 | 48.6 | 12.08 |
+| 14 | Nagoya Grampus | 20 | 6 | 5 | 9 | 19 | 29 | -10 | 23 | 46 | 13.26 |
+| 15 | Shimizu S-Pulse | 20 | 6 | 5 | 9 | 18 | 31 | -13 | 23 | 43.9 | 14.37 |
+| 16 | Mito Hollyhock | 20 | 5 | 6 | 9 | 18 | 29 | -11 | 21 | 40.3 | 15.92 |
+| 17 | Cerezo Osaka | 20 | 4 | 7 | 9 | 21 | 38 | -17 | 19 | 41.3 | 15.56 |
+| 18 | Tokyo Verdy | 20 | 4 | 6 | 10 | 15 | 30 | -15 | 18 | 38.5 | 16.66 |
+| 19 | V-Varen Nagasaki | 20 | 3 | 7 | 10 | 21 | 29 | -8 | 16 | 35.8 | 17.51 |
 | 20 | Avispa Fukuoka | 20 | 2 | 3 | 15 | 17 | 34 | -17 | 9 | 26.5 | 19.66 |
 
 ### Outrights
 
 | team | Winner % | Winner Yes | Top 3 % | Top 3 Yes | Relegation % | Relegation Yes |
 |---|---|---|---|---|---|---|
-| Tokyo | 58.8 | 1.6 | 90.1 | 1.1 | 0 |  |
-| Sanfrecce Hiroshima | 14.3 | 5.75 | 56.3 | 1.67 | 0 |  |
-| Kashiwa Reysol | 9.6 | 8 | 46.3 | 2 | 0 |  |
-| Machida Zelvia | 8.6 | 9 | 44.6 | 2.05 | 0 |  |
-| Vissel Kobe | 6.4 | 12 | 35.3 | 2.5 | 0 |  |
-| Kashima Antlers | 1 | 51 | 12.2 | 6.5 | 0 |  |
-| Kawasaki Frontale | 0.8 | 67 | 9.9 | 8 | 0 | 5001 |
-| Yokohama F. Marinos | 0.4 | 151 | 4.6 | 15 | 0 | 2001 |
-| Gamba Osaka | 0 | 2501 | 0.2 | 201 | 1 | 67 |
-| Kyoto Sanga | 0 |  | 0.3 | 201 | 1.7 | 34 |
-| Fagiano Okayama | 0 | 5001 | 0.1 | 351 | 2.6 | 26 |
+| Tokyo | 59.9 | 1.57 | 90.7 | 1.09 | 0 |  |
+| Sanfrecce Hiroshima | 14.8 | 5.5 | 57.4 | 1.65 | 0 |  |
+| Machida Zelvia | 9.1 | 8.5 | 46.4 | 2 | 0 |  |
+| Kashiwa Reysol | 7.3 | 10 | 39.3 | 2.3 | 0 |  |
+| Vissel Kobe | 6.6 | 11 | 36.7 | 2.45 | 0 |  |
+| Kashima Antlers | 1.1 | 51 | 13.2 | 6 | 0 |  |
+| Kawasaki Frontale | 0.8 | 67 | 10.3 | 7.5 | 0 | 5001 |
+| Yokohama F. Marinos | 0.4 | 126 | 4.9 | 15 | 0 | 1501 |
+| Gamba Osaka | 0 | 2001 | 0.5 | 101 | 0.6 | 101 |
+| Kyoto Sanga | 0 | 5001 | 0.3 | 151 | 1.7 | 34 |
+| Fagiano Okayama | 0 | 5001 | 0.1 | 351 | 2.7 | 26 |
 | Urawa Reds | 0 | 5001 | 0.1 | 751 | 3.2 | 21 |
-| Nagoya Grampus | 0 |  | 0 | 2001 | 7.6 | 10 |
-| JEF United | 0 |  | 0 | 2501 | 8 | 9.5 |
-| Shimizu S-Pulse | 0 |  | 0 |  | 14 | 5.75 |
-| Cerezo Osaka | 0 |  | 0 |  | 27.2 | 3.2 |
-| Mito Hollyhock | 0 |  | 0 |  | 32.1 | 2.75 |
-| Tokyo Verdy | 0 |  | 0 |  | 44.6 | 2.05 |
-| V-Varen Nagasaki | 0 |  | 0 |  | 61.2 | 1.55 |
+| Nagoya Grampus | 0 |  | 0 | 2001 | 7.5 | 10 |
+| JEF United | 0 |  | 0 | 1501 | 8.1 | 9.5 |
+| Shimizu S-Pulse | 0 |  | 0 |  | 14.1 | 5.75 |
+| Cerezo Osaka | 0 |  | 0 |  | 27.3 | 3.15 |
+| Mito Hollyhock | 0 |  | 0 |  | 31.9 | 2.75 |
+| Tokyo Verdy | 0 |  | 0 |  | 44.5 | 2.05 |
+| V-Varen Nagasaki | 0 |  | 0 |  | 61.4 | 1.55 |
 | Avispa Fukuoka | 0 |  | 0 |  | 96.9 | 1.03 |
 
 ## J2 League
@@ -82,7 +82,7 @@ HFA 24.7 Elo · draw rate 0.284 (level teams; league average 0.275) · goals/gam
 | 2027‑02‑14 | Imabari | Oita Trinita | 2.6 | 3.25 | 2.62 | 2.1 | 1.65 | 1.205 | 1.193 |
 | 2027‑02‑20 | Iwaki | Fujieda MYFC | 2.05 | 3.3 | 3.45 | 2.2 | 1.6 | 1.363 | 0.959 |
 | 2027‑02‑20 | Tochigi City | Consadole Sapporo | 2.95 | 3.25 | 2.3 | 1.9 | 1.8 | 1.197 | 1.408 |
-| 2027‑02‑20 | Yokohama | Omiya Ardija | 2.15 | 3.3 | 3.3 | 1.62 | 2.15 | 1.699 | 1.317 |
+| 2027‑02‑20 | Yokohama | Omiya Ardija | 2.15 | 3.3 | 3.3 | 1.65 | 2.1 | 1.674 | 1.301 |
 | 2027‑02‑20 | Shonan Bellmare | Vanraure Hachinohe | 1.87 | 3.4 | 4 | 2.37 | 1.53 | 1.381 | 0.817 |
 | 2027‑02‑20 | Jubilo Iwata | Ventforet Kofu | 1.8 | 3.45 | 4.25 | 1.87 | 1.83 | 1.679 | 0.98 |
 | 2027‑02‑20 | Tokushima Vortis | Kataller Toyama | 2.9 | 3.25 | 2.35 | 2.05 | 1.7 | 1.143 | 1.315 |
@@ -98,20 +98,20 @@ HFA 24.7 Elo · draw rate 0.284 (level teams; league average 0.275) · goals/gam
 | 1 | Albirex Niigata | 22 | 15 | 2 | 5 | 40 | 30 | 10 | 47 | 72.3 | 2.19 |
 | 2 | Vegalta Sendai | 22 | 12 | 5 | 5 | 42 | 21 | 21 | 41 | 68.2 | 3.19 |
 | 3 | Kataller Toyama | 22 | 11 | 6 | 5 | 37 | 23 | 14 | 39 | 64 | 4.96 |
-| 4 | Yokohama | 22 | 11 | 5 | 6 | 39 | 27 | 12 | 38 | 65.1 | 4.52 |
-| 5 | Omiya Ardija | 22 | 10 | 8 | 4 | 41 | 30 | 11 | 38 | 62.2 | 5.86 |
+| 4 | Yokohama | 22 | 11 | 5 | 6 | 39 | 27 | 12 | 38 | 65 | 4.55 |
+| 5 | Omiya Ardija | 22 | 10 | 8 | 4 | 41 | 30 | 11 | 38 | 62.2 | 5.85 |
 | 6 | Tegevajaro Miyazaki | 22 | 10 | 7 | 5 | 34 | 24 | 10 | 37 | 62.2 | 5.86 |
 | 7 | Sagan Tosu | 22 | 11 | 3 | 8 | 31 | 24 | 7 | 36 | 61.2 | 6.43 |
 | 8 | Consadole Sapporo | 22 | 11 | 2 | 9 | 29 | 26 | 3 | 35 | 58 | 8.05 |
-| 9 | Shonan Bellmare | 22 | 9 | 8 | 5 | 24 | 21 | 3 | 35 | 58.7 | 7.71 |
+| 9 | Shonan Bellmare | 22 | 9 | 8 | 5 | 24 | 21 | 3 | 35 | 58.7 | 7.7 |
 | 10 | Jubilo Iwata | 22 | 9 | 6 | 7 | 25 | 25 | 0 | 33 | 55.1 | 9.47 |
 | 11 | Iwaki | 22 | 8 | 6 | 8 | 35 | 30 | 5 | 30 | 52.4 | 10.49 |
 | 12 | Tokushima Vortis | 22 | 8 | 4 | 10 | 21 | 24 | -3 | 28 | 49.6 | 12.01 |
 | 13 | Blaublitz Akita | 22 | 6 | 8 | 8 | 25 | 28 | -3 | 26 | 46.4 | 13.34 |
-| 14 | Oita Trinita | 21 | 5 | 9 | 7 | 23 | 28 | -5 | 24 | 43.3 | 14.79 |
+| 14 | Oita Trinita | 21 | 5 | 9 | 7 | 23 | 28 | -5 | 24 | 43.3 | 14.8 |
 | 15 | Vanraure Hachinohe | 22 | 7 | 3 | 12 | 18 | 32 | -14 | 24 | 41.8 | 15.59 |
-| 16 | Montedio Yamagata | 22 | 7 | 2 | 13 | 20 | 28 | -8 | 23 | 41.3 | 15.66 |
-| 17 | Fujieda MYFC | 22 | 5 | 7 | 10 | 20 | 26 | -6 | 22 | 40.3 | 15.97 |
+| 16 | Montedio Yamagata | 22 | 7 | 2 | 13 | 20 | 28 | -8 | 23 | 41.3 | 15.65 |
+| 17 | Fujieda MYFC | 22 | 5 | 7 | 10 | 20 | 26 | -6 | 22 | 40.3 | 15.96 |
 | 18 | Tochigi City | 22 | 5 | 4 | 13 | 28 | 37 | -9 | 19 | 38.1 | 16.83 |
 | 19 | Imabari | 21 | 5 | 3 | 13 | 22 | 40 | -18 | 18 | 36.5 | 17.56 |
 | 20 | Ventforet Kofu | 22 | 3 | 4 | 15 | 19 | 49 | -30 | 13 | 28.8 | 19.53 |
@@ -120,21 +120,21 @@ HFA 24.7 Elo · draw rate 0.284 (level teams; league average 0.275) · goals/gam
 
 | team | Winner % | Winner Yes | Top 2 % | Top 2 Yes | Top 6 % | Top 6 Yes | Relegation % | Relegation Yes |
 |---|---|---|---|---|---|---|---|---|
-| Albirex Niigata | 49.5 | 1.87 | 70 | 1.37 | 96.9 | 1.03 | 0 |  |
-| Vegalta Sendai | 23 | 3.75 | 48.4 | 1.9 | 91 | 1.09 | 0 |  |
-| Yokohama | 9.3 | 8 | 24.2 | 3.5 | 78.5 | 1.25 | 0 |  |
-| Kataller Toyama | 6.8 | 11 | 19.1 | 4.35 | 72.7 | 1.33 | 0 |  |
-| Omiya Ardija | 3.6 | 19 | 11.3 | 7 | 60.9 | 1.55 | 0 |  |
-| Tegevajaro Miyazaki | 3.9 | 17 | 11.8 | 6.75 | 59.7 | 1.57 | 0 |  |
-| Sagan Tosu | 2.3 | 29 | 7.9 | 9.5 | 51.6 | 1.8 | 0 | 5001 |
+| Albirex Niigata | 49.6 | 1.87 | 70.1 | 1.37 | 96.9 | 1.03 | 0 |  |
+| Vegalta Sendai | 23.1 | 3.75 | 48.4 | 1.9 | 91.1 | 1.09 | 0 |  |
+| Yokohama | 9.1 | 8.5 | 23.9 | 3.6 | 78.1 | 1.25 | 0 |  |
+| Kataller Toyama | 6.8 | 11 | 19.2 | 4.33 | 72.7 | 1.33 | 0 |  |
+| Omiya Ardija | 3.6 | 19 | 11.4 | 7 | 60.9 | 1.55 | 0 |  |
+| Tegevajaro Miyazaki | 3.9 | 17 | 11.8 | 6.75 | 59.8 | 1.57 | 0 |  |
+| Sagan Tosu | 2.3 | 29 | 8 | 9.5 | 51.6 | 1.8 | 0 | 5001 |
 | Shonan Bellmare | 0.8 | 67 | 3.4 | 21 | 33.7 | 2.62 | 0 | 3501 |
-| Consadole Sapporo | 0.6 | 101 | 2.5 | 26 | 28.7 | 3.05 | 0 | 5001 |
+| Consadole Sapporo | 0.6 | 101 | 2.6 | 26 | 28.8 | 3 | 0 | 5001 |
 | Jubilo Iwata | 0.2 | 301 | 0.9 | 67 | 14.8 | 5.5 | 0.1 | 501 |
 | Iwaki | 0.1 | 501 | 0.3 | 151 | 7.9 | 9.5 | 0.4 | 151 |
-| Tokushima Vortis | 0 | 3501 | 0 | 1001 | 2.5 | 26 | 1.7 | 34 |
+| Tokushima Vortis | 0 | 3501 | 0 | 1001 | 2.6 | 26 | 1.7 | 34 |
 | Blaublitz Akita | 0 |  | 0 | 5001 | 0.7 | 81 | 5.1 | 15 |
-| Oita Trinita | 0 |  | 0 |  | 0.2 | 201 | 15.4 | 5.25 |
-| Vanraure Hachinohe | 0 |  | 0 |  | 0.1 | 751 | 23 | 3.75 |
+| Oita Trinita | 0 |  | 0 |  | 0.2 | 201 | 15.5 | 5.25 |
+| Vanraure Hachinohe | 0 |  | 0 |  | 0.1 | 751 | 23.1 | 3.75 |
 | Montedio Yamagata | 0 |  | 0 |  | 0.1 | 751 | 24.7 | 3.45 |
 | Fujieda MYFC | 0 |  | 0 |  | 0 | 1001 | 29 | 3 |
 | Tochigi City | 0 |  | 0 |  | 0 |  | 44.7 | 2.05 |
@@ -176,7 +176,7 @@ HFA 41.5 Elo · draw rate 0.250 (level teams; league average 0.242) · goals/gam
 | 8 | Ryūkyū | 21 | 10 | 3 | 8 | 35 | 30 | 5 | 33 | 55.8 | 9.05 |
 | 9 | Zweigen Kanazawa | 22 | 9 | 5 | 8 | 35 | 27 | 8 | 32 | 56 | 8.72 |
 | 10 | Ehime | 21 | 10 | 2 | 9 | 35 | 35 | 0 | 32 | 54.5 | 9.78 |
-| 11 | Roasso Kumamoto | 22 | 8 | 7 | 7 | 26 | 22 | 4 | 31 | 55.1 | 9.29 |
+| 11 | Roasso Kumamoto | 22 | 8 | 7 | 7 | 26 | 22 | 4 | 31 | 55.1 | 9.28 |
 | 12 | Tochigi | 22 | 8 | 7 | 7 | 23 | 22 | 1 | 31 | 54.5 | 9.68 |
 | 13 | Fukushima United | 21 | 7 | 6 | 8 | 39 | 39 | 0 | 27 | 50.8 | 11.44 |
 | 14 | Giravanz Kitakyushu | 22 | 6 | 6 | 10 | 28 | 35 | -7 | 24 | 42.7 | 15.38 |
@@ -202,7 +202,7 @@ HFA 41.5 Elo · draw rate 0.250 (level teams; league average 0.242) · goals/gam
 | Roasso Kumamoto | 0.1 | 351 | 0.8 | 81 | 21 | 4 | 0.1 | 751 |
 | Parceiro Nagano | 0.1 | 351 | 1 | 67 | 18.6 | 4.5 | 0 | 1501 |
 | Tochigi | 0.1 | 351 | 0.6 | 81 | 17.3 | 4.75 | 0.1 | 501 |
-| Ehime | 0.3 | 201 | 1 | 51 | 18 | 4.6 | 0.1 | 751 |
+| Ehime | 0.3 | 201 | 1 | 51 | 18.1 | 4.6 | 0.1 | 751 |
 | Fukushima United | 0 | 1001 | 0.2 | 251 | 7.7 | 10 | 0.7 | 81 |
 | Matsumoto Yamaga | 0 |  | 0 |  | 0.5 | 101 | 6.5 | 11 |
 | Giravanz Kitakyushu | 0 |  | 0 |  | 0.3 | 201 | 10 | 8 |
@@ -233,20 +233,20 @@ HFA 15.3 Elo · draw rate 0.264 (level teams; league average 0.249) · goals/gam
 
 | pos | team | P | W | D | L | GF | GA | GD | Pts | exp_pts | exp_pos |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Criacao Shinjuku | 17 | 8 | 6 | 3 | 21 | 17 | 4 | 30 | 48.5 | 4.06 |
+| 1 | Criacao Shinjuku | 17 | 8 | 6 | 3 | 21 | 17 | 4 | 30 | 48.5 | 4.07 |
 | 2 | Okinawa SV | 17 | 8 | 5 | 4 | 25 | 15 | 10 | 29 | 48.9 | 3.58 |
 | 3 | Reinmeer Aomori | 17 | 8 | 4 | 5 | 26 | 21 | 5 | 28 | 48 | 4.18 |
 | 4 | Azul Claro Numazu | 17 | 6 | 8 | 3 | 24 | 19 | 5 | 26 | 45.2 | 5.77 |
 | 5 | VONDS Ichihara | 17 | 6 | 7 | 4 | 21 | 17 | 4 | 25 | 43.1 | 7.1 |
 | 6 | J-Lease FC | 17 | 7 | 4 | 6 | 21 | 19 | 2 | 25 | 43.1 | 7.22 |
-| 7 | Honda | 17 | 7 | 4 | 6 | 20 | 23 | -3 | 25 | 44.8 | 6.27 |
+| 7 | Honda | 17 | 7 | 4 | 6 | 20 | 23 | -3 | 25 | 44.8 | 6.28 |
 | 8 | YSCC | 17 | 7 | 2 | 8 | 29 | 31 | -2 | 23 | 38.4 | 10.47 |
 | 9 | Verspah Oita | 17 | 6 | 5 | 6 | 22 | 27 | -5 | 23 | 40.8 | 8.98 |
 | 10 | Veertien Mie | 17 | 5 | 7 | 5 | 22 | 19 | 3 | 22 | 41.6 | 8 |
 | 11 | Urayasu | 17 | 6 | 4 | 7 | 24 | 26 | -2 | 22 | 40 | 9.31 |
 | 12 | Honda Lock | 17 | 6 | 4 | 7 | 21 | 27 | -6 | 22 | 37.8 | 10.96 |
-| 13 | TIAMO Hirakata | 17 | 5 | 6 | 6 | 25 | 29 | -4 | 21 | 39.9 | 9.39 |
-| 14 | Grulla Morioka | 17 | 4 | 8 | 5 | 19 | 21 | -2 | 20 | 36.9 | 11.22 |
+| 13 | TIAMO Hirakata | 17 | 5 | 6 | 6 | 25 | 29 | -4 | 21 | 39.9 | 9.4 |
+| 14 | Grulla Morioka | 17 | 4 | 8 | 5 | 19 | 21 | -2 | 20 | 36.9 | 11.21 |
 | 15 | Tokyo Musashino City | 17 | 4 | 3 | 10 | 24 | 23 | 1 | 15 | 30.4 | 14.2 |
 | 16 | Maruyasu Okazaki | 17 | 4 | 1 | 12 | 19 | 29 | -10 | 13 | 27.1 | 15.27 |
 
@@ -259,9 +259,9 @@ HFA 15.3 Elo · draw rate 0.264 (level teams; league average 0.249) · goals/gam
 | Reinmeer Aomori | 20 | 4.2 | 62.5 | 1.53 | 0.1 | 501 |
 | Azul Claro Numazu | 9 | 8.5 | 42.2 | 2.15 | 0.5 | 126 |
 | Honda | 6.9 | 11 | 36 | 2.5 | 0.7 | 81 |
-| VONDS Ichihara | 4.3 | 17 | 27.5 | 3.15 | 1.2 | 51 |
+| VONDS Ichihara | 4.3 | 17 | 27.6 | 3.15 | 1.2 | 51 |
 | J-Lease FC | 4.1 | 17 | 26.2 | 3.3 | 1.3 | 51 |
-| Veertien Mie | 2.6 | 26 | 19.9 | 4.2 | 2.6 | 26 |
+| Veertien Mie | 2.5 | 26 | 19.9 | 4.2 | 2.6 | 26 |
 | Verspah Oita | 1.3 | 51 | 13.3 | 6 | 4.1 | 17 |
 | Urayasu | 1.4 | 41 | 11.6 | 6.75 | 4.9 | 15 |
 | TIAMO Hirakata | 1 | 51 | 10.7 | 7.25 | 5.8 | 13 |
@@ -275,23 +275,16 @@ HFA 15.3 Elo · draw rate 0.264 (level teams; league average 0.249) · goals/gam
 
 16 teams in the first remaining round · draw from cup file
 
-Parameters — early: HFA 27.5, draw 0.261, goals 2.99 · late: HFA 37.2, draw 0.261, goals 2.55
-
-### Next matches
-
-| date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
-|---|---|---|---|---|---|---|---|---|---|
-| 2026‑12‑27 | Kashima Antlers | Yokohama | 1.65 | 3.85 | 4.85 | 1.62 | 2.15 | 2.031 | 0.977 |
-| 2026‑12‑27 | Kashiwa Reysol | Gamba Osaka | 2.15 | 3.5 | 3 | 1.7 | 2 | 1.6 | 1.273 |
+Parameters — early: HFA 27.5, draw 0.261, goals 2.99 · late: HFA 36.2, draw 0.259, goals 2.55
 
 ### Outrights
 
 | team | Reach QF % | Reach QF Yes | Reach SF % | Reach SF Yes | Reach Final % | Reach Final Yes | Winner % | Winner Yes |
 |---|---|---|---|---|---|---|---|---|
-| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 72.4 | 1.33 | 40.6 | 2.25 |
-| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 57.3 | 1.65 | 30.3 | 2.9 |
-| Gamba Osaka | 100 | 1.001 | 100 | 1.001 | 42.7 | 2.15 | 20.1 | 4.15 |
-| Yokohama | 100 | 1.001 | 100 | 1.001 | 27.6 | 3.15 | 9 | 8.5 |
+| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 100 | 1.001 | 56.5 | 1.66 |
+| Gamba Osaka | 100 | 1.001 | 100 | 1.001 | 100 | 1.001 | 43.5 | 2.1 |
+| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 0 |  | 0 |  |
+| Yokohama | 100 | 1.001 | 100 | 1.001 | 0 |  | 0 |  |
 | Machida Zelvia | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Sanfrecce Hiroshima | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Shimizu S-Pulse | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
@@ -315,19 +308,19 @@ Parameters — early: HFA 42.7, draw 0.265, goals 2.61 · late: HFA 57.3, draw 0
 
 | date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
 |---|---|---|---|---|---|---|---|---|---|
-| 2027‑03‑24 | Urawa Reds | Machida Zelvia | 2.95 | 3.45 | 2.2 | 2.05 | 1.67 | 1.106 | 1.341 |
-| 2027‑03‑24 | Kashiwa Reysol | Kashima Antlers | 2.3 | 3.45 | 2.85 | 1.57 | 2.25 | 1.65 | 1.451 |
+| 2027‑03‑24 | Urawa Reds | Machida Zelvia | 2.95 | 3.45 | 2.2 | 2.05 | 1.67 | 1.105 | 1.341 |
+| 2027‑03‑24 | Kashiwa Reysol | Kashima Antlers | 2.4 | 3.45 | 2.65 | 1.6 | 2.25 | 1.582 | 1.496 |
 | 2027‑03‑28 | Machida Zelvia | Urawa Reds | 1.75 | 3.75 | 4.3 | 2.05 | 1.67 | 1.562 | 0.884 |
-| 2027‑03‑28 | Kashima Antlers | Kashiwa Reysol | 2.1 | 3.5 | 3.15 | 1.57 | 2.25 | 1.739 | 1.362 |
+| 2027‑03‑28 | Kashima Antlers | Kashiwa Reysol | 2 | 3.5 | 3.35 | 1.6 | 2.25 | 1.782 | 1.296 |
 
 ### Outrights
 
 | team | Reach QF % | Reach QF Yes | Reach SF % | Reach SF Yes | Reach Final % | Reach Final Yes | Winner % | Winner Yes |
 |---|---|---|---|---|---|---|---|---|
-| Machida Zelvia | 100 | 1.001 | 100 | 1.001 | 67.4 | 1.42 | 33.2 | 2.65 |
-| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 53.6 | 1.75 | 30.1 | 2.9 |
-| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 46.4 | 2 | 24.7 | 3.45 |
-| Urawa Reds | 100 | 1.001 | 100 | 1.001 | 32.6 | 2.75 | 12 | 6.5 |
+| Machida Zelvia | 100 | 1.001 | 100 | 1.001 | 67.4 | 1.42 | 33 | 2.65 |
+| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 57.9 | 1.62 | 32.9 | 2.65 |
+| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 42.1 | 2.15 | 21.9 | 3.85 |
+| Urawa Reds | 100 | 1.001 | 100 | 1.001 | 32.6 | 2.75 | 12.2 | 6.5 |
 | Cerezo Osaka | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Kawasaki Frontale | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Yokohama F. Marinos | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
@@ -341,33 +334,33 @@ Parameters — early: HFA 42.7, draw 0.265, goals 2.61 · late: HFA 57.3, draw 0
 
 | team | elo | tilt | last_tournament |
 |---|---|---|---|
-| Kashima Antlers | 1513 | 1.1041 | Emperor Cup QF |
-| Tokyo | 1513 | 0.9864 | J1 League |
-| Sanfrecce Hiroshima | 1512 | 1.1041 | Emperor Cup QF |
-| Machida Zelvia | 1499 | 0.9231 | Emperor Cup QF |
-| Kashiwa Reysol | 1496 | 1.1482 | Emperor Cup QF |
-| Vissel Kobe | 1473 | 0.9871 | J1 League |
-| Yokohama F. Marinos | 1443 | 1.0784 | Emperor Cup QF |
+| Kashima Antlers | 1515 | 1.0725 | Emperor Cup SF |
+| Tokyo | 1514 | 0.9864 | J1 League |
+| Sanfrecce Hiroshima | 1513 | 1.1041 | Emperor Cup QF |
+| Machida Zelvia | 1500 | 0.9231 | Emperor Cup QF |
+| Kashiwa Reysol | 1477 | 1.1634 | Emperor Cup SF |
+| Vissel Kobe | 1474 | 0.9871 | J1 League |
+| Gamba Osaka | 1455 | 0.9855 | Emperor Cup SF |
+| Yokohama F. Marinos | 1444 | 1.0784 | Emperor Cup QF |
 | Kawasaki Frontale | 1435 | 1.202 | J1 League |
-| Gamba Osaka | 1434 | 0.9727 | Emperor Cup QF |
 | Kyoto Sanga | 1394 | 1.0778 | J1 League |
-| Urawa Reds | 1388 | 0.9801 | J1 League |
+| Urawa Reds | 1389 | 0.9801 | J1 League |
 | Fagiano Okayama | 1373 | 0.9782 | J1 League |
 | Nagoya Grampus | 1371 | 1.0224 | J1 League |
-| Cerezo Osaka | 1367 | 1.117 | J1 League |
+| Cerezo Osaka | 1368 | 1.117 | J1 League |
 | Shimizu S-Pulse | 1346 | 0.9292 | Emperor Cup QF |
 | JEF United | 1335 | 1.0802 | J1 League |
 | Tokyo Verdy | 1326 | 0.9056 | J1 League |
 | V-Varen Nagasaki | 1321 | 0.928 | J1 League |
 | Vegalta Sendai | 1314 | 1.1004 | J2 League |
-| Yokohama | 1311 | 1.1847 | Emperor Cup QF |
-| Mito Hollyhock | 1305 | 0.901 | J1 League |
+| Yokohama | 1309 | 1.1508 | Emperor Cup SF |
+| Mito Hollyhock | 1306 | 0.901 | J1 League |
 | Albirex Niigata | 1283 | 1.1588 | J2 League |
-| Avispa Fukuoka | 1282 | 0.8797 | J1 League |
+| Avispa Fukuoka | 1283 | 0.8797 | J1 League |
 | Tegevajaro Miyazaki | 1279 | 1.044 | J2 League |
 | Sagan Tosu | 1272 | 0.978 | J2 League |
 | Kataller Toyama | 1266 | 1.1127 | J2 League |
 | Sagamihara | 1258 | 1.0278 | J3 League |
-| Omiya Ardija | 1254 | 1.3294 | J2 League |
+| Omiya Ardija | 1253 | 1.3294 | J2 League |
 | Shonan Bellmare | 1241 | 0.9036 | J2 League |
 | Osaka | 1232 | 0.9507 | J3 League |
