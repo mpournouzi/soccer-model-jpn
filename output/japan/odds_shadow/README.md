@@ -1,6 +1,6 @@
 # Odds shadow: live prices corrected by past closing odds
 
-Run 2026-12-25 19:18 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
+Run 2026-12-27 09:21 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
 
 States from 16909 league matches with closing odds (step k 0.3; a state unchanged for 365 days counts as 0). Tilts, fitted offline:
 
@@ -17,8 +17,8 @@ Each side's last price before kick-off, 1X2 log loss on 90-minute results (negat
 
 | competition | matches | live | shadow | change % | se % | market |
 |---|---|---|---|---|---|---|
-| all | 105 | 1.06668 | 1.06156 | -0.48 | 1.06 |  |
-| emperors_cup | 12 | 1.06183 | 1.07769 | 1.49 | 3.09 |  |
+| all | 107 | 1.06281 | 1.05763 | -0.49 | 1.04 |  |
+| emperors_cup | 14 | 1.03295 | 1.04534 | 1.2 | 2.73 |  |
 | j1 | 54 | 1.10162 | 1.09766 | -0.36 | 1.26 |  |
 | j2 | 39 | 1.0198 | 1.00662 | -1.29 | 2.11 |  |
 | with free closing odds | 54 | 1.10162 | 1.09766 |  |  | 1.08846 |
@@ -80,7 +80,7 @@ Positive: the closing market has rated the club above the model in its recent ma
 | j2 | 2027-04-24 | Sagan Tosu | Tokushima Vortis | 2.05 | 3.3 | 3.45 | 1.67 | 3.6 | 5.0 | 0.1146 | 0.507 | -0.095 |
 | j2 | 2027-03-13 | Sagan Tosu | Imabari | 1.72 | 3.6 | 4.75 | 1.45 | 4.15 | 7.5 | 0.1122 | 0.507 | -0.066 |
 | j1 | 2027-05-09 | Sanfrecce Hiroshima | V-Varen Nagasaki | 1.6 | 4.0 | 5.25 | 1.36 | 4.75 | 8.5 | 0.108 | 0.497 | -0.213 |
-| j2 | 2027-03-17 | Fujieda MYFC | Sagan Tosu | 3.45 | 3.3 | 2.05 | 5.5 | 3.75 | 1.61 | -0.1058 | -0.248 | 0.507 |
-| j2 | 2027-03-06 | Sagan Tosu | Montedio Yamagata | 1.83 | 3.45 | 4.25 | 1.53 | 3.85 | 6.5 | 0.1049 | 0.507 | -0.013 |
+| j2 | 2027-03-17 | Fujieda MYFC | Sagan Tosu | 3.45 | 3.3 | 2.05 | 5.5 | 3.75 | 1.61 | -0.1059 | -0.248 | 0.507 |
+| j2 | 2027-03-06 | Sagan Tosu | Montedio Yamagata | 1.83 | 3.45 | 4.25 | 1.53 | 3.85 | 6.5 | 0.1048 | 0.507 | -0.013 |
 | j1 | 2027-04-24 | V-Varen Nagasaki | JEF United | 2.4 | 3.5 | 2.65 | 3.2 | 3.6 | 2.05 | -0.103 | -0.213 | 0.419 |
-| j1 | 2027-02-13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.72 | 3.8 | 4.3 | 1.47 | 4.3 | 6.5 | 0.103 | 0.497 | -0.124 |
+| j1 | 2027-02-13 | Sanfrecce Hiroshima | Fagiano Okayama | 1.72 | 3.8 | 4.3 | 1.47 | 4.3 | 6.5 | 0.1029 | 0.497 | -0.124 |

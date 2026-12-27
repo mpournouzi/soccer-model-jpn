@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2026-12-27** (18,806 matches). Generated 2026-12-27 09:19 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2026-12-27** (18,806 matches). Generated 2026-12-27 09:21 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 
@@ -277,12 +277,18 @@ HFA 15.3 Elo · draw rate 0.264 (level teams; league average 0.249) · goals/gam
 
 Parameters — early: HFA 27.5, draw 0.261, goals 2.99 · late: HFA 36.2, draw 0.259, goals 2.55
 
+### Next matches
+
+| date | home | away | 1 | X | 2 | O2.5 | U2.5 | expg1 | expg2 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2027‑01‑01 | Kashima Antlers | Gamba Osaka | 2.15 | 3.5 | 3 | 1.8 | 1.9 | 1.528 | 1.219 |
+
 ### Outrights
 
 | team | Reach QF % | Reach QF Yes | Reach SF % | Reach SF Yes | Reach Final % | Reach Final Yes | Winner % | Winner Yes |
 |---|---|---|---|---|---|---|---|---|
-| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 100 | 1.001 | 56.5 | 1.66 |
-| Gamba Osaka | 100 | 1.001 | 100 | 1.001 | 100 | 1.001 | 43.5 | 2.1 |
+| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 100 | 1.001 | 57 | 1.65 |
+| Gamba Osaka | 100 | 1.001 | 100 | 1.001 | 100 | 1.001 | 43 | 2.1 |
 | Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 0 |  | 0 |  |
 | Yokohama | 100 | 1.001 | 100 | 1.001 | 0 |  | 0 |  |
 | Machida Zelvia | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
@@ -317,9 +323,9 @@ Parameters — early: HFA 42.7, draw 0.265, goals 2.61 · late: HFA 57.3, draw 0
 
 | team | Reach QF % | Reach QF Yes | Reach SF % | Reach SF Yes | Reach Final % | Reach Final Yes | Winner % | Winner Yes |
 |---|---|---|---|---|---|---|---|---|
-| Machida Zelvia | 100 | 1.001 | 100 | 1.001 | 67.4 | 1.42 | 33 | 2.65 |
-| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 57.9 | 1.62 | 32.9 | 2.65 |
-| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 42.1 | 2.15 | 21.9 | 3.85 |
+| Machida Zelvia | 100 | 1.001 | 100 | 1.001 | 67.4 | 1.42 | 34 | 2.6 |
+| Kashima Antlers | 100 | 1.001 | 100 | 1.001 | 56.8 | 1.65 | 31.6 | 2.75 |
+| Kashiwa Reysol | 100 | 1.001 | 100 | 1.001 | 43.2 | 2.1 | 22.2 | 3.8 |
 | Urawa Reds | 100 | 1.001 | 100 | 1.001 | 32.6 | 2.75 | 12.2 | 6.5 |
 | Cerezo Osaka | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
 | Kawasaki Frontale | 100 | 1.001 | 0 |  | 0 |  | 0 |  |
