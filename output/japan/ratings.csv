@@ -1,25 +1,25 @@
 team,elo,tilt,last_match,last_tournament
-Kashima Antlers,1515,1.0725,2026-12-27,Emperor Cup SF
-Tokyo,1514,0.9864,2026-12-19,J1 League
-Sanfrecce Hiroshima,1513,1.1041,2026-12-23,Emperor Cup QF
-Machida Zelvia,1500,0.9231,2026-12-23,Emperor Cup QF
-Kashiwa Reysol,1477,1.1634,2026-12-27,Emperor Cup SF
-Vissel Kobe,1474,0.9871,2026-12-19,J1 League
-Gamba Osaka,1455,0.9855,2026-12-27,Emperor Cup SF
-Yokohama F. Marinos,1444,1.0784,2026-12-23,Emperor Cup QF
+Kashima Antlers,1524,1.0295,2027-01-01,Emperor Cup Final
+Tokyo,1514,0.9862,2026-12-19,J1 League
+Sanfrecce Hiroshima,1513,1.1042,2026-12-23,Emperor Cup QF
+Machida Zelvia,1500,0.9242,2026-12-23,Emperor Cup QF
+Kashiwa Reysol,1477,1.1631,2026-12-27,Emperor Cup SF
+Vissel Kobe,1474,0.9884,2026-12-19,J1 League
+Gamba Osaka,1446,0.946,2027-01-01,Emperor Cup Final
+Yokohama F. Marinos,1444,1.0783,2026-12-23,Emperor Cup QF
 Kawasaki Frontale,1435,1.202,2026-12-19,J1 League
 Kyoto Sanga,1394,1.0778,2026-12-19,J1 League
-Urawa Reds,1389,0.9801,2026-12-19,J1 League
-Fagiano Okayama,1373,0.9782,2026-12-19,J1 League
-Nagoya Grampus,1371,1.0224,2026-12-19,J1 League
-Cerezo Osaka,1368,1.117,2026-12-19,J1 League
-Shimizu S-Pulse,1346,0.9292,2026-12-23,Emperor Cup QF
-JEF United,1335,1.0802,2026-12-19,J1 League
-Tokyo Verdy,1326,0.9056,2026-12-19,J1 League
-V-Varen Nagasaki,1321,0.928,2026-12-19,J1 League
+Urawa Reds,1389,0.98,2026-12-19,J1 League
+Fagiano Okayama,1373,0.978,2026-12-19,J1 League
+Nagoya Grampus,1371,1.022,2026-12-19,J1 League
+Cerezo Osaka,1368,1.1171,2026-12-19,J1 League
+Shimizu S-Pulse,1346,0.929,2026-12-23,Emperor Cup QF
+JEF United,1335,1.08,2026-12-19,J1 League
+Tokyo Verdy,1326,0.9053,2026-12-19,J1 League
+V-Varen Nagasaki,1321,0.9279,2026-12-19,J1 League
 Vegalta Sendai,1314,1.1004,2026-12-12,J2 League
 Yokohama,1309,1.1508,2026-12-27,Emperor Cup SF
-Mito Hollyhock,1306,0.901,2026-12-19,J1 League
+Mito Hollyhock,1306,0.9008,2026-12-19,J1 League
 Albirex Niigata,1283,1.1588,2026-12-13,J2 League
 Avispa Fukuoka,1283,0.8797,2026-12-19,J1 League
 Tegevajaro Miyazaki,1279,1.044,2026-12-12,J2 League
@@ -35,7 +35,7 @@ Consadole Sapporo,1223,0.9982,2026-12-12,J2 League
 Iwaki,1222,1.0598,2026-12-12,J2 League
 Renofa Yamaguchi,1221,0.9893,2026-12-13,J3 League
 Jubilo Iwata,1211,0.9647,2026-12-13,J2 League
-Tokushima Vortis,1201,0.9266,2026-12-12,J2 League
+Tokushima Vortis,1201,0.9267,2026-12-12,J2 League
 Gifu,1189,1.0158,2026-12-13,J3 League
 Blaublitz Akita,1184,0.9564,2026-12-12,J2 League
 Zweigen Kanazawa,1169,1.0037,2026-12-13,J3 League
@@ -54,10 +54,10 @@ Vanraure Hachinohe,1126,0.8031,2026-12-13,J2 League
 Matsumoto Yamaga,1123,0.8879,2026-12-13,J3 League
 Tsukuba University,1122,0.9236,2026-08-19,Emperor Cup
 Hosei University,1121,0.9074,2025-05-25,Emperor Cup
-Parceiro Nagano,1119,0.8865,2026-12-12,J3 League
-Gainare Tottori,1113,0.9563,2026-12-12,J3 League
+Parceiro Nagano,1119,0.8866,2026-12-12,J3 League
+Gainare Tottori,1113,0.9564,2026-12-12,J3 League
 Imabari,1108,1.0903,2026-12-13,J2 League
-Kwansei Gakuin University SC,1090,0.9869,2021-06-16,Emperor Cup
+Kwansei Gakuin University SC,1090,0.9868,2021-06-16,Emperor Cup
 Giravanz Kitakyushu,1079,1.0348,2026-12-12,J3 League
 Ventforet Kofu,1076,1.1367,2026-12-12,J2 League
 Biwako Shiga,1064,0.9024,2026-12-12,J3 League
@@ -70,7 +70,7 @@ Veertien Mie,1045,0.873,2026-12-19,JFL
 Ococias Kyoto,1043,1.051,2021-07-07,Emperor Cup
 Fukuyama City,1039,1.0105,2025-06-11,Emperor Cup
 Institute of Fitness,1037,0.9544,2024-05-26,Emperor Cup
-Veroskronos Tsuno,1037,0.9832,2026-08-26,Emperor Cup
+Veroskronos Tsuno,1037,0.983,2026-08-26,Emperor Cup
 Kochi United,1036,0.9725,2026-12-13,J3 League
 Azul Claro Numazu,1035,0.9977,2026-12-20,JFL
 Kamatamare Sanuki,1031,1.0523,2026-12-13,J3 League
@@ -86,7 +86,7 @@ Juntendo University,1008,1.0817,2025-05-25,Emperor Cup
 Verspah Oita,1002,1.0493,2026-12-19,JFL
 Matsue City,999,1.0112,2022-11-20,JFL
 Japan Soccer College,986,1.0044,2026-08-19,Emperor Cup
-Grulla Morioka,984,1.0363,2026-12-20,JFL
+Grulla Morioka,984,1.0362,2026-12-20,JFL
 Meiji University FC,972,0.9152,2024-05-26,Emperor Cup
 Cerezo Osaka U23,971,1.0516,2020-12-20,J3 League
 Gifu II,961,1.0246,2016-08-28,Emperor Cup
@@ -113,14 +113,14 @@ Hokkaido Tokachi,842,0.992,2024-05-26,Emperor Cup
 Chukyo University FC,838,1.0091,2025-05-25,Emperor Cup
 Lavenirosso,838,0.9893,2025-05-25,Emperor Cup
 Ryutsu Keizai Dragons,836,1.3258,2019-12-01,JFL
-Beluga Rosso Iwami,831,0.9344,2026-08-26,Emperor Cup
+Beluga Rosso Iwami,831,0.9345,2026-08-26,Emperor Cup
 Mitsubishi Motors Mizushima FC,826,1.0019,2024-05-26,Emperor Cup
 Niigata University of Health and Welfare FC,826,0.9236,2025-05-24,Emperor Cup
 FC Ise-Shima,819,1.0489,2021-12-18,JFL/JRL
 Dezzolla Shimane,810,1.0304,2014-07-06,Emperor Cup
 FC Kariya,805,1.0063,2021-12-18,JFL/JRL
 Tochigi Uva,805,1.0316,2017-11-12,JFL
-Kanagawa University,790,0.9577,2016-09-03,Emperor Cup
+Kanagawa University,790,0.9578,2016-09-03,Emperor Cup
 Mitsubishi Heavy Industrial Nagasaki FC,789,1.0939,2025-05-24,Emperor Cup
 Kokushikan University SC,786,0.9629,2017-06-21,Emperor Cup
 Tokoha University,786,0.9952,2020-09-23,Emperor Cup
@@ -155,7 +155,7 @@ Marrygold Kumamoto,721,0.9971,2022-05-21,Emperor Cup
 Nagara Club,714,1.0199,2020-09-23,Emperor Cup
 Fagiano Okayama II,711,1.1014,2016-11-13,JFL
 Sakushin Gakuin University FC,705,1.0167,2018-05-26,Emperor Cup
-Yamanashi Gakuin,703,1.0171,2026-08-26,Emperor Cup
+Yamanashi Gakuin,703,1.0172,2026-08-26,Emperor Cup
 Tosu,701,0.9975,2016-08-28,Emperor Cup
 Tonan Maebashi,699,1.1121,2024-05-25,Emperor Cup
 Hiroshima University,694,1.0335,2015-09-05,Emperor Cup
@@ -195,7 +195,7 @@ Jobu University,570,0.9727,2022-05-22,Emperor Cup
 North Asia University,553,1.1116,2025-05-25,Emperor Cup
 Nirasaki Astros,523,1.0838,2021-05-26,Emperor Cup
 Tokai University Kumamoto FC,520,1.0135,2024-05-25,Emperor Cup
-Yamagata University,517,1.171,2023-05-21,Emperor Cup
+Yamagata University,517,1.1708,2023-05-21,Emperor Cup
 Takamatsu University,509,0.9955,2022-05-22,Emperor Cup
 Kanazawa Seiryo Uni,506,1.0032,2026-08-19,Emperor Cup
 Gifu Keizai University,428,1.0598,2017-04-22,Emperor Cup
