@@ -363,6 +363,10 @@ def simulate_season(table: pd.DataFrame, fixtures: pd.DataFrame, n_sims: int, rn
         regular = {'teams': teams, 'position_probs': position_probs(_ranks(order)), 'points': tally.pts}
     if phases:
         glob = np.array([sampler.index[t] for t in teams])
+        places = [p for phase in phases for p in range(_resolve_positions(phase['positions'], n)[0],
+                                                       _resolve_positions(phase['positions'], n)[1] + 1)]
+        if sorted(places) != list(range(1, n + 1)):
+            raise ValueError(f"phases: `positions` must cover places 1-{n} exactly once, not {sorted(places)}")
         final = np.empty_like(order)
         pts = tally.pts.copy()
         for phase in phases:

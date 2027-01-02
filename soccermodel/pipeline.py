@@ -54,6 +54,8 @@ def settled_teams(outrights: pd.DataFrame, progress: dict, stakes: dict) -> list
     `decided` or at least 1 - `decided` in the simulations) once they have played `from` of their season.
     """
     decided = 100 * float(stakes.get('decided', 0.01))
+    if not 0 <= decided < 50:
+        raise ValueError(f"stakes: `decided` is a share of the simulations, such as 0.01, not {stakes['decided']}")
     start = float(stakes.get('from', 0.6))
     pct = [c for c in outrights.columns if c.endswith(' %')]
     done = ((outrights[pct] <= decided) | (outrights[pct] >= 100 - decided)).all(axis=1)
@@ -83,7 +85,7 @@ def _next_window(preds: pd.DataFrame, latest_result) -> pd.DataFrame:
 
 def _round_preds(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
-    df['date'] = df['date'].dt.strftime('%Y-%m-%d')
+    df['date'] = pd.to_datetime(df['date']).dt.strftime('%Y-%m-%d')
     for c in ('home_elo', 'away_elo', 'elo_diff_adj'):
         df[c] = df[c].round(0).astype(int)
     for c in ('home_tilt', 'away_tilt', 'prob1', 'probX', 'prob2', 'over25'):
@@ -341,6 +343,10 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
             for fg in lg.get('final_groups', []) or []:
                 fsim = simulate_final_group(sims, fg, sampler, n_sims, rng)
                 fprobs = market_table(fsim['teams'], fsim['position_probs'], fg.get('markets', {'Winner': [1, 1]}))
+                clash = set(fprobs.columns[1:]) & set(lg.get('markets', {'Winner': [1, 1]}))
+                if clash:
+                    raise ValueError(f"{lg['name']} {fg['name']}: market {', '.join(sorted(clash))} is also a market of the "
+                                     "league table - give the final group's market another name")
                 finals[fg['name']] = fsim
                 for m in fprobs.columns[1:]:
                     yes, no = odds_mod.yes_no(fprobs[m], margins['outright'])

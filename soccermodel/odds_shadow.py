@@ -297,7 +297,7 @@ def odds_shadow(country_dir: Path, live_dir: Path, fetch: bool = False, log=prin
     parts = []
     for target, (a, b) in oc['targets'].items():
         live = _read(live_dir / target / 'predictions.csv')
-        if live.empty:
+        if 'prob1' not in live:     # a file without rows is fine: nothing left to play, but the last matches still get scored
             log(f"WARNING: no live predictions in {live_dir / target}; skipped")
             continue
         done = [(pd.Timestamp(d), hh, aa) in played for d, hh, aa in zip(live['date'], live['home'], live['away'])]

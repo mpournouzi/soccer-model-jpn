@@ -4,8 +4,10 @@ import shutil
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import pytest
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -130,6 +132,70 @@ def test_cup_result_with_home_and_away_swapped_is_refused(country):
     replace(country, row(m), row(m, home=m['away'], away=m['home']))
     with pytest.raises(DataError, match='without a tie'):
         check(country)
+
+
+def test_cup_winner_who_lost_and_blank_club_are_refused(country):
+    draw = pd.DataFrame([{'round': 'F', 'tie': 1, 'leg': 1, 'date': pd.Timestamp('2027-01-01'), 'home': 'A', 'away': 'B', 'hg': 3, 'ag': 1,
+                          'winner': 'B', 'played': True}])
+    cup = {'name': 'Cup', 'draw': 'cup.csv', 'results_prefix': 'Cup', 'rounds': [{'name': 'F', 'tournament': 'Cup F'}]}
+    none = pd.DataFrame(columns=['tournament', 'home', 'away', 'hg', 'ag', 'date'])
+    with pytest.raises(DataError, match="winner 'B' lost on the score"):
+        check_cup(cup, draw, none)
+    check_cup(cup, draw.assign(winner='A'), none)
+    check_cup(cup, draw.assign(hg=1), none)                                     # level: the shoot-out winner can be either
+    m = last(country, 'J1 League')
+    replace(country, row(m), row(m, home=''))
+    with pytest.raises(DataError, match='club name is missing'):
+        check(country)
+    replace(country, row(m, home=''), row(m, hg='inf'))
+    with pytest.raises(DataError, match='whole numbers'):
+        check(country)
+
+
+def test_finished_league_does_not_stop_the_update(tmp_path, monkeypatch):
+    """A league with nothing left to play is still written out, and its last matches are scored."""
+    from soccermodel import data, pipeline
+    from soccermodel.odds_shadow import odds_shadow
+    from soccermodel.shadow import KEY, PROBS, shadow
+    monkeypatch.setattr(data, 'check_labels', lambda *a: None)                  # the scores below are dated in the future
+    folder, out = Path(shutil.copytree(ROOT / 'data' / 'japan', tmp_path / 'japan')), tmp_path / 'out'
+    config = yaml.safe_load((folder / 'config.yaml').read_text(encoding='utf-8'))
+    config.update(leagues={'j1': config['leagues']['j1']}, cups={})
+    config['simulation']['rating_error'] = {'J1 League': 80}
+    config['odds_shadow']['targets'] = {'j1': config['odds_shadow']['targets']['j1']}
+    config['odds_shadow']['state_tournaments'] = {'J1 League': 'j1'}
+    (folder / 'config.yaml').write_text(yaml.safe_dump(config, allow_unicode=True), encoding='utf-8')
+    path = folder / config['leagues']['j1']['fixtures']
+    fx, results = pd.read_csv(path), load_results(load_config(folder))
+    season = results[(results['season'] == '2026-27') & (results['tournament'] == config['leagues']['j1']['tournament'])]
+    played = set(zip(season['home'], season['away']))
+    for i in fx.index[fx['hg'].isna() & [k not in played for k in zip(fx['home'], fx['away'])]]:
+        fx.loc[i, ['hg', 'ag']] = [1, 0]
+    fx.to_csv(path, index=False)
+    done = pipeline.update(folder, out, n_sims=50, log=lambda m: None)['leagues']['j1']
+    assert done['remaining'] == 0 and set(done['outrights']['Winner %']) == {0.0, 100.0}
+    m = season.iloc[-1]
+    log = {**dict(zip(KEY, ('j1', f"{m['date']:%Y-%m-%d}", m['home'], m['away']))), 'last_run': '2026-08-01 09:00', 'first_run': '2026-08-01 09:00'}
+    for side in ('live', 'shadow'):
+        log |= {f'{p}_{side}': v for p, v in zip(PROBS, (.4, .3, .3))}
+    for name, run in (('shadow', lambda: shadow(folder, out, n_sims=50, log=lambda m: None)),
+                      ('odds_shadow', lambda: odds_shadow(folder, out, log=lambda m: None))):
+        (out / name).mkdir()
+        pd.DataFrame([log]).to_csv(out / name / 'log.csv', index=False)
+        run()
+        assert pd.read_csv(out / name / 'prices.csv').empty and pd.read_csv(out / name / 'score.csv')['matches'].iloc[0] == 1
+
+
+def test_settings_that_would_silently_spoil_a_forecast_are_refused():
+    from soccermodel.league import PairSampler, league_table, simulate_season
+    from soccermodel.pipeline import settled_teams
+    with pytest.raises(ValueError, match='share of the simulations'):
+        settled_teams(pd.DataFrame({'team': ['A'], 'Winner %': [50.0]}), {'A': 1.0}, {'decided': 5})
+    teams = list('ABCD')
+    table = league_table(pd.DataFrame(columns=['home', 'away', 'hg', 'ag']), teams)
+    with pytest.raises(ValueError, match='exactly once'):
+        simulate_season(table, pd.DataFrame(), 10, np.random.default_rng(0), phases=[{'name': 'Top', 'positions': [1, 2]}],
+                        sampler=PairSampler(teams, None))
 
 
 def test_club_listed_twice_in_the_starting_ratings_is_refused(country):

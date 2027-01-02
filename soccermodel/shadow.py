@@ -44,8 +44,9 @@ def compare_prices(live_dir: Path, shadow_dir: Path, comps: list) -> pd.DataFram
         cols = ['date', 'home', 'away', 'home_elo', 'away_elo'] + PROBS + ['odds1', 'oddsX', 'odds2']
         m = live[cols].merge(shadow[cols], on=['date', 'home', 'away'], suffixes=('_live', '_shadow'))
         out.append(m.assign(competition=comp))
-    if not out:
-        return pd.DataFrame(columns=KEY)
+    if not out:                     # nothing left to play: the last matches still have to be scored
+        sides = [f'{c}_{side}' for c in PROBS + ['odds1', 'oddsX', 'odds2'] for side in ('live', 'shadow')]
+        return pd.DataFrame(columns=KEY + sides + ['prob1_diff'])
     df = pd.concat(out, ignore_index=True)
     df['prob1_diff'] = (df['prob1_shadow'] - df['prob1_live']).round(4)
     return df[KEY + [c for c in df.columns if c not in KEY]]
