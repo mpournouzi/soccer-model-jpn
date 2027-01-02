@@ -304,7 +304,7 @@ def odds_shadow(country_dir: Path, live_dir: Path, fetch: bool = False, log=prin
         if any(done):           # priced before these results were entered: run `update` first
             log(f"WARNING: {target}: {sum(done)} live predictions are of matches already played; skipped")
             live = live[~np.array(done)].reset_index(drop=True)
-        sh, sa = live['home'].map(now).fillna(0.0), live['away'].map(now).fillna(0.0)
+        sh, sa = live['home'].map(now).astype(float).fillna(0.0), live['away'].map(now).astype(float).fillna(0.0)
         lp = [live[c].to_numpy(float) for c in PROBS]
         q = tilt(*lp, a * np.log(lp[0] / lp[2]) + b * (sh - sa).to_numpy())
         p = live[['date', 'home', 'away']].assign(competition=target)

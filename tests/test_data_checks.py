@@ -169,7 +169,7 @@ def test_finished_league_does_not_stop_the_update(tmp_path, monkeypatch):
     fx, results = pd.read_csv(path), load_results(load_config(folder))
     season = results[(results['season'] == '2026-27') & (results['tournament'] == config['leagues']['j1']['tournament'])]
     played = set(zip(season['home'], season['away']))
-    for i in fx.index[fx['hg'].isna() & [k not in played for k in zip(fx['home'], fx['away'])]]:
+    for i in fx.index[fx['hg'].isna() & np.array([k not in played for k in zip(fx['home'], fx['away'])])]:
         fx.loc[i, ['hg', 'ag']] = [1, 0]
     fx.to_csv(path, index=False)
     done = pipeline.update(folder, out, n_sims=50, log=lambda m: None)['leagues']['j1']
@@ -184,6 +184,12 @@ def test_finished_league_does_not_stop_the_update(tmp_path, monkeypatch):
         pd.DataFrame([log]).to_csv(out / name / 'log.csv', index=False)
         run()
         assert pd.read_csv(out / name / 'prices.csv').empty and pd.read_csv(out / name / 'score.csv')['matches'].iloc[0] == 1
+
+    # a prediction left over from before its result was entered is skipped, also when it is the only one
+    left = {'date': log['date'], 'home': m['home'], 'away': m['away'], **dict(zip(PROBS, (.4, .3, .3))), 'odds1': 2.3, 'oddsX': 3.1, 'odds2': 3.1}
+    pd.DataFrame([left]).to_csv(out / 'j1' / 'predictions.csv', index=False)
+    odds_shadow(folder, out, log=lambda m: None)
+    assert pd.read_csv(out / 'odds_shadow' / 'prices.csv').empty and pd.read_csv(out / 'odds_shadow' / 'score.csv')['matches'].iloc[0] == 1
 
 
 def test_settings_that_would_silently_spoil_a_forecast_are_refused():

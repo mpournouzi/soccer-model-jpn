@@ -463,6 +463,8 @@ def update(country_dir: Path, out_dir: Path, n_sims: int = None, log=print, engi
             lp_table.to_csv(cup_dir / 'league_phase.csv', index=False)
         if preds is not None:
             _round_preds(preds).to_csv(cup_dir / 'predictions.csv', index=False)
+        else:                        # cup over, or next round not drawn yet: don't leave the last one's prices
+            (cup_dir / 'predictions.csv').unlink(missing_ok=True)
         summary['cups'][key] = {'name': cup['name'], 'start': start, 'outrights': outrights, 'league_phase': lp_table,
                                 'next': _round_preds(preds) if preds is not None else None,
                                 'params': phase_params, 'drawn': bool(len(first_rows))}
