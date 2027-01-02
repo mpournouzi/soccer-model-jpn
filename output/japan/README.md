@@ -1,6 +1,6 @@
 # Japan 2026-27 — matchday report
 
-Results up to **2027-01-01** (18,807 matches). Generated 2027-01-01 10:06 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
+Results up to **2027-01-01** (18,807 matches). Generated 2027-01-02 09:45 UTC. Full tables are in the CSV files next to this report and in `report.xlsx`.
 
 ## J1 League
 

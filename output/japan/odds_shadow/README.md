@@ -1,6 +1,6 @@
 # Odds shadow: live prices corrected by past closing odds
 
-Run 2026-12-27 09:21 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
+Run 2027-01-02 09:45 UTC. Live engine `hierarchical`; nothing here changes the published outputs one folder up.
 
 States from 16909 league matches with closing odds (step k 0.3; a state unchanged for 365 days counts as 0). Tilts, fitted offline:
 
@@ -17,8 +17,8 @@ Each side's last price before kick-off, 1X2 log loss on 90-minute results (negat
 
 | competition | matches | live | shadow | change % | se % | market |
 |---|---|---|---|---|---|---|
-| all | 107 | 1.06281 | 1.05763 | -0.49 | 1.04 |  |
-| emperors_cup | 14 | 1.03295 | 1.04534 | 1.2 | 2.73 |  |
+| all | 108 | 1.06557 | 1.06036 | -0.49 | 1.03 |  |
+| emperors_cup | 15 | 1.05479 | 1.06582 | 1.05 | 2.49 |  |
 | j1 | 54 | 1.10162 | 1.09766 | -0.36 | 1.26 |  |
 | j2 | 39 | 1.0198 | 1.00662 | -1.29 | 2.11 |  |
 | with free closing odds | 54 | 1.10162 | 1.09766 |  |  | 1.08846 |
